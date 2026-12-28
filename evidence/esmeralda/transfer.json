@@ -1,0 +1,121 @@
+{
+ "transaction": {
+  "transaction": {
+   "transaction_id": "25241babc71a82f2cfcac6e47cb37bfdc9df8a8c28636949e0bab0a84ca4d420",
+   "transaction": {
+    "V2": {
+     "body": {
+      "transaction": {
+       "network": 38,
+       "fee_instructions": [
+        {
+         "CallMethod": {
+          "call": {
+           "Address": "component_1aeea707550b5ccccb80ea786686cdbbfc1a4f496f50005b67affeb19d2e38ae"
+          },
+          "method": "pay_fee",
+          "args": [
+           {
+            "Literal": "1a005b8d80"
+           }
+          ]
+         }
+        }
+       ],
+       "instructions": [
+        {
+         "CreateAccount": {
+          "owner_public_key": "34877bb424c95d7cac735c01359eaf32de865315e720ed4681428a4b638b9b6b",
+          "owner_rule": null,
+          "access_rules": null,
+          "bucket_workspace_id": null
+         }
+        },
+        {
+         "PutLastInstructionOutputOnWorkspace": {
+          "key": 0
+         }
+        },
+        {
+         "CallMethod": {
+          "call": {
+           "Address": "component_1aeea707550b5ccccb80ea786686cdbbfc1a4f496f50005b67affeb19d2e38ae"
+          },
+          "method": "withdraw",
+          "args": [
+           {
+            "Literal": "d88358200101010101010101010101010101010101010101010101010101010101010101"
+           },
+           {
+            "Literal": "1a01312d00"
+           }
+          ]
+         }
+        },
+        {
+         "PutLastInstructionOutputOnWorkspace": {
+          "key": 1
+         }
+        },
+        {
+         "CallMethod": {
+          "call": {
+           "Workspace": 0
+          },
+          "method": "deposit",
+          "args": [
+           {
+            "Workspace": {
+             "id": 1,
+             "offset": null
+            }
+           }
+          ]
+         }
+        }
+       ],
+       "inputs": [
+        {
+         "substate_id": "resource_0101010101010101010101010101010101010101010101010101010101010101",
+         "version": null,
+         "is_write": true
+        },
+        {
+         "substate_id": "vault_1a29f5b06cc681175b158c147d708581e93ac97a1c88b27edf873d7397a3af70",
+         "version": null,
+         "is_write": true
+        },
+        {
+         "substate_id": "component_1aeea707550b5ccccb80ea786686cdbbfc1a4f496f50005b67affeb19d2e38ae",
+         "version": null,
+         "is_write": true
+        }
+       ],
+       "min_epoch": null,
+       "max_epoch": 14251,
+       "main_signer": "SealSigner",
+       "dry_run": false,
+       "blob_hashes": [],
+       "blob_sizes": [],
+       "nonce": 0
+      },
+      "signatures": []
+     },
+     "seal_signature": {
+      "public_key": "96cb0c9c1438cdcd19927ea6c04d55e9a198293dd5b32575ab9e97901986033a",
+      "signature": "882f3864ea1e5609c634e80d9949033cc307efd70e26210e26aec7a68053126a07befbc704d1667a8ef684c14c3040540177f2e0957619861265a4ca57d6dd86"
+     }
+    }
+   },
+   "created_at": "2026-12-28 17:57:07.0",
+   "summary": {
+    "outcome": "Commit",
+    "total_fees_paid": 3673,
+    "finalized_at": "2026-12-28 17:57:14.0"
+   },
+   "rejected_reason": null,
+   "source": "local"
+  }
+ },
+ "receipt": "h4IAgIKDg4ICgdiEWCAaKfWwbMaBF1sVjBR9cIWB6TrJehyIsn7fhz1zl6OvcANYIDaMXebzI1aAuoIQUTF2uc6hWuN6z30g0qC0E4TqE0b5g4IAgdiAWCCesTX6+VNXInu8arQE4KuKyvacXdgWJL9uYr/VGLo1GwBYILB7RRkpMVflxCZd/SWMIhfPj2C8XpKBKkbtcxQJ6WFSg4ICgdiEWCCels9GgJDjg6poQRDs1EOdqO74+khPcyDGDUDBl0iowQBYIO8reNbHOv3Fkqxpr5QPof7MlvjJei0olOkEvplw8z4agICFhIICgdiEWCAaKfWwbMaBF1sVjBR9cIWB6TrJehyIsn7fhz1zl6OvcFggAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAABxc3RkLnZhdWx0LnBheV9mZWXYgaFmYW1vdW50GgBbjYCEggCB2IBYIJ6xNfr5U1cie7xqtATgq4rK9pxd2BYkv25iv9UYujUbWCAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAHVzdGQuY29tcG9uZW50LmNyZWF0ZWTYgaCEggKB2IRYIBop9bBsxoEXWxWMFH1whYHpOsl6HIiyft+HPXOXo69wWCAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAHJzdGQudmF1bHQud2l0aGRyYXfYgaFmYW1vdW50GgExLQCEggKB2IRYIJ6Wz0aAkOODqmhBEOzUQ52o7vj6SE9zIMYNQMGXSKjBWCAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAHFzdGQudmF1bHQuZGVwb3NpdNiBoWZhbW91bnQaATEtAISCAIHYgFggnrE1+vlTVyJ7vGq0BOCrisr2nF3YFiS/bmK/1Ri6NRtYIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAdXN0ZC5jb21wb25lbnQudXBkYXRlZNiBoIUaAFuNgBkOWQCBp4IBgBgYggKAGQUuggOAGKWCBYAZAu6CBoAYU4IIgBkFKIIJgAUZDlkZN5dYIBpjc5byfnEJmH85e8yFAxdDUwXoCNzHqMz4T+ITYBbT"
+}

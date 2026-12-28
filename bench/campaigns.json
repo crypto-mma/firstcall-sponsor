@@ -1,0 +1,11 @@
+[
+  {
+    "network_byte": 38,
+    "sponsor": "component_d716d35b368224a3d0c1cd77e3d9d102f53451f049347f2127a7f63211d84b92",
+    "sponsor_template": "template_9f152d2938172ff293e10bd9a3fee3147c4af33754e2a0afb7b667a18e67d8c2",
+    "fee_vault": "vault_d72bb2732b154ebe946679f9b7cf7d505ecd36f88950830ec347ccd17e19cf95",
+    "campaign_id": 7,
+    "target_component": "component_c8f395e69805b840a6ab82861478c5acceceb638e2cec86193fd59df529521c2",
+    "allowed_methods": ["claim"]
+  }
+]

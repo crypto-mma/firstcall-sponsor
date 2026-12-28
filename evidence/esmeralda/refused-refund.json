@@ -1,0 +1,95 @@
+{
+ "transaction": {
+  "transaction": {
+   "transaction_id": "a81bb48a296f7f3cd1622795ad4868376b9daee1d122b37e7d805c33a2cde530",
+   "transaction": {
+    "V2": {
+     "body": {
+      "transaction": {
+       "network": 38,
+       "fee_instructions": [
+        {
+         "CallMethod": {
+          "call": {
+           "Address": "component_1aeea707550b5ccccb80ea786686cdbbfc1a4f496f50005b67affeb19d2e38ae"
+          },
+          "method": "pay_fee",
+          "args": [
+           {
+            "Literal": "1a005b8d80"
+           }
+          ]
+         }
+        }
+       ],
+       "instructions": [
+        {
+         "CallMethod": {
+          "call": {
+           "Address": "component_d716d35b368224a3d0c1cd77e3d9d102f53451f049347f2127a7f63211d84b92"
+          },
+          "method": "refund_expired",
+          "args": []
+         }
+        }
+       ],
+       "inputs": [
+        {
+         "substate_id": "resource_0101010101010101010101010101010101010101010101010101010101010101",
+         "version": null,
+         "is_write": true
+        },
+        {
+         "substate_id": "vault_1a29f5b06cc681175b158c147d708581e93ac97a1c88b27edf873d7397a3af70",
+         "version": null,
+         "is_write": true
+        },
+        {
+         "substate_id": "component_1aeea707550b5ccccb80ea786686cdbbfc1a4f496f50005b67affeb19d2e38ae",
+         "version": null,
+         "is_write": true
+        },
+        {
+         "substate_id": "resource_d7b65c1e636808c4832aef5fa46a610ab20c2d697498bcc6c1d1aa65fd9a6f0a",
+         "version": null,
+         "is_write": true
+        },
+        {
+         "substate_id": "vault_d72bb2732b154ebe946679f9b7cf7d505ecd36f88950830ec347ccd17e19cf95",
+         "version": null,
+         "is_write": true
+        },
+        {
+         "substate_id": "component_d716d35b368224a3d0c1cd77e3d9d102f53451f049347f2127a7f63211d84b92",
+         "version": null,
+         "is_write": true
+        }
+       ],
+       "min_epoch": null,
+       "max_epoch": 14251,
+       "main_signer": "SealSigner",
+       "dry_run": false,
+       "blob_hashes": [],
+       "blob_sizes": [],
+       "nonce": 0
+      },
+      "signatures": []
+     },
+     "seal_signature": {
+      "public_key": "96cb0c9c1438cdcd19927ea6c04d55e9a198293dd5b32575ab9e97901986033a",
+      "signature": "f24d9235ddfbdbf5cd82d6b25bfc53d17afe8f565f3d10e8f89c14a8029b3025220f0c8b3d44b08d5ad19e7e881740f305cebae77aaf651a3dc252becad85a81"
+     }
+    }
+   },
+   "created_at": "2026-12-28 17:58:54.0",
+   "summary": {
+    "outcome": "FeeIntentCommit",
+    "total_fees_paid": 2318,
+    "finalized_at": "2026-12-28 17:58:58.0"
+   },
+   "rejected_reason": null,
+   "source": "local"
+  }
+ },
+ "receipt": "h4IBgIKBg4ICgdiEWCAaKfWwbMaBF1sVjBR9cIWB6TrJehyIsn7fhz1zl6OvcAVYIOlQC55Bpdt5pq5fV0i9uG3dh6onB+6i0HgziXsVQz8wgICBhIICgdiEWCAaKfWwbMaBF1sVjBR9cIWB6TrJehyIsn7fhz1zl6OvcFggAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAABxc3RkLnZhdWx0LnBheV9mZWXYgaFmYW1vdW50GgBbjYCFGgBbjYAZCQ4AgaiCAYAIggKAGQHNggOAGJaCBIAZAz6CBYAY+oIGgBg0ggiAGQIoggmADxkJDhk3l1ggadDphKXz96XxxF45SaFp+u2G/LyruwVXvMaP3CFXBSw="
+}

@@ -1,0 +1,153 @@
+{
+ "transaction": {
+  "transaction": {
+   "transaction_id": "773fe865a2ae3a5b677d48d91eedbb7d9590b2bb6920c65129fd137ee78fe518",
+   "transaction": {
+    "V2": {
+     "body": {
+      "transaction": {
+       "network": 38,
+       "fee_instructions": [
+        {
+         "CreateAccount": {
+          "owner_public_key": "6ee95c53edaf6e168a3bf7ada4ee5c885342dd14b70748cba03e14ab23014715",
+          "owner_rule": null,
+          "access_rules": null,
+          "bucket_workspace_id": null
+         }
+        },
+        {
+         "PutLastInstructionOutputOnWorkspace": {
+          "key": 0
+         }
+        },
+        {
+         "CallMethod": {
+          "call": {
+           "Address": "component_d716d35b368224a3d0c1cd77e3d9d102f53451f049347f2127a7f63211d84b92"
+          },
+          "method": "first_call",
+          "args": [
+           {
+            "Literal": "02"
+           },
+           {
+            "Literal": "07"
+           },
+           {
+            "Literal": "d8805820c8f395e69805b840a6ab82861478c5acceceb638e2cec86193fd59df529521c2"
+           },
+           {
+            "Literal": "65636c61696d"
+           },
+           {
+            "Literal": "1937ab"
+           },
+           {
+            "Literal": "81820081825820f81fa11b269612df1b7f3d3b19626b0cb069a354ac4c0bf7b45079416591ac605820aef871e921e89dce8ca0cbfad2f609466a66df2cd90737697b0bc478eb9fa80f"
+           },
+           {
+            "Literal": "197530"
+           }
+          ]
+         }
+        },
+        {
+         "PutLastInstructionOutputOnWorkspace": {
+          "key": 1
+         }
+        },
+        {
+         "CallMethod": {
+          "call": {
+           "Workspace": 0
+          },
+          "method": "deposit",
+          "args": [
+           {
+            "Workspace": {
+             "id": 1,
+             "offset": null
+            }
+           }
+          ]
+         }
+        }
+       ],
+       "instructions": [],
+       "inputs": [
+        {
+         "substate_id": "resource_0101010101010101010101010101010101010101010101010101010101010101",
+         "version": null,
+         "is_write": true
+        },
+        {
+         "substate_id": "resource_d7b65c1e636808c4832aef5fa46a610ab20c2d697498bcc6c1d1aa65fd9a6f0a",
+         "version": null,
+         "is_write": true
+        },
+        {
+         "substate_id": "vault_d72bb2732b154ebe946679f9b7cf7d505ecd36f88950830ec347ccd17e19cf95",
+         "version": null,
+         "is_write": true
+        },
+        {
+         "substate_id": "component_d716d35b368224a3d0c1cd77e3d9d102f53451f049347f2127a7f63211d84b92",
+         "version": null,
+         "is_write": true
+        },
+        {
+         "substate_id": "resource_c8bb678a55d1677095500b866aeca28a441ca64d330d29bd0be0633c8733d956",
+         "version": null,
+         "is_write": true
+        },
+        {
+         "substate_id": "resource_c816903394076e73bdf6b6a38b2d28fe02b9dcea72250b7013a5df1bf6f560cc",
+         "version": null,
+         "is_write": true
+        },
+        {
+         "substate_id": "component_c8f395e69805b840a6ab82861478c5acceceb638e2cec86193fd59df529521c2",
+         "version": null,
+         "is_write": true
+        },
+        {
+         "substate_id": "vault_19f047cae5abaebedc06a9a8444f78cf78b22bc240c0adf42b92056148925e5f",
+         "version": null,
+         "is_write": true
+        },
+        {
+         "substate_id": "component_19ffaa0faa44e63825d5a4cd82c6eecbd6c105de3e6d4459d4b6077f0c343326",
+         "version": null,
+         "is_write": true
+        },
+        {
+         "substate_id": "nft_d7b65c1e636808c4832aef5fa46a610ab20c2d697498bcc6c1d1aa65fd9a6f0a_uuid_6ee95c53edaf6e168a3bf7ada4ee5c885342dd14b70748cba03e14ab23014715",
+         "version": null,
+         "is_write": true
+        }
+       ],
+       "min_epoch": null,
+       "max_epoch": 14251,
+       "main_signer": "SealSigner",
+       "dry_run": false,
+       "blob_hashes": [],
+       "blob_sizes": [],
+       "nonce": 0
+      },
+      "signatures": []
+     },
+     "seal_signature": {
+      "public_key": "6ee95c53edaf6e168a3bf7ada4ee5c885342dd14b70748cba03e14ab23014715",
+      "signature": "3a43e43f6ac1f3b0fed8fb543f141c2d288db483f57421852e93dfb5efd5943670aca9e7ae013bc8b9c487f0e1ee92fe97a122de2b7ea889fe9dbcf6c0cfa986"
+     }
+    }
+   },
+   "created_at": "2026-12-28 17:58:39.0",
+   "summary": null,
+   "rejected_reason": "Execution failure (Conflict): At instruction #3: Duplicate NFT token id: uuid_6ee95c53edaf6e168a3bf7ada4ee5c885342dd14b70748cba03e14ab23014715",
+   "source": "local"
+  }
+ },
+ "receipt": null
+}

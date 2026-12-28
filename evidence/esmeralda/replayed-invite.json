@@ -1,0 +1,143 @@
+{
+ "transaction": {
+  "transaction": {
+   "transaction_id": "99070294b9753c69f95a7f0c5aaa68a694daa69affd94824fd85864c6a974a65",
+   "transaction": {
+    "V2": {
+     "body": {
+      "transaction": {
+       "network": 38,
+       "fee_instructions": [
+        {
+         "CreateAccount": {
+          "owner_public_key": "3af4f0f016c72d42cdd9884ce4831361667fc9030f21f84f294441e6d9b2994b",
+          "owner_rule": null,
+          "access_rules": null,
+          "bucket_workspace_id": null
+         }
+        },
+        {
+         "PutLastInstructionOutputOnWorkspace": {
+          "key": 0
+         }
+        },
+        {
+         "CallMethod": {
+          "call": {
+           "Address": "component_d716d35b368224a3d0c1cd77e3d9d102f53451f049347f2127a7f63211d84b92"
+          },
+          "method": "first_call",
+          "args": [
+           {
+            "Literal": "01"
+           },
+           {
+            "Literal": "07"
+           },
+           {
+            "Literal": "d8805820c8f395e69805b840a6ab82861478c5acceceb638e2cec86193fd59df529521c2"
+           },
+           {
+            "Literal": "65636c61696d"
+           },
+           {
+            "Literal": "1937ab"
+           },
+           {
+            "Literal": "8182008182582044de73e4aa501db2144199a5da01b2065e9dd1f5cead8122028db83f80c9eb0658200bf44ff127715c4d8c1f1643b41a674991e17c4a89cf841e31cae98c1a2fe605"
+           },
+           {
+            "Literal": "197530"
+           }
+          ]
+         }
+        },
+        {
+         "PutLastInstructionOutputOnWorkspace": {
+          "key": 1
+         }
+        },
+        {
+         "CallMethod": {
+          "call": {
+           "Workspace": 0
+          },
+          "method": "deposit",
+          "args": [
+           {
+            "Workspace": {
+             "id": 1,
+             "offset": null
+            }
+           }
+          ]
+         }
+        }
+       ],
+       "instructions": [],
+       "inputs": [
+        {
+         "substate_id": "resource_0101010101010101010101010101010101010101010101010101010101010101",
+         "version": null,
+         "is_write": true
+        },
+        {
+         "substate_id": "resource_d7b65c1e636808c4832aef5fa46a610ab20c2d697498bcc6c1d1aa65fd9a6f0a",
+         "version": null,
+         "is_write": true
+        },
+        {
+         "substate_id": "vault_d72bb2732b154ebe946679f9b7cf7d505ecd36f88950830ec347ccd17e19cf95",
+         "version": null,
+         "is_write": true
+        },
+        {
+         "substate_id": "component_d716d35b368224a3d0c1cd77e3d9d102f53451f049347f2127a7f63211d84b92",
+         "version": null,
+         "is_write": true
+        },
+        {
+         "substate_id": "resource_c8bb678a55d1677095500b866aeca28a441ca64d330d29bd0be0633c8733d956",
+         "version": null,
+         "is_write": true
+        },
+        {
+         "substate_id": "resource_c816903394076e73bdf6b6a38b2d28fe02b9dcea72250b7013a5df1bf6f560cc",
+         "version": null,
+         "is_write": true
+        },
+        {
+         "substate_id": "component_c8f395e69805b840a6ab82861478c5acceceb638e2cec86193fd59df529521c2",
+         "version": null,
+         "is_write": true
+        },
+        {
+         "substate_id": "nft_d7b65c1e636808c4832aef5fa46a610ab20c2d697498bcc6c1d1aa65fd9a6f0a_u64_1",
+         "version": null,
+         "is_write": true
+        }
+       ],
+       "min_epoch": null,
+       "max_epoch": 14251,
+       "main_signer": "SealSigner",
+       "dry_run": false,
+       "blob_hashes": [],
+       "blob_sizes": [],
+       "nonce": 0
+      },
+      "signatures": []
+     },
+     "seal_signature": {
+      "public_key": "3af4f0f016c72d42cdd9884ce4831361667fc9030f21f84f294441e6d9b2994b",
+      "signature": "32895cd4afa4e79732774ccd54adad34ea5f4aef1b2eb30d53924c53fec6381f0b976c1219ce1c5506674404a54ac34cfed5ab4436c02def14a5496e7ba8828c"
+     }
+    }
+   },
+   "created_at": "2026-12-28 17:58:35.0",
+   "summary": null,
+   "rejected_reason": "Execution failure (Conflict): At instruction #3: Duplicate NFT token id: u64_1",
+   "source": "local"
+  }
+ },
+ "receipt": null
+}

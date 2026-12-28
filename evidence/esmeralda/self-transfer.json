@@ -1,0 +1,131 @@
+{
+ "transaction": {
+  "transaction": {
+   "transaction_id": "96ae768619b1b2f5fec5bb2ad014337c82ab3cd2f06da9fb2507a475183e5fdf",
+   "transaction": {
+    "V2": {
+     "body": {
+      "transaction": {
+       "network": 38,
+       "fee_instructions": [
+        {
+         "CallMethod": {
+          "call": {
+           "Address": "component_9eb135faf95357227bbc6ab404e0ab8acaf69c5dd81624bf6e62bfd518ba351b"
+          },
+          "method": "pay_fee",
+          "args": [
+           {
+            "Literal": "1a005b8d80"
+           }
+          ]
+         }
+        }
+       ],
+       "instructions": [
+        {
+         "CreateAccount": {
+          "owner_public_key": "34877bb424c95d7cac735c01359eaf32de865315e720ed4681428a4b638b9b6b",
+          "owner_rule": null,
+          "access_rules": null,
+          "bucket_workspace_id": null
+         }
+        },
+        {
+         "PutLastInstructionOutputOnWorkspace": {
+          "key": 0
+         }
+        },
+        {
+         "CallMethod": {
+          "call": {
+           "Address": "component_9eb135faf95357227bbc6ab404e0ab8acaf69c5dd81624bf6e62bfd518ba351b"
+          },
+          "method": "withdraw",
+          "args": [
+           {
+            "Literal": "d88358200101010101010101010101010101010101010101010101010101010101010101"
+           },
+           {
+            "Literal": "01"
+           }
+          ]
+         }
+        },
+        {
+         "PutLastInstructionOutputOnWorkspace": {
+          "key": 1
+         }
+        },
+        {
+         "CallMethod": {
+          "call": {
+           "Workspace": 0
+          },
+          "method": "deposit",
+          "args": [
+           {
+            "Workspace": {
+             "id": 1,
+             "offset": null
+            }
+           }
+          ]
+         }
+        }
+       ],
+       "inputs": [
+        {
+         "substate_id": "resource_0101010101010101010101010101010101010101010101010101010101010101",
+         "version": null,
+         "is_write": true
+        },
+        {
+         "substate_id": "resource_c8bb678a55d1677095500b866aeca28a441ca64d330d29bd0be0633c8733d956",
+         "version": null,
+         "is_write": true
+        },
+        {
+         "substate_id": "vault_9e96cf468090e383aa684110ecd4439da8eef8fa484f7320c60d40c19748a8c1",
+         "version": null,
+         "is_write": true
+        },
+        {
+         "substate_id": "vault_9ed3d9c7fe1d716bd7bd5c1bc3ff368a9938c36ba66d762d6e2460abf2b7b391",
+         "version": null,
+         "is_write": true
+        },
+        {
+         "substate_id": "component_9eb135faf95357227bbc6ab404e0ab8acaf69c5dd81624bf6e62bfd518ba351b",
+         "version": null,
+         "is_write": true
+        }
+       ],
+       "min_epoch": null,
+       "max_epoch": 14251,
+       "main_signer": "SealSigner",
+       "dry_run": false,
+       "blob_hashes": [],
+       "blob_sizes": [],
+       "nonce": 0
+      },
+      "signatures": []
+     },
+     "seal_signature": {
+      "public_key": "34877bb424c95d7cac735c01359eaf32de865315e720ed4681428a4b638b9b6b",
+      "signature": "0e8a8c4f4974ff69af53683fad695546729c9dc3735ec3db8c33d47f0113891b8e4f6d944899858b2ce19dc37ea4641572165a89a9ae46920a6a4798bb777f84"
+     }
+    }
+   },
+   "created_at": "2026-12-28 17:59:17.0",
+   "summary": {
+    "outcome": "Commit",
+    "total_fees_paid": 2190,
+    "finalized_at": "2026-12-28 17:59:27.0"
+   },
+   "rejected_reason": null,
+   "source": "local"
+  }
+ },
+ "receipt": "h4IAgIKBg4ICgdiEWCCels9GgJDjg6poQRDs1EOdqO74+khPcyDGDUDBl0iowQRYIAu7ufFLari5RASF2xxRaiu3ZC6l2aD5oDvTINEz8fiqgICDhIICgdiEWCCels9GgJDjg6poQRDs1EOdqO74+khPcyDGDUDBl0iowVggAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAABxc3RkLnZhdWx0LnBheV9mZWXYgaFmYW1vdW50GgBbjYCEggKB2IRYIJ6Wz0aAkOODqmhBEOzUQ52o7vj6SE9zIMYNQMGXSKjBWCAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAHJzdGQudmF1bHQud2l0aGRyYXfYgaFmYW1vdW50AYSCAoHYhFggnpbPRoCQ44OqaEEQ7NRDnaju+PpIT3Mgxg1AwZdIqMFYIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAcXN0ZC52YXVsdC5kZXBvc2l02IGhZmFtb3VudAGFGgBbjYAZCI4AgaeCAYAUggKAGQKcggOAGMOCBYAY+oIGgBg8ggiAGQPbggmAChkIjhk3l1ggc6WaO1HhCNyYq4NmUXCdwjVqEIRVZDMy/xvXPjM24jI="
+}

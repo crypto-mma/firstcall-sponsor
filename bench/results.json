@@ -1,0 +1,59 @@
+{
+  "network": "esmeralda",
+  "counted": 0,
+  "verdicts": {
+    "excluded_account": 1,
+    "extra_main_instructions": 1,
+    "no_registered_campaign": 3,
+    "not_committed": 3
+  },
+  "transactions": [
+    {
+      "file": "transfer.json",
+      "id": "25241babc71a82f2cfcac6e47cb37bfdc9df8a8c28636949e0bab0a84ca4d420",
+      "verdict": "no_registered_campaign"
+    },
+    {
+      "file": "appended.json",
+      "id": "3afc21aadc161075d302248bdce2628dd633ba4aa9b08e605b692a8fe516e665",
+      "verdict": "extra_main_instructions"
+    },
+    {
+      "file": "second-invite.json",
+      "id": "773fe865a2ae3a5b677d48d91eedbb7d9590b2bb6920c65129fd137ee78fe518",
+      "verdict": "not_committed"
+    },
+    {
+      "file": "direct-claim.json",
+      "id": "8d8b33a0dd06c16a6ca50a8a4f2d36cb4c8152d55d88be95a3353fb7a182c737",
+      "verdict": "no_registered_campaign"
+    },
+    {
+      "file": "self-transfer.json",
+      "id": "96ae768619b1b2f5fec5bb2ad014337c82ab3cd2f06da9fb2507a475183e5fdf",
+      "verdict": "no_registered_campaign"
+    },
+    {
+      "file": "replayed-invite.json",
+      "id": "99070294b9753c69f95a7f0c5aaa68a694daa69affd94824fd85864c6a974a65",
+      "verdict": "not_committed"
+    },
+    {
+      "file": "refused-refund.json",
+      "id": "a81bb48a296f7f3cd1622795ad4868376b9daee1d122b37e7d805c33a2cde530",
+      "verdict": "not_committed"
+    },
+    {
+      "file": "first-call.json",
+      "id": "a601b0dd11b866029d5d4ceb49998102f3b403144c578474b218e45551aed95d",
+      "verdict": "excluded_account",
+      "epoch": 14231,
+      "user": "6ee95c53edaf6e168a3bf7ada4ee5c885342dd14b70748cba03e14ab23014715",
+      "sponsor": "component_d716d35b368224a3d0c1cd77e3d9d102f53451f049347f2127a7f63211d84b92",
+      "invite": "1",
+      "partner": "component_c8f395e69805b840a6ab82861478c5acceceb638e2cec86193fd59df529521c2",
+      "partner_version": 1,
+      "fee_paid": 10309
+    }
+  ]
+}
