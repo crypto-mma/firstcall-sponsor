@@ -1,0 +1,13 @@
+{
+ "path": "/substates/component_81f6a8212f34aab56515c4ec91ce213dd0765df1a034d1c2c961675d7a9de671",
+ "status": 200,
+ "body": {
+  "version": 1,
+  "state": {
+   "up": {
+    "substate": "ggCBgoZYIK82Y6iMjhOwtCy0TumOhjjLxDw+WyCFPNyxexUC9QXFggCAgqCCAIBBgYIAgIIBgIGG2INYIIGAMVWUIuwaSxsPB6VyV0K66jrd6nVqC5owteubC7Ug2INYIIEgUJ4/PFomAFMCerLqvWivkVFbUfhcY37oRFxYEATSGjuaygAKGZ8IAQ=="
+   }
+  },
+  "verified": true
+ }
+}

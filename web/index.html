@@ -1,0 +1,127 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; connect-src 'self'; base-uri 'none'; form-action 'none'">
+<title>FirstCall Sponsor</title>
+<meta name="description" content="A Tari Ootle template that pays the network fee of a new user's first call. See it run on the Esmeralda testnet.">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css">
+<script type="module" src="app.mjs"></script>
+</head>
+<body>
+<a class="skip" href="#content">Skip to content</a>
+<header>
+  <div class="wrap">
+    <p class="brand"><img src="favicon.svg" alt="" width="28" height="28"> FirstCall Sponsor</p>
+    <div class="network" role="group" aria-label="Network">
+      <button type="button" data-network="esmeralda" aria-pressed="true">Esmeralda testnet <small>live proof</small></button>
+      <button type="button" data-network="mainnet" aria-pressed="false">Ootle mainnet <small>pending F1/F2</small></button>
+    </div>
+    <a class="repo" href="https://github.com/crypto-mma/firstcall-sponsor">Source on GitHub</a>
+  </div>
+</header>
+
+<main id="content" tabindex="-1">
+  <noscript><p class="wrap problem">This page needs JavaScript to show the saved transactions. The same evidence is in <a href="https://github.com/crypto-mma/firstcall-sponsor">the repository</a>.</p></noscript>
+  <p class="wrap problem" id="problem" role="alert" hidden>The saved transactions did not load. Reload the page, or read the same evidence in <a href="https://github.com/crypto-mma/firstcall-sponsor">the repository</a>.</p>
+
+  <div data-view="esmeralda">
+    <section class="wrap hero" aria-labelledby="title">
+      <h1 id="title">First on-chain action with 0 TARI</h1>
+      <p class="lead-text">FirstCall Sponsor pays the network fee of a new user’s first call to an app on Tari Ootle. Here the app is our testnet copy of Ootlebook’s chips, with its code unchanged.</p>
+      <div id="walkthrough"></div>
+      <div class="player">
+        <button type="button" id="play">Play</button>
+        <ol id="steps"></ol>
+      </div>
+      <p id="step-text" aria-live="polite"></p>
+      <p class="note">These numbers are from one real testnet transaction. It is all one fee intent: if the app’s call fails, the fee is not paid and the invite can still be used.</p>
+    </section>
+
+    <section class="wrap" aria-labelledby="proof-title">
+      <h2 id="proof-title">The transaction, live on Esmeralda</h2>
+      <div id="proof"></div>
+      <h3>Read the raw record</h3>
+      <div id="proof-inspector"></div>
+    </section>
+
+    <section class="wrap" aria-labelledby="refused-title">
+      <h2 id="refused-title">Nine attempts to misuse it, all refused</h2>
+      <p>We sent these to the same live campaign. None of them moved TARI out of its vault.</p>
+      <div class="filters">
+        <div class="choices" role="group" aria-label="Kind of attempt" id="kinds"></div>
+        <label>Search <input type="search" id="query" autocomplete="off" spellcheck="false" placeholder="reason or transaction id"></label>
+        <p id="shown" role="status"></p>
+      </div>
+      <table class="stack refusals">
+        <thead><tr><th scope="col">Attempt</th><th scope="col">Reason given</th><th scope="col">Transaction</th><th scope="col"><span class="sr">Details</span></th></tr></thead>
+        <tbody id="refusals"></tbody>
+      </table>
+      <h3>The vault stayed the same</h3>
+      <div id="vault-proof"></div>
+    </section>
+
+    <section class="wrap" aria-labelledby="try-title">
+      <h2 id="try-title">Try a call</h2>
+      <p>Pick the parts of a call and see which rule stops it. This runs in your browser with the sponsor’s own rules and order. It sends nothing.</p>
+      <form id="try">
+        <label>User’s key
+          <select name="key"><option value="new">New key</option><option value="served">Key that already had its call</option><option value="excluded">Key on the exclusion list</option></select>
+        </label>
+        <label>Invite
+          <select name="invite"><option value="fresh">Signed by the operator, unused</option><option value="used">Already used</option><option value="forged">Signed by someone else</option><option value="expired">Expired</option></select>
+        </label>
+        <label>Partner method
+          <select name="method"><option>claim</option><option>new</option></select>
+        </label>
+        <label>Fee offered, in microtari
+          <input type="number" name="fee" min="0" step="1" inputmode="numeric" required>
+        </label>
+      </form>
+      <div id="try-result" role="status"></div>
+      <p class="note">Left out: the epoch and total caps, the campaign’s own expiry, and invites for another campaign or component.</p>
+    </section>
+
+    <section class="wrap" aria-labelledby="count-title">
+      <h2 id="count-title">Who has used it</h2>
+      <div id="count" class="counts" aria-live="polite"></div>
+      <p>We sent all eight transactions below ourselves, with test keys. The counter leaves out every key we control, so it reports zero.</p>
+      <label class="toggle"><input type="checkbox" id="preview"> <span>Preview with empty exclusion list (internal dry run only)</span></label>
+      <ul id="totals" class="totals"></ul>
+      <table class="stack">
+        <thead><tr><th scope="col">Saved as</th><th scope="col">Transaction</th><th scope="col">Verdict</th><th scope="col">Meaning</th></tr></thead>
+        <tbody id="count-rows"></tbody>
+      </table>
+      <h3>Keys we never count</h3>
+      <p>This is the whole of <a href="https://github.com/crypto-mma/firstcall-sponsor/blob/main/EXCLUDED_ACCOUNTS.md"><code>EXCLUDED_ACCOUNTS.md</code></a>.</p>
+      <table class="stack">
+        <thead><tr><th scope="col">Public key</th><th scope="col">Role</th><th scope="col">Network</th></tr></thead>
+        <tbody id="excluded"></tbody>
+      </table>
+      <h3>Count it yourself</h3>
+      <p>You need Node 22 or later. It runs offline and rewrites the files this page reads.</p>
+      <div class="command"><pre tabindex="0" aria-label="Commands">git clone https://github.com/crypto-mma/firstcall-sponsor
+cd firstcall-sponsor
+make bench</pre><button class="copy" type="button" data-copy-pre>Copy</button></div>
+    </section>
+
+    <section class="wrap" aria-labelledby="addresses-title">
+      <h2 id="addresses-title">Esmeralda addresses</h2>
+      <div id="addresses"></div>
+    </section>
+  </div>
+
+  <div data-view="mainnet" hidden>
+    <section class="wrap hero">
+      <h1>Not deployed on mainnet yet</h1>
+      <p class="lead-text">Pending mainnet TARI (F1) and partner confirmation (F2). There are no mainnet transactions to show.</p>
+      <div id="mainnet"></div>
+    </section>
+  </div>
+</main>
+
+<footer><div class="wrap"><p>Prototype. It has run in the Ootle engine and on the Esmeralda testnet, never on mainnet, and nobody has audited it. MIT license.</p></div></footer>
+</body>
+</html>

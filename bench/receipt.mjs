@@ -3,6 +3,7 @@
 
 const KINDS = ['component', 'resource', 'vault', 'tombstone', 'nft', 'txreceipt', 'template', 'feepool', 'utxo', 'output'];
 const OUTCOMES = ['Commit', 'FeeIntentCommit'];
+const NFT_IDS = ['uuid', 'str', 'u32', 'u64'];
 
 /** Plain CBOR to JS values. Tags are dropped, integers over 2^53 become BigInt, maps become objects. */
 export function cbor(bytes) {
@@ -46,11 +47,15 @@ export function cbor(bytes) {
   return value;
 }
 
-/** `[kind, [address]]` to the indexer's text form, such as `component_1a2b`. */
+/** `[kind, [address]]` to the indexer's text form, such as `component_1a2b` or `nft_1a2b_u64_1`. */
 function substateId([kind, [address]]) {
   const name = KINDS[kind] ?? `kind${kind}`;
-  const hex = Buffer.isBuffer(address) ? address.toString('hex') : JSON.stringify(address);
-  return `${name}_${hex}`;
+  const text = (value) => (Buffer.isBuffer(value) ? value.toString('hex') : value);
+  if (name === 'nft') {
+    const [resource, [idKind, [id]]] = address;
+    return `nft_${text(resource)}_${NFT_IDS[idKind]}_${text(id)}`;
+  }
+  return `${name}_${Buffer.isBuffer(address) ? text(address) : JSON.stringify(address)}`;
 }
 
 export function decodeReceipt(base64) {

@@ -1,0 +1,11 @@
+[
+  { "file": "esmeralda/replayed-invite", "kind": "invite", "attempt": "Used invite, sent by another key", "detail": "Invite 1 had already paid for the first call. A second key sent it again and declared its burnt receipt as an input." },
+  { "file": "esmeralda/second-invite", "kind": "invite", "attempt": "Second invite for the same key", "detail": "The key that already had its call sent a new, valid invite." },
+  { "file": "refused/wrong-signer", "kind": "invite", "attempt": "Invite signed by someone else", "detail": "The invite was signed with a key that is not the campaign operator's." },
+  { "file": "refused/expired-invite", "kind": "invite", "attempt": "Expired invite", "detail": "The invite was valid until epoch 14230 and was sent in epoch 14231." },
+  { "file": "refused/wrong-method", "kind": "rules", "attempt": "Method that is not on the list", "detail": "The invite named the partner's method new. The campaign allows only claim." },
+  { "file": "refused/fee-over-cap", "kind": "rules", "attempt": "Fee over the cap", "detail": "The call offered 50,001 microtari. The campaign allows 50,000 per call." },
+  { "file": "refused/excluded-key", "kind": "rules", "attempt": "Key on the exclusion list", "detail": "The key that deployed the test partner tried to use an invite. The campaign was created with that key excluded." },
+  { "file": "esmeralda/refused-refund", "kind": "refund", "attempt": "Refund before the campaign expired", "detail": "The operator called refund_expired too early and paid for the attempt from their own account." },
+  { "file": "refused/refund-by-stranger", "kind": "refund", "attempt": "Refund by another key", "detail": "A key that is not the operator's called refund_expired and paid for the attempt from its own account." }
+]

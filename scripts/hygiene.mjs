@@ -1,5 +1,6 @@
 // Fails if a tracked or new file, or the git history, holds a dash we do not use, a local path, a personal name or a
-// secret. Extra directories to scan can be given as arguments. With FIRSTCALL_KEYS set, it also looks for those keys.
+// secret, or if a remote URL holds credentials. Extra directories to scan can be given as arguments. With FIRSTCALL_KEYS
+// set, it also looks for those keys.
 
 import { execFileSync } from 'node:child_process';
 import { readFileSync, readdirSync, statSync } from 'node:fs';
@@ -39,7 +40,7 @@ const problems = [];
 for (const [file, text] of texts) {
   for (const [name, pattern] of Object.entries(patterns)) if (pattern.test(text)) problems.push(`${file}: ${name}`);
 }
-if (git('remote').trim()) problems.push('git: has a remote');
+if (/https?:\/\/[^/\s]*@/.test(git('remote', '-v'))) problems.push('git: a remote URL holds credentials');
 if (hasCommits) {
   const authors = new Set(git('log', '--all', '--format=%an <%ae>%n%cn <%ce>').trim().split('\n'));
   authors.delete('crypto-mma <crypto-mma@users.noreply.github.com>');

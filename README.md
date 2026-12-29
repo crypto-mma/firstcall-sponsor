@@ -4,6 +4,9 @@ A Tari Ootle template that pays the network fee of a new user's first call to a 
 TARI and no account. An operator funds a campaign, signs single-use invites off chain, and can get back only what is left
 after the campaign expires.
 
+`web` is a page that shows the live testnet proof, the refused attacks and the count of real users. Run `make serve` and
+open http://127.0.0.1:8080.
+
 Prototype. It has run in the Ootle engine and on the Esmeralda testnet, never on mainnet, and nobody has audited it.
 
 ## How it works
@@ -50,8 +53,9 @@ Nobody owns the component, so the operator cannot change the rules after creatio
 You need Rust through `rustup` (the version is pinned) with the `wasm32-unknown-unknown` target, and Node 22 or later.
 
 ```
-make test      # engine tests, parser tests, hygiene check
-make bench     # replays evidence/esmeralda offline and writes bench/results.json
+make test      # engine tests, parser tests, web tests, hygiene check
+make bench     # replays evidence/esmeralda offline, then writes bench/results.json and web/data.json
+make serve     # the web page at http://127.0.0.1:8080
 ```
 
 `tools/live` sends the same transactions to Esmeralda. It cannot sign for mainnet. Keys stay in the directory named by
@@ -112,5 +116,9 @@ empty. The parser's other rules, such as "the partner must have changed", are te
 - `engine-tests`: 21 tests that run the built WASM files in the Ootle engine
 - `tools/live`: the Esmeralda command line tool
 - `bench`: the receipt parser and its tests
+- `evidence`: what the indexer served for each transaction, the state before and after, and the logs of the tool
+- `scripts/web-data.mjs`: builds `web/data.json` from the evidence, and fails if the evidence does not support a claim
+- `web`: the page, plain HTML and JavaScript with no build step. `.github/workflows/pages.yml` publishes it to GitHub Pages
+  when it is started by hand.
 
 MIT license.

@@ -1,12 +1,13 @@
-// Saves one transaction as the public indexer serves it: node bench/fetch.mjs <transaction id> <name>
+// Saves one transaction as the public indexer serves it: node bench/fetch.mjs <transaction id> <name> [folder]
+// The folder is one in evidence/, by default esmeralda, the one `make bench` replays.
 // The indexer keeps a transaction's body for about 50 epochs, so save it soon after it is final.
 
 import { writeFileSync } from 'node:fs';
 
 const INDEXER = 'https://ootle-indexer-a.tari.com';
-const [id, name] = process.argv.slice(2);
-if (!/^[0-9a-f]{64}$/.test(id ?? '') || !/^[a-z0-9-]+$/.test(name ?? '')) {
-  console.error('usage: node bench/fetch.mjs <transaction id> <name>');
+const [id, name, folder = 'esmeralda'] = process.argv.slice(2);
+if (!/^[0-9a-f]{64}$/.test(id ?? '') || ![name ?? '', folder].every((part) => /^[a-z0-9-]+$/.test(part))) {
+  console.error('usage: node bench/fetch.mjs <transaction id> <name> [folder]');
   process.exit(2);
 }
 
@@ -28,5 +29,6 @@ for (let tries = 10; ; tries--) {
   await new Promise((resolve) => setTimeout(resolve, 2000));
 }
 
-writeFileSync(new URL(`../evidence/esmeralda/${name}.json`, import.meta.url), JSON.stringify(record, null, 1) + '\n');
-console.log(`evidence/esmeralda/${name}.json`);
+const file = `evidence/${folder}/${name}.json`;
+writeFileSync(new URL(`../${file}`, import.meta.url), JSON.stringify(record, null, 1) + '\n');
+console.log(file);

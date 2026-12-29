@@ -1,0 +1,9 @@
+epoch 14231
+tx a81bb48a296f7f3cd1622795ad4868376b9daee1d122b37e7d805c33a2cde530
+decision Commit
+abort Execution failure (TemplateError): At instruction #1: Template error: campaign has not expired
+compute wasm=52687 native=552181 total=604868
+fee charged=2318 paid=2318
+reject Execution failure (TemplateError): At instruction #1: Template error: campaign has not expired
+up vault_1a29f5b06cc681175b158c147d708581e93ac97a1c88b27edf873d7397a3af70
+up txreceipt_a81bb48a296f7f3cd1622795ad4868376b9daee1d122b37e7d805c33a2cde530

@@ -1,0 +1,138 @@
+{
+ "transaction": {
+  "transaction": {
+   "transaction_id": "6b0ae8375cf17ae371c27fb76422276393fca67b666ad9a1df22af3a91639222",
+   "transaction": {
+    "V2": {
+     "body": {
+      "transaction": {
+       "network": 38,
+       "fee_instructions": [
+        {
+         "CreateAccount": {
+          "owner_public_key": "3af4f0f016c72d42cdd9884ce4831361667fc9030f21f84f294441e6d9b2994b",
+          "owner_rule": null,
+          "access_rules": null,
+          "bucket_workspace_id": null
+         }
+        },
+        {
+         "PutLastInstructionOutputOnWorkspace": {
+          "key": 0
+         }
+        },
+        {
+         "CallMethod": {
+          "call": {
+           "Address": "component_d716d35b368224a3d0c1cd77e3d9d102f53451f049347f2127a7f63211d84b92"
+          },
+          "method": "first_call",
+          "args": [
+           {
+            "Literal": "03"
+           },
+           {
+            "Literal": "07"
+           },
+           {
+            "Literal": "d8805820c8f395e69805b840a6ab82861478c5acceceb638e2cec86193fd59df529521c2"
+           },
+           {
+            "Literal": "65636c61696d"
+           },
+           {
+            "Literal": "1937ab"
+           },
+           {
+            "Literal": "81820081825820c8f01fdc7552e786f62c3f2da90b146c9826ce77b58c17637dcb32fe617aff4f5820f987072c6cae504dea2ee6f5e761e5cc5359fb77d82a9b5a9fb8959835b92a03"
+           },
+           {
+            "Literal": "197530"
+           }
+          ]
+         }
+        },
+        {
+         "PutLastInstructionOutputOnWorkspace": {
+          "key": 1
+         }
+        },
+        {
+         "CallMethod": {
+          "call": {
+           "Workspace": 0
+          },
+          "method": "deposit",
+          "args": [
+           {
+            "Workspace": {
+             "id": 1,
+             "offset": null
+            }
+           }
+          ]
+         }
+        }
+       ],
+       "instructions": [],
+       "inputs": [
+        {
+         "substate_id": "resource_0101010101010101010101010101010101010101010101010101010101010101",
+         "version": null,
+         "is_write": true
+        },
+        {
+         "substate_id": "resource_d7b65c1e636808c4832aef5fa46a610ab20c2d697498bcc6c1d1aa65fd9a6f0a",
+         "version": null,
+         "is_write": true
+        },
+        {
+         "substate_id": "vault_d72bb2732b154ebe946679f9b7cf7d505ecd36f88950830ec347ccd17e19cf95",
+         "version": null,
+         "is_write": true
+        },
+        {
+         "substate_id": "component_d716d35b368224a3d0c1cd77e3d9d102f53451f049347f2127a7f63211d84b92",
+         "version": null,
+         "is_write": true
+        },
+        {
+         "substate_id": "resource_c8bb678a55d1677095500b866aeca28a441ca64d330d29bd0be0633c8733d956",
+         "version": null,
+         "is_write": true
+        },
+        {
+         "substate_id": "resource_c816903394076e73bdf6b6a38b2d28fe02b9dcea72250b7013a5df1bf6f560cc",
+         "version": null,
+         "is_write": true
+        },
+        {
+         "substate_id": "component_c8f395e69805b840a6ab82861478c5acceceb638e2cec86193fd59df529521c2",
+         "version": null,
+         "is_write": true
+        }
+       ],
+       "min_epoch": null,
+       "max_epoch": 14251,
+       "main_signer": "SealSigner",
+       "dry_run": false,
+       "blob_hashes": [],
+       "blob_sizes": [],
+       "nonce": 0
+      },
+      "signatures": []
+     },
+     "seal_signature": {
+      "public_key": "3af4f0f016c72d42cdd9884ce4831361667fc9030f21f84f294441e6d9b2994b",
+      "signature": "28c0af267898bbfba99dc259898ce043d1bfb0f6f7887e82e79e699111776b70477a60a58292884c40ba61c8273148eb0f4d237d2a11295b6701cd0d71eadf80"
+     }
+    }
+   },
+   "created_at": "2026-12-28 17:58:10.0",
+   "summary": null,
+   "rejected_reason": "Execution failure (TemplateError): At instruction #3: Template error: invalid operator signature",
+   "source": "local"
+  }
+ },
+ "receipt": null
+}

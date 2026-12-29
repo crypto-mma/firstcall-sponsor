@@ -1,0 +1,47 @@
+{
+ "path": "/templates/af3663a88c8e13b0b42cb44ee98e8638cbc43c3e5b20853cdcb17b1502f505c5",
+ "status": 200,
+ "body": {
+  "name": "OotlebookChips",
+  "definition": {
+   "V2": {
+    "template_name": "OotlebookChips",
+    "abi_version": 0,
+    "functions": [
+     {
+      "name": "new",
+      "kind": "Function",
+      "arguments": [
+       {
+        "name": "amount",
+        "arg_type": {
+         "WellKnown": "Amount"
+        }
+       },
+       {
+        "name": "per_epoch",
+        "arg_type": "U64"
+       }
+      ],
+      "output": {
+       "Other": {
+        "name": "Component<OotlebookChips>"
+       }
+      }
+     },
+     {
+      "name": "claim",
+      "kind": {
+       "Method": "RefMut"
+      },
+      "arguments": [],
+      "output": {
+       "WellKnown": "Bucket"
+      }
+     }
+    ]
+   }
+  },
+  "code_size": 158263
+ }
+}

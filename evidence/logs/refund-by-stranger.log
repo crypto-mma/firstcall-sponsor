@@ -1,0 +1,9 @@
+epoch 14231
+tx 66918a49dd5b70e941c99b4cb9fb477ca371d56913c95feb4674293370fecacc
+decision Commit
+abort Execution failure (AccessDenied): At instruction #1: Access Denied: call component method 'refund_expired' on component_d716d35b368224a3d0c1cd77e3d9d102f53451f049347f2127a7f63211d84b92
+compute wasm=13611 native=293992 total=307603
+fee charged=2018 paid=2018
+reject Execution failure (AccessDenied): At instruction #1: Access Denied: call component method 'refund_expired' on component_d716d35b368224a3d0c1cd77e3d9d102f53451f049347f2127a7f63211d84b92
+up vault_9e96cf468090e383aa684110ecd4439da8eef8fa484f7320c60d40c19748a8c1
+up txreceipt_66918a49dd5b70e941c99b4cb9fb477ca371d56913c95feb4674293370fecacc

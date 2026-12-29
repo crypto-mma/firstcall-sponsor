@@ -1,0 +1,2819 @@
+{
+ "repo": "https://github.com/crypto-mma/firstcall-sponsor",
+ "indexer": "https://ootle-indexer-a.tari.com",
+ "campaign": {
+  "network_byte": 38,
+  "sponsor": "component_d716d35b368224a3d0c1cd77e3d9d102f53451f049347f2127a7f63211d84b92",
+  "sponsor_template": "template_9f152d2938172ff293e10bd9a3fee3147c4af33754e2a0afb7b667a18e67d8c2",
+  "fee_vault": "vault_d72bb2732b154ebe946679f9b7cf7d505ecd36f88950830ec347ccd17e19cf95",
+  "campaign_id": 7,
+  "target_component": "component_c8f395e69805b840a6ab82861478c5acceceb638e2cec86193fd59df529521c2",
+  "allowed_methods": [
+   "claim"
+  ],
+  "created_by": "e935e9f2d2114eadc0745115cbe6589d2d3244f73d9bff9d343301e9a6806ef6",
+  "operator": "96cb0c9c1438cdcd19927ea6c04d55e9a198293dd5b32575ab9e97901986033a",
+  "max_fee_per_call": 50000,
+  "epoch_cap": 1000000,
+  "total_cap": 4000000,
+  "expiry_epoch": 14271
+ },
+ "first_call": {
+  "id": "a601b0dd11b866029d5d4ceb49998102f3b403144c578474b218e45551aed95d",
+  "created": "2026-12-28 17:57:33.0",
+  "finalized": "2026-12-28 17:57:42.0",
+  "epoch": 14231,
+  "outcome": "Commit",
+  "user": "6ee95c53edaf6e168a3bf7ada4ee5c885342dd14b70748cba03e14ab23014715",
+  "account": "component_19ffaa0faa44e63825d5a4cd82c6eecbd6c105de3e6d4459d4b6077f0c343326",
+  "account_status_before": 404,
+  "chips_vault": "vault_19f047cae5abaebedc06a9a8444f78cf78b22bc240c0adf42b92056148925e5f",
+  "chips": 1000000000,
+  "compute": 3464738,
+  "compute_limit": 32000000,
+  "fee_offered": 30000,
+  "fee_paid": 10309,
+  "vault_before": {
+   "version": 0,
+   "balance": 5000000,
+   "epoch": 14231,
+   "height": 32
+  },
+  "vault_after": {
+   "version": 1,
+   "balance": 4989691,
+   "epoch": 14231,
+   "height": 36
+  },
+  "partner_version": 1,
+  "upped": [
+   {
+    "id": "component_19ffaa0faa44e63825d5a4cd82c6eecbd6c105de3e6d4459d4b6077f0c343326",
+    "version": 0,
+    "hash": "54587ce2538a196c97b822f892df1fb71f94ea061c333b0e34a7ea8710737d3c"
+   },
+   {
+    "id": "nft_d7b65c1e636808c4832aef5fa46a610ab20c2d697498bcc6c1d1aa65fd9a6f0a_u64_1",
+    "version": 0,
+    "hash": "e66fee6a000ed8cf848cd0fb9838f21e168189e502e54e9b8726854044bad0e9"
+   },
+   {
+    "id": "nft_d7b65c1e636808c4832aef5fa46a610ab20c2d697498bcc6c1d1aa65fd9a6f0a_uuid_6ee95c53edaf6e168a3bf7ada4ee5c885342dd14b70748cba03e14ab23014715",
+    "version": 0,
+    "hash": "e66fee6a000ed8cf848cd0fb9838f21e168189e502e54e9b8726854044bad0e9"
+   },
+   {
+    "id": "nft_c816903394076e73bdf6b6a38b2d28fe02b9dcea72250b7013a5df1bf6f560cc_uuid_6ee95c53edaf6e168a3bf7ada4ee5c885342dd14b70748cba03e14ab23014715",
+    "version": 0,
+    "hash": "e66fee6a000ed8cf848cd0fb9838f21e168189e502e54e9b8726854044bad0e9"
+   },
+   {
+    "id": "resource_c8bb678a55d1677095500b866aeca28a441ca64d330d29bd0be0633c8733d956",
+    "version": 1,
+    "hash": "0b2f11e9745c1e47ed6232f419a75b82fb0206c27092287f3918c019933fd05f"
+   },
+   {
+    "id": "component_c8f395e69805b840a6ab82861478c5acceceb638e2cec86193fd59df529521c2",
+    "version": 1,
+    "hash": "9efa2f6478d0f6c8b095f8f77583425c9ed498a4e22bc4c959332096e34b8bef"
+   },
+   {
+    "id": "vault_d72bb2732b154ebe946679f9b7cf7d505ecd36f88950830ec347ccd17e19cf95",
+    "version": 1,
+    "hash": "dbe99e3c7fc637e4861c3b7abe4f4f9ca4b5ad9da888ca6a03212f61e75f1f95"
+   },
+   {
+    "id": "component_d716d35b368224a3d0c1cd77e3d9d102f53451f049347f2127a7f63211d84b92",
+    "version": 1,
+    "hash": "2200a0b23bf464e0bd7a069ff5617248a8112300b7880fe03d389275e1488527"
+   },
+   {
+    "id": "vault_19f047cae5abaebedc06a9a8444f78cf78b22bc240c0adf42b92056148925e5f",
+    "version": 0,
+    "hash": "84ec64195de213e2f5e204f23e0df9ab9ca8c44624c705a2c23f34ab9dcebcfc"
+   }
+  ]
+ },
+ "refusals": [
+  {
+   "kind": "invite",
+   "attempt": "Used invite, sent by another key",
+   "detail": "Invite 1 had already paid for the first call. A second key sent it again and declared its burnt receipt as an input.",
+   "id": "99070294b9753c69f95a7f0c5aaa68a694daa69affd94824fd85864c6a974a65",
+   "created": "2026-12-28 17:58:35.0",
+   "outcome": "Abort",
+   "reason": "Duplicate NFT token id: u64_1",
+   "raw_reason": "Execution failure (Conflict): At instruction #3: Duplicate NFT token id: u64_1",
+   "reason_from": "evidence/esmeralda/replayed-invite.json",
+   "own_fee": null
+  },
+  {
+   "kind": "invite",
+   "attempt": "Second invite for the same key",
+   "detail": "The key that already had its call sent a new, valid invite.",
+   "id": "773fe865a2ae3a5b677d48d91eedbb7d9590b2bb6920c65129fd137ee78fe518",
+   "created": "2026-12-28 17:58:39.0",
+   "outcome": "Abort",
+   "reason": "Duplicate NFT token id: uuid_6ee95c53edaf6e168a3bf7ada4ee5c885342dd14b70748cba03e14ab23014715",
+   "raw_reason": "Execution failure (Conflict): At instruction #3: Duplicate NFT token id: uuid_6ee95c53edaf6e168a3bf7ada4ee5c885342dd14b70748cba03e14ab23014715",
+   "reason_from": "evidence/esmeralda/second-invite.json",
+   "own_fee": null
+  },
+  {
+   "kind": "invite",
+   "attempt": "Invite signed by someone else",
+   "detail": "The invite was signed with a key that is not the campaign operator's.",
+   "id": "6b0ae8375cf17ae371c27fb76422276393fca67b666ad9a1df22af3a91639222",
+   "created": "2026-12-28 17:58:10.0",
+   "outcome": "Abort",
+   "reason": "invalid operator signature",
+   "raw_reason": "Execution failure (TemplateError): At instruction #3: Template error: invalid operator signature",
+   "reason_from": "evidence/refused/wrong-signer.json",
+   "own_fee": null
+  },
+  {
+   "kind": "invite",
+   "attempt": "Expired invite",
+   "detail": "The invite was valid until epoch 14230 and was sent in epoch 14231.",
+   "id": "e94e7a0bb6205dc20c16c49601a7436976b93abb0467be240584901f3fae7a84",
+   "created": "2026-12-28 17:58:47.0",
+   "outcome": "Abort",
+   "reason": "invite expired",
+   "raw_reason": "Execution failure (TemplateError): At instruction #3: Template error: invite expired",
+   "reason_from": "evidence/refused/expired-invite.json",
+   "own_fee": null
+  },
+  {
+   "kind": "rules",
+   "attempt": "Method that is not on the list",
+   "detail": "The invite named the partner's method new. The campaign allows only claim.",
+   "id": "ac1ea44d3e1f6deb8c550278f9f1a6a6798dcab08de475a20faad0c2249d45d4",
+   "created": "2026-12-28 17:58:02.0",
+   "outcome": "Abort",
+   "reason": "target method is not allowlisted",
+   "raw_reason": "Execution failure (TemplateError): At instruction #3: Template error: target method is not allowlisted",
+   "reason_from": "evidence/refused/wrong-method.json",
+   "own_fee": null
+  },
+  {
+   "kind": "rules",
+   "attempt": "Fee over the cap",
+   "detail": "The call offered 50,001 microtari. The campaign allows 50,000 per call.",
+   "id": "f5377fe69192914f609d5a341c9068c2179ccbdcb2723c92481183464a343e4c",
+   "created": "2026-12-28 17:58:06.0",
+   "outcome": "Abort",
+   "reason": "fee is over the per-call cap",
+   "raw_reason": "Execution failure (TemplateError): At instruction #3: Template error: fee is over the per-call cap",
+   "reason_from": "evidence/refused/fee-over-cap.json",
+   "own_fee": null
+  },
+  {
+   "kind": "rules",
+   "attempt": "Key on the exclusion list",
+   "detail": "The key that deployed the test partner tried to use an invite. The campaign was created with that key excluded.",
+   "id": "ecce8c4745587a31c05b183d7269568d862622a36758def033a0c47ce2c5c797",
+   "created": "2026-12-28 17:58:51.0",
+   "outcome": "Abort",
+   "reason": "signer is excluded",
+   "raw_reason": "Execution failure (TemplateError): At instruction #3: Template error: signer is excluded",
+   "reason_from": "evidence/refused/excluded-key.json",
+   "own_fee": null
+  },
+  {
+   "kind": "refund",
+   "attempt": "Refund before the campaign expired",
+   "detail": "The operator called refund_expired too early and paid for the attempt from their own account.",
+   "id": "a81bb48a296f7f3cd1622795ad4868376b9daee1d122b37e7d805c33a2cde530",
+   "created": "2026-12-28 17:58:54.0",
+   "outcome": "FeeIntentCommit",
+   "reason": "campaign has not expired",
+   "raw_reason": "Execution failure (TemplateError): At instruction #1: Template error: campaign has not expired",
+   "reason_from": "evidence/logs/refused-refund.log",
+   "own_fee": 2318
+  },
+  {
+   "kind": "refund",
+   "attempt": "Refund by another key",
+   "detail": "A key that is not the operator's called refund_expired and paid for the attempt from its own account.",
+   "id": "66918a49dd5b70e941c99b4cb9fb477ca371d56913c95feb4674293370fecacc",
+   "created": "2026-12-28 17:58:58.0",
+   "outcome": "FeeIntentCommit",
+   "reason": "Access Denied: call component method 'refund_expired' on component_d716d35b368224a3d0c1cd77e3d9d102f53451f049347f2127a7f63211d84b92",
+   "raw_reason": "Execution failure (AccessDenied): At instruction #1: Access Denied: call component method 'refund_expired' on component_d716d35b368224a3d0c1cd77e3d9d102f53451f049347f2127a7f63211d84b92",
+   "reason_from": "evidence/logs/refund-by-stranger.log",
+   "own_fee": 2018
+  }
+ ],
+ "vault_proof": {
+  "before": {
+   "version": 1,
+   "balance": 4989691,
+   "epoch": 14231,
+   "height": 36
+  },
+  "after": {
+   "version": 1,
+   "balance": 4989691,
+   "epoch": 14231,
+   "height": 96
+  },
+  "next": {
+   "id": "3afc21aadc161075d302248bdce2628dd633ba4aa9b08e605b692a8fe516e665",
+   "created": "2026-12-28 17:59:10.0",
+   "version": 2
+  }
+ },
+ "bench": {
+  "network": "esmeralda",
+  "counted": 0,
+  "verdicts": {
+   "excluded_account": 1,
+   "extra_main_instructions": 1,
+   "no_registered_campaign": 3,
+   "not_committed": 3
+  },
+  "transactions": [
+   {
+    "file": "transfer.json",
+    "id": "25241babc71a82f2cfcac6e47cb37bfdc9df8a8c28636949e0bab0a84ca4d420",
+    "verdict": "no_registered_campaign"
+   },
+   {
+    "file": "appended.json",
+    "id": "3afc21aadc161075d302248bdce2628dd633ba4aa9b08e605b692a8fe516e665",
+    "verdict": "extra_main_instructions"
+   },
+   {
+    "file": "second-invite.json",
+    "id": "773fe865a2ae3a5b677d48d91eedbb7d9590b2bb6920c65129fd137ee78fe518",
+    "verdict": "not_committed"
+   },
+   {
+    "file": "direct-claim.json",
+    "id": "8d8b33a0dd06c16a6ca50a8a4f2d36cb4c8152d55d88be95a3353fb7a182c737",
+    "verdict": "no_registered_campaign"
+   },
+   {
+    "file": "self-transfer.json",
+    "id": "96ae768619b1b2f5fec5bb2ad014337c82ab3cd2f06da9fb2507a475183e5fdf",
+    "verdict": "no_registered_campaign"
+   },
+   {
+    "file": "replayed-invite.json",
+    "id": "99070294b9753c69f95a7f0c5aaa68a694daa69affd94824fd85864c6a974a65",
+    "verdict": "not_committed"
+   },
+   {
+    "file": "refused-refund.json",
+    "id": "a81bb48a296f7f3cd1622795ad4868376b9daee1d122b37e7d805c33a2cde530",
+    "verdict": "not_committed"
+   },
+   {
+    "file": "first-call.json",
+    "id": "a601b0dd11b866029d5d4ceb49998102f3b403144c578474b218e45551aed95d",
+    "verdict": "excluded_account",
+    "epoch": 14231,
+    "user": "6ee95c53edaf6e168a3bf7ada4ee5c885342dd14b70748cba03e14ab23014715",
+    "sponsor": "component_d716d35b368224a3d0c1cd77e3d9d102f53451f049347f2127a7f63211d84b92",
+    "invite": "1",
+    "partner": "component_c8f395e69805b840a6ab82861478c5acceceb638e2cec86193fd59df529521c2",
+    "partner_version": 1,
+    "fee_paid": 10309
+   }
+  ]
+ },
+ "preview": {
+  "counted": 1,
+  "verdicts": {
+   "counted": 1,
+   "extra_main_instructions": 1,
+   "no_registered_campaign": 3,
+   "not_committed": 3
+  },
+  "transactions": [
+   {
+    "id": "25241babc71a82f2cfcac6e47cb37bfdc9df8a8c28636949e0bab0a84ca4d420",
+    "verdict": "no_registered_campaign"
+   },
+   {
+    "id": "3afc21aadc161075d302248bdce2628dd633ba4aa9b08e605b692a8fe516e665",
+    "verdict": "extra_main_instructions"
+   },
+   {
+    "id": "773fe865a2ae3a5b677d48d91eedbb7d9590b2bb6920c65129fd137ee78fe518",
+    "verdict": "not_committed"
+   },
+   {
+    "id": "8d8b33a0dd06c16a6ca50a8a4f2d36cb4c8152d55d88be95a3353fb7a182c737",
+    "verdict": "no_registered_campaign"
+   },
+   {
+    "id": "96ae768619b1b2f5fec5bb2ad014337c82ab3cd2f06da9fb2507a475183e5fdf",
+    "verdict": "no_registered_campaign"
+   },
+   {
+    "id": "99070294b9753c69f95a7f0c5aaa68a694daa69affd94824fd85864c6a974a65",
+    "verdict": "not_committed"
+   },
+   {
+    "id": "a81bb48a296f7f3cd1622795ad4868376b9daee1d122b37e7d805c33a2cde530",
+    "verdict": "not_committed"
+   },
+   {
+    "id": "a601b0dd11b866029d5d4ceb49998102f3b403144c578474b218e45551aed95d",
+    "verdict": "counted",
+    "epoch": 14231,
+    "user": "6ee95c53edaf6e168a3bf7ada4ee5c885342dd14b70748cba03e14ab23014715",
+    "sponsor": "component_d716d35b368224a3d0c1cd77e3d9d102f53451f049347f2127a7f63211d84b92",
+    "invite": "1",
+    "partner": "component_c8f395e69805b840a6ab82861478c5acceceb638e2cec86193fd59df529521c2",
+    "partner_version": 1,
+    "fee_paid": 10309
+   }
+  ]
+ },
+ "excluded": [
+  {
+   "network": "Esmeralda",
+   "key": "96cb0c9c1438cdcd19927ea6c04d55e9a198293dd5b32575ab9e97901986033a",
+   "role": "campaign operator"
+  },
+  {
+   "network": "Esmeralda",
+   "key": "34877bb424c95d7cac735c01359eaf32de865315e720ed4681428a4b638b9b6b",
+   "role": "deployed the test partner, made the direct call and the self-transfer"
+  },
+  {
+   "network": "Esmeralda",
+   "key": "6ee95c53edaf6e168a3bf7ada4ee5c885342dd14b70748cba03e14ab23014715",
+   "role": "test user of the first sponsored call"
+  },
+  {
+   "network": "Esmeralda",
+   "key": "3af4f0f016c72d42cdd9884ce4831361667fc9030f21f84f294441e6d9b2994b",
+   "role": "test user of the refused replays"
+  },
+  {
+   "network": "Esmeralda",
+   "key": "76483e1c12b0c467904f9c115c873176304e1ebf0c355f9bfa236c5e0a5fc73c",
+   "role": "test user of the call with an appended instruction"
+  }
+ ],
+ "mainnet": {
+  "indexer": "https://indexer-a.ootle.tari.com",
+  "component": "component_81f6a8212f34aab56515c4ec91ce213dd0765df1a034d1c2c961675d7a9de671",
+  "template": "template_af3663a88c8e13b0b42cb44ee98e8638cbc43c3e5b20853cdcb17b1502f505c5",
+  "abi": {
+   "name": "claim",
+   "kind": {
+    "Method": "RefMut"
+   },
+   "arguments": [],
+   "output": {
+    "WellKnown": "Bucket"
+   }
+  },
+  "checks": {
+   "takes_no_arguments": true,
+   "returns_one_bucket": true,
+   "can_change_state": true,
+   "open_to_all": true
+  },
+  "chips_per_claim": 1000000000,
+  "claims_per_epoch": 10
+ },
+ "records": {
+  "25241babc71a82f2cfcac6e47cb37bfdc9df8a8c28636949e0bab0a84ca4d420": {
+   "file": "evidence/esmeralda/transfer.json",
+   "transaction": {
+    "transaction": {
+     "transaction_id": "25241babc71a82f2cfcac6e47cb37bfdc9df8a8c28636949e0bab0a84ca4d420",
+     "transaction": {
+      "V2": {
+       "body": {
+        "transaction": {
+         "network": 38,
+         "fee_instructions": [
+          {
+           "CallMethod": {
+            "call": {
+             "Address": "component_1aeea707550b5ccccb80ea786686cdbbfc1a4f496f50005b67affeb19d2e38ae"
+            },
+            "method": "pay_fee",
+            "args": [
+             {
+              "Literal": "1a005b8d80"
+             }
+            ]
+           }
+          }
+         ],
+         "instructions": [
+          {
+           "CreateAccount": {
+            "owner_public_key": "34877bb424c95d7cac735c01359eaf32de865315e720ed4681428a4b638b9b6b",
+            "owner_rule": null,
+            "access_rules": null,
+            "bucket_workspace_id": null
+           }
+          },
+          {
+           "PutLastInstructionOutputOnWorkspace": {
+            "key": 0
+           }
+          },
+          {
+           "CallMethod": {
+            "call": {
+             "Address": "component_1aeea707550b5ccccb80ea786686cdbbfc1a4f496f50005b67affeb19d2e38ae"
+            },
+            "method": "withdraw",
+            "args": [
+             {
+              "Literal": "d88358200101010101010101010101010101010101010101010101010101010101010101"
+             },
+             {
+              "Literal": "1a01312d00"
+             }
+            ]
+           }
+          },
+          {
+           "PutLastInstructionOutputOnWorkspace": {
+            "key": 1
+           }
+          },
+          {
+           "CallMethod": {
+            "call": {
+             "Workspace": 0
+            },
+            "method": "deposit",
+            "args": [
+             {
+              "Workspace": {
+               "id": 1,
+               "offset": null
+              }
+             }
+            ]
+           }
+          }
+         ],
+         "inputs": [
+          {
+           "substate_id": "resource_0101010101010101010101010101010101010101010101010101010101010101",
+           "version": null,
+           "is_write": true
+          },
+          {
+           "substate_id": "vault_1a29f5b06cc681175b158c147d708581e93ac97a1c88b27edf873d7397a3af70",
+           "version": null,
+           "is_write": true
+          },
+          {
+           "substate_id": "component_1aeea707550b5ccccb80ea786686cdbbfc1a4f496f50005b67affeb19d2e38ae",
+           "version": null,
+           "is_write": true
+          }
+         ],
+         "min_epoch": null,
+         "max_epoch": 14251,
+         "main_signer": "SealSigner",
+         "dry_run": false,
+         "blob_hashes": [],
+         "blob_sizes": [],
+         "nonce": 0
+        },
+        "signatures": []
+       },
+       "seal_signature": {
+        "public_key": "96cb0c9c1438cdcd19927ea6c04d55e9a198293dd5b32575ab9e97901986033a",
+        "signature": "882f3864ea1e5609c634e80d9949033cc307efd70e26210e26aec7a68053126a07befbc704d1667a8ef684c14c3040540177f2e0957619861265a4ca57d6dd86"
+       }
+      }
+     },
+     "created_at": "2026-12-28 17:57:07.0",
+     "summary": {
+      "outcome": "Commit",
+      "total_fees_paid": 3673,
+      "finalized_at": "2026-12-28 17:57:14.0"
+     },
+     "rejected_reason": null,
+     "source": "local"
+    }
+   },
+   "receipt": "h4IAgIKDg4ICgdiEWCAaKfWwbMaBF1sVjBR9cIWB6TrJehyIsn7fhz1zl6OvcANYIDaMXebzI1aAuoIQUTF2uc6hWuN6z30g0qC0E4TqE0b5g4IAgdiAWCCesTX6+VNXInu8arQE4KuKyvacXdgWJL9uYr/VGLo1GwBYILB7RRkpMVflxCZd/SWMIhfPj2C8XpKBKkbtcxQJ6WFSg4ICgdiEWCCels9GgJDjg6poQRDs1EOdqO74+khPcyDGDUDBl0iowQBYIO8reNbHOv3Fkqxpr5QPof7MlvjJei0olOkEvplw8z4agICFhIICgdiEWCAaKfWwbMaBF1sVjBR9cIWB6TrJehyIsn7fhz1zl6OvcFggAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAABxc3RkLnZhdWx0LnBheV9mZWXYgaFmYW1vdW50GgBbjYCEggCB2IBYIJ6xNfr5U1cie7xqtATgq4rK9pxd2BYkv25iv9UYujUbWCAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAHVzdGQuY29tcG9uZW50LmNyZWF0ZWTYgaCEggKB2IRYIBop9bBsxoEXWxWMFH1whYHpOsl6HIiyft+HPXOXo69wWCAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAHJzdGQudmF1bHQud2l0aGRyYXfYgaFmYW1vdW50GgExLQCEggKB2IRYIJ6Wz0aAkOODqmhBEOzUQ52o7vj6SE9zIMYNQMGXSKjBWCAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAHFzdGQudmF1bHQuZGVwb3NpdNiBoWZhbW91bnQaATEtAISCAIHYgFggnrE1+vlTVyJ7vGq0BOCrisr2nF3YFiS/bmK/1Ri6NRtYIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAdXN0ZC5jb21wb25lbnQudXBkYXRlZNiBoIUaAFuNgBkOWQCBp4IBgBgYggKAGQUuggOAGKWCBYAZAu6CBoAYU4IIgBkFKIIJgAUZDlkZN5dYIBpjc5byfnEJmH85e8yFAxdDUwXoCNzHqMz4T+ITYBbT",
+   "decoded": {
+    "outcome": "Commit",
+    "epoch": 14231,
+    "feePaid": 3673,
+    "upped": [
+     {
+      "id": "vault_1a29f5b06cc681175b158c147d708581e93ac97a1c88b27edf873d7397a3af70",
+      "version": 3,
+      "hash": "368c5de6f3235680ba8210513176b9cea15ae37acf7d20d2a0b41384ea1346f9"
+     },
+     {
+      "id": "component_9eb135faf95357227bbc6ab404e0ab8acaf69c5dd81624bf6e62bfd518ba351b",
+      "version": 0,
+      "hash": "b07b4519293157e5c4265dfd258c2217cf8f60bc5e92812a46ed731409e96152"
+     },
+     {
+      "id": "vault_9e96cf468090e383aa684110ecd4439da8eef8fa484f7320c60d40c19748a8c1",
+      "version": 0,
+      "hash": "ef2b78d6c73afdc592ac69af940fa1fecc96f8c97a2d2894e904be9970f33e1a"
+     }
+    ],
+    "events": [
+     {
+      "substate": "vault_1a29f5b06cc681175b158c147d708581e93ac97a1c88b27edf873d7397a3af70",
+      "template": "0000000000000000000000000000000000000000000000000000000000000000",
+      "topic": "std.vault.pay_fee",
+      "payload": {
+       "amount": 6000000
+      }
+     },
+     {
+      "substate": "component_9eb135faf95357227bbc6ab404e0ab8acaf69c5dd81624bf6e62bfd518ba351b",
+      "template": "0000000000000000000000000000000000000000000000000000000000000000",
+      "topic": "std.component.created",
+      "payload": {}
+     },
+     {
+      "substate": "vault_1a29f5b06cc681175b158c147d708581e93ac97a1c88b27edf873d7397a3af70",
+      "template": "0000000000000000000000000000000000000000000000000000000000000000",
+      "topic": "std.vault.withdraw",
+      "payload": {
+       "amount": 20000000
+      }
+     },
+     {
+      "substate": "vault_9e96cf468090e383aa684110ecd4439da8eef8fa484f7320c60d40c19748a8c1",
+      "template": "0000000000000000000000000000000000000000000000000000000000000000",
+      "topic": "std.vault.deposit",
+      "payload": {
+       "amount": 20000000
+      }
+     },
+     {
+      "substate": "component_9eb135faf95357227bbc6ab404e0ab8acaf69c5dd81624bf6e62bfd518ba351b",
+      "template": "0000000000000000000000000000000000000000000000000000000000000000",
+      "topic": "std.component.updated",
+      "payload": {}
+     }
+    ]
+   }
+  },
+  "3afc21aadc161075d302248bdce2628dd633ba4aa9b08e605b692a8fe516e665": {
+   "file": "evidence/esmeralda/appended.json",
+   "transaction": {
+    "transaction": {
+     "transaction_id": "3afc21aadc161075d302248bdce2628dd633ba4aa9b08e605b692a8fe516e665",
+     "transaction": {
+      "V2": {
+       "body": {
+        "transaction": {
+         "network": 38,
+         "fee_instructions": [
+          {
+           "CreateAccount": {
+            "owner_public_key": "76483e1c12b0c467904f9c115c873176304e1ebf0c355f9bfa236c5e0a5fc73c",
+            "owner_rule": null,
+            "access_rules": null,
+            "bucket_workspace_id": null
+           }
+          },
+          {
+           "PutLastInstructionOutputOnWorkspace": {
+            "key": 0
+           }
+          },
+          {
+           "CallMethod": {
+            "call": {
+             "Address": "component_d716d35b368224a3d0c1cd77e3d9d102f53451f049347f2127a7f63211d84b92"
+            },
+            "method": "first_call",
+            "args": [
+             {
+              "Literal": "04"
+             },
+             {
+              "Literal": "07"
+             },
+             {
+              "Literal": "d8805820c8f395e69805b840a6ab82861478c5acceceb638e2cec86193fd59df529521c2"
+             },
+             {
+              "Literal": "65636c61696d"
+             },
+             {
+              "Literal": "1937ab"
+             },
+             {
+              "Literal": "81820081825820c4a5fe07ecf995575e990aa2800f37ef6f03e1800e2cd55a1f762cb50656ef405820772de8633765a074dd6f88f2455d1b5ddfc3f422b4017f76ec523cbb20b33f03"
+             },
+             {
+              "Literal": "197530"
+             }
+            ]
+           }
+          },
+          {
+           "PutLastInstructionOutputOnWorkspace": {
+            "key": 1
+           }
+          },
+          {
+           "CallMethod": {
+            "call": {
+             "Workspace": 0
+            },
+            "method": "deposit",
+            "args": [
+             {
+              "Workspace": {
+               "id": 1,
+               "offset": null
+              }
+             }
+            ]
+           }
+          }
+         ],
+         "instructions": [
+          {
+           "CallFunction": {
+            "address": "5d1d768204ce8a39ec354e3cfd787cda585498e7a26f830546990d338bc8210e",
+            "function": "new",
+            "args": [
+             {
+              "Literal": "01"
+             },
+             {
+              "Literal": "01"
+             }
+            ]
+           }
+          }
+         ],
+         "inputs": [
+          {
+           "substate_id": "resource_0101010101010101010101010101010101010101010101010101010101010101",
+           "version": null,
+           "is_write": true
+          },
+          {
+           "substate_id": "resource_d7b65c1e636808c4832aef5fa46a610ab20c2d697498bcc6c1d1aa65fd9a6f0a",
+           "version": null,
+           "is_write": true
+          },
+          {
+           "substate_id": "vault_d72bb2732b154ebe946679f9b7cf7d505ecd36f88950830ec347ccd17e19cf95",
+           "version": null,
+           "is_write": true
+          },
+          {
+           "substate_id": "component_d716d35b368224a3d0c1cd77e3d9d102f53451f049347f2127a7f63211d84b92",
+           "version": null,
+           "is_write": true
+          },
+          {
+           "substate_id": "resource_c8bb678a55d1677095500b866aeca28a441ca64d330d29bd0be0633c8733d956",
+           "version": null,
+           "is_write": true
+          },
+          {
+           "substate_id": "resource_c816903394076e73bdf6b6a38b2d28fe02b9dcea72250b7013a5df1bf6f560cc",
+           "version": null,
+           "is_write": true
+          },
+          {
+           "substate_id": "component_c8f395e69805b840a6ab82861478c5acceceb638e2cec86193fd59df529521c2",
+           "version": null,
+           "is_write": true
+          }
+         ],
+         "min_epoch": null,
+         "max_epoch": 14251,
+         "main_signer": "SealSigner",
+         "dry_run": false,
+         "blob_hashes": [],
+         "blob_sizes": [],
+         "nonce": 0
+        },
+        "signatures": []
+       },
+       "seal_signature": {
+        "public_key": "76483e1c12b0c467904f9c115c873176304e1ebf0c355f9bfa236c5e0a5fc73c",
+        "signature": "22309e931a269531b014208701340c401a2059ecaabf8496d93eaa3cb73e53467525425ea690891027bec5fe03e5ea5555f1db052775d8bf6b5e4c6814231489"
+       }
+      }
+     },
+     "created_at": "2026-12-28 17:59:10.0",
+     "summary": {
+      "outcome": "Commit",
+      "total_fees_paid": 12917,
+      "finalized_at": "2026-12-28 17:59:14.0"
+     },
+     "rejected_reason": null,
+     "source": "local"
+    }
+   },
+   "receipt": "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",
+   "decoded": {
+    "outcome": "Commit",
+    "epoch": 14231,
+    "feePaid": 12917,
+    "upped": [
+     {
+      "id": "component_92b9b876a5c2a7aad414019a50a814fb83cb9bff95f7a372d6347b9eebb15353",
+      "version": 0,
+      "hash": "bbd3afc0441e037ca032ccef8e69b650d3b580bf72927172e90f5a9eaaeea6ed"
+     },
+     {
+      "id": "nft_d7b65c1e636808c4832aef5fa46a610ab20c2d697498bcc6c1d1aa65fd9a6f0a_u64_4",
+      "version": 0,
+      "hash": "e66fee6a000ed8cf848cd0fb9838f21e168189e502e54e9b8726854044bad0e9"
+     },
+     {
+      "id": "nft_d7b65c1e636808c4832aef5fa46a610ab20c2d697498bcc6c1d1aa65fd9a6f0a_uuid_76483e1c12b0c467904f9c115c873176304e1ebf0c355f9bfa236c5e0a5fc73c",
+      "version": 0,
+      "hash": "e66fee6a000ed8cf848cd0fb9838f21e168189e502e54e9b8726854044bad0e9"
+     },
+     {
+      "id": "nft_c816903394076e73bdf6b6a38b2d28fe02b9dcea72250b7013a5df1bf6f560cc_uuid_76483e1c12b0c467904f9c115c873176304e1ebf0c355f9bfa236c5e0a5fc73c",
+      "version": 0,
+      "hash": "e66fee6a000ed8cf848cd0fb9838f21e168189e502e54e9b8726854044bad0e9"
+     },
+     {
+      "id": "resource_c8bb678a55d1677095500b866aeca28a441ca64d330d29bd0be0633c8733d956",
+      "version": 2,
+      "hash": "1914c7db85988fe5f12dae3e91dec4554457b8736a44b0a694cb5010fc40027a"
+     },
+     {
+      "id": "component_c8f395e69805b840a6ab82861478c5acceceb638e2cec86193fd59df529521c2",
+      "version": 2,
+      "hash": "9c00679d57bab258deefa65144708aa59cf4f38d81b08973b32c46b5b51fe1cd"
+     },
+     {
+      "id": "vault_d72bb2732b154ebe946679f9b7cf7d505ecd36f88950830ec347ccd17e19cf95",
+      "version": 2,
+      "hash": "8066f0d2ee7dc8fa090157c6d32c505455b034d96ae234980ea213a3cc3098a8"
+     },
+     {
+      "id": "component_d716d35b368224a3d0c1cd77e3d9d102f53451f049347f2127a7f63211d84b92",
+      "version": 2,
+      "hash": "4125c095adaff715fe27e2ad6af484c59e7b8253a915ae97ee5155e1e6a94da2"
+     },
+     {
+      "id": "vault_92be23f57ccfa0a8fe06b8359d4f92a0964fdead062fc53ee653d282361076ee",
+      "version": 0,
+      "hash": "84ec64195de213e2f5e204f23e0df9ab9ca8c44624c705a2c23f34ab9dcebcfc"
+     },
+     {
+      "id": "resource_4556cb37e6f58d461ba3fa67817c38c1243b4ee158ce69b46449c89c10025238",
+      "version": 0,
+      "hash": "8f4bfefe76dd1e84206a95c786b0ef36fb7056823cc446980059eef860285b5c"
+     },
+     {
+      "id": "resource_45723e2c8e69afc274c5beb16f0f30ccd347222b9b1aa93720c3637ad890b60a",
+      "version": 0,
+      "hash": "5ffaf70a61230cc336e5e5a6ce63846ea104d4f0fd9d05e79478413a619daab0"
+     },
+     {
+      "id": "component_45c5a151da49a0686a2d2f4547ab9ae76d47baa8a2d9ab553e559f36030401d2",
+      "version": 0,
+      "hash": "07594852408be431e50ab4ca91d2a69c3556a31dc5c3be9e6210fff7b9d6d275"
+     }
+    ],
+    "events": [
+     {
+      "substate": "component_92b9b876a5c2a7aad414019a50a814fb83cb9bff95f7a372d6347b9eebb15353",
+      "template": "0000000000000000000000000000000000000000000000000000000000000000",
+      "topic": "std.component.created",
+      "payload": {}
+     },
+     {
+      "substate": "resource_d7b65c1e636808c4832aef5fa46a610ab20c2d697498bcc6c1d1aa65fd9a6f0a",
+      "template": "9f152d2938172ff293e10bd9a3fee3147c4af33754e2a0afb7b667a18e67d8c2",
+      "topic": "std.resource.mint",
+      "payload": {
+       "amount": 1
+      }
+     },
+     {
+      "substate": "resource_d7b65c1e636808c4832aef5fa46a610ab20c2d697498bcc6c1d1aa65fd9a6f0a",
+      "template": "9f152d2938172ff293e10bd9a3fee3147c4af33754e2a0afb7b667a18e67d8c2",
+      "topic": "std.resource.mint",
+      "payload": {
+       "amount": 1
+      }
+     },
+     {
+      "substate": "resource_c816903394076e73bdf6b6a38b2d28fe02b9dcea72250b7013a5df1bf6f560cc",
+      "template": "5d1d768204ce8a39ec354e3cfd787cda585498e7a26f830546990d338bc8210e",
+      "topic": "std.resource.mint",
+      "payload": {
+       "amount": 1
+      }
+     },
+     {
+      "substate": "component_c8f395e69805b840a6ab82861478c5acceceb638e2cec86193fd59df529521c2",
+      "template": "5d1d768204ce8a39ec354e3cfd787cda585498e7a26f830546990d338bc8210e",
+      "topic": "OotlebookChips.claimed",
+      "payload": {
+       "amount": "1000000000"
+      }
+     },
+     {
+      "substate": "resource_c8bb678a55d1677095500b866aeca28a441ca64d330d29bd0be0633c8733d956",
+      "template": "5d1d768204ce8a39ec354e3cfd787cda585498e7a26f830546990d338bc8210e",
+      "topic": "std.resource.mint",
+      "payload": {
+       "amount": 1000000000
+      }
+     },
+     {
+      "substate": "component_c8f395e69805b840a6ab82861478c5acceceb638e2cec86193fd59df529521c2",
+      "template": "5d1d768204ce8a39ec354e3cfd787cda585498e7a26f830546990d338bc8210e",
+      "topic": "std.component.updated",
+      "payload": {}
+     },
+     {
+      "substate": "vault_d72bb2732b154ebe946679f9b7cf7d505ecd36f88950830ec347ccd17e19cf95",
+      "template": "9f152d2938172ff293e10bd9a3fee3147c4af33754e2a0afb7b667a18e67d8c2",
+      "topic": "std.vault.pay_fee",
+      "payload": {
+       "amount": 30000
+      }
+     },
+     {
+      "substate": "component_d716d35b368224a3d0c1cd77e3d9d102f53451f049347f2127a7f63211d84b92",
+      "template": "9f152d2938172ff293e10bd9a3fee3147c4af33754e2a0afb7b667a18e67d8c2",
+      "topic": "FirstCallSponsor.first_call",
+      "payload": {
+       "campaign_id": "7",
+       "invite_id": "4",
+       "target_component": "component_c8f395e69805b840a6ab82861478c5acceceb638e2cec86193fd59df529521c2",
+       "target_method": "claim",
+       "user": "76483e1c12b0c467904f9c115c873176304e1ebf0c355f9bfa236c5e0a5fc73c"
+      }
+     },
+     {
+      "substate": "component_d716d35b368224a3d0c1cd77e3d9d102f53451f049347f2127a7f63211d84b92",
+      "template": "9f152d2938172ff293e10bd9a3fee3147c4af33754e2a0afb7b667a18e67d8c2",
+      "topic": "std.component.updated",
+      "payload": {}
+     },
+     {
+      "substate": "vault_92be23f57ccfa0a8fe06b8359d4f92a0964fdead062fc53ee653d282361076ee",
+      "template": "0000000000000000000000000000000000000000000000000000000000000000",
+      "topic": "std.vault.deposit",
+      "payload": {
+       "amount": 1000000000
+      }
+     },
+     {
+      "substate": "component_92b9b876a5c2a7aad414019a50a814fb83cb9bff95f7a372d6347b9eebb15353",
+      "template": "0000000000000000000000000000000000000000000000000000000000000000",
+      "topic": "std.component.updated",
+      "payload": {}
+     },
+     {
+      "substate": "resource_4556cb37e6f58d461ba3fa67817c38c1243b4ee158ce69b46449c89c10025238",
+      "template": "5d1d768204ce8a39ec354e3cfd787cda585498e7a26f830546990d338bc8210e",
+      "topic": "std.resource.create",
+      "payload": {}
+     },
+     {
+      "substate": "resource_45723e2c8e69afc274c5beb16f0f30ccd347222b9b1aa93720c3637ad890b60a",
+      "template": "5d1d768204ce8a39ec354e3cfd787cda585498e7a26f830546990d338bc8210e",
+      "topic": "std.resource.create",
+      "payload": {}
+     },
+     {
+      "substate": "component_45c5a151da49a0686a2d2f4547ab9ae76d47baa8a2d9ab553e559f36030401d2",
+      "template": "5d1d768204ce8a39ec354e3cfd787cda585498e7a26f830546990d338bc8210e",
+      "topic": "std.component.created",
+      "payload": {}
+     }
+    ]
+   }
+  },
+  "773fe865a2ae3a5b677d48d91eedbb7d9590b2bb6920c65129fd137ee78fe518": {
+   "file": "evidence/esmeralda/second-invite.json",
+   "transaction": {
+    "transaction": {
+     "transaction_id": "773fe865a2ae3a5b677d48d91eedbb7d9590b2bb6920c65129fd137ee78fe518",
+     "transaction": {
+      "V2": {
+       "body": {
+        "transaction": {
+         "network": 38,
+         "fee_instructions": [
+          {
+           "CreateAccount": {
+            "owner_public_key": "6ee95c53edaf6e168a3bf7ada4ee5c885342dd14b70748cba03e14ab23014715",
+            "owner_rule": null,
+            "access_rules": null,
+            "bucket_workspace_id": null
+           }
+          },
+          {
+           "PutLastInstructionOutputOnWorkspace": {
+            "key": 0
+           }
+          },
+          {
+           "CallMethod": {
+            "call": {
+             "Address": "component_d716d35b368224a3d0c1cd77e3d9d102f53451f049347f2127a7f63211d84b92"
+            },
+            "method": "first_call",
+            "args": [
+             {
+              "Literal": "02"
+             },
+             {
+              "Literal": "07"
+             },
+             {
+              "Literal": "d8805820c8f395e69805b840a6ab82861478c5acceceb638e2cec86193fd59df529521c2"
+             },
+             {
+              "Literal": "65636c61696d"
+             },
+             {
+              "Literal": "1937ab"
+             },
+             {
+              "Literal": "81820081825820f81fa11b269612df1b7f3d3b19626b0cb069a354ac4c0bf7b45079416591ac605820aef871e921e89dce8ca0cbfad2f609466a66df2cd90737697b0bc478eb9fa80f"
+             },
+             {
+              "Literal": "197530"
+             }
+            ]
+           }
+          },
+          {
+           "PutLastInstructionOutputOnWorkspace": {
+            "key": 1
+           }
+          },
+          {
+           "CallMethod": {
+            "call": {
+             "Workspace": 0
+            },
+            "method": "deposit",
+            "args": [
+             {
+              "Workspace": {
+               "id": 1,
+               "offset": null
+              }
+             }
+            ]
+           }
+          }
+         ],
+         "instructions": [],
+         "inputs": [
+          {
+           "substate_id": "resource_0101010101010101010101010101010101010101010101010101010101010101",
+           "version": null,
+           "is_write": true
+          },
+          {
+           "substate_id": "resource_d7b65c1e636808c4832aef5fa46a610ab20c2d697498bcc6c1d1aa65fd9a6f0a",
+           "version": null,
+           "is_write": true
+          },
+          {
+           "substate_id": "vault_d72bb2732b154ebe946679f9b7cf7d505ecd36f88950830ec347ccd17e19cf95",
+           "version": null,
+           "is_write": true
+          },
+          {
+           "substate_id": "component_d716d35b368224a3d0c1cd77e3d9d102f53451f049347f2127a7f63211d84b92",
+           "version": null,
+           "is_write": true
+          },
+          {
+           "substate_id": "resource_c8bb678a55d1677095500b866aeca28a441ca64d330d29bd0be0633c8733d956",
+           "version": null,
+           "is_write": true
+          },
+          {
+           "substate_id": "resource_c816903394076e73bdf6b6a38b2d28fe02b9dcea72250b7013a5df1bf6f560cc",
+           "version": null,
+           "is_write": true
+          },
+          {
+           "substate_id": "component_c8f395e69805b840a6ab82861478c5acceceb638e2cec86193fd59df529521c2",
+           "version": null,
+           "is_write": true
+          },
+          {
+           "substate_id": "vault_19f047cae5abaebedc06a9a8444f78cf78b22bc240c0adf42b92056148925e5f",
+           "version": null,
+           "is_write": true
+          },
+          {
+           "substate_id": "component_19ffaa0faa44e63825d5a4cd82c6eecbd6c105de3e6d4459d4b6077f0c343326",
+           "version": null,
+           "is_write": true
+          },
+          {
+           "substate_id": "nft_d7b65c1e636808c4832aef5fa46a610ab20c2d697498bcc6c1d1aa65fd9a6f0a_uuid_6ee95c53edaf6e168a3bf7ada4ee5c885342dd14b70748cba03e14ab23014715",
+           "version": null,
+           "is_write": true
+          }
+         ],
+         "min_epoch": null,
+         "max_epoch": 14251,
+         "main_signer": "SealSigner",
+         "dry_run": false,
+         "blob_hashes": [],
+         "blob_sizes": [],
+         "nonce": 0
+        },
+        "signatures": []
+       },
+       "seal_signature": {
+        "public_key": "6ee95c53edaf6e168a3bf7ada4ee5c885342dd14b70748cba03e14ab23014715",
+        "signature": "3a43e43f6ac1f3b0fed8fb543f141c2d288db483f57421852e93dfb5efd5943670aca9e7ae013bc8b9c487f0e1ee92fe97a122de2b7ea889fe9dbcf6c0cfa986"
+       }
+      }
+     },
+     "created_at": "2026-12-28 17:58:39.0",
+     "summary": null,
+     "rejected_reason": "Execution failure (Conflict): At instruction #3: Duplicate NFT token id: uuid_6ee95c53edaf6e168a3bf7ada4ee5c885342dd14b70748cba03e14ab23014715",
+     "source": "local"
+    }
+   },
+   "receipt": null,
+   "decoded": null
+  },
+  "8d8b33a0dd06c16a6ca50a8a4f2d36cb4c8152d55d88be95a3353fb7a182c737": {
+   "file": "evidence/esmeralda/direct-claim.json",
+   "transaction": {
+    "transaction": {
+     "transaction_id": "8d8b33a0dd06c16a6ca50a8a4f2d36cb4c8152d55d88be95a3353fb7a182c737",
+     "transaction": {
+      "V2": {
+       "body": {
+        "transaction": {
+         "network": 38,
+         "fee_instructions": [
+          {
+           "CallMethod": {
+            "call": {
+             "Address": "component_9eb135faf95357227bbc6ab404e0ab8acaf69c5dd81624bf6e62bfd518ba351b"
+            },
+            "method": "pay_fee",
+            "args": [
+             {
+              "Literal": "1a005b8d80"
+             }
+            ]
+           }
+          }
+         ],
+         "instructions": [
+          {
+           "CallMethod": {
+            "call": {
+             "Address": "component_c8f395e69805b840a6ab82861478c5acceceb638e2cec86193fd59df529521c2"
+            },
+            "method": "claim",
+            "args": []
+           }
+          },
+          {
+           "PutLastInstructionOutputOnWorkspace": {
+            "key": 0
+           }
+          },
+          {
+           "CallMethod": {
+            "call": {
+             "Address": "component_9eb135faf95357227bbc6ab404e0ab8acaf69c5dd81624bf6e62bfd518ba351b"
+            },
+            "method": "deposit",
+            "args": [
+             {
+              "Workspace": {
+               "id": 0,
+               "offset": null
+              }
+             }
+            ]
+           }
+          }
+         ],
+         "inputs": [
+          {
+           "substate_id": "resource_0101010101010101010101010101010101010101010101010101010101010101",
+           "version": null,
+           "is_write": true
+          },
+          {
+           "substate_id": "vault_9e96cf468090e383aa684110ecd4439da8eef8fa484f7320c60d40c19748a8c1",
+           "version": null,
+           "is_write": true
+          },
+          {
+           "substate_id": "component_9eb135faf95357227bbc6ab404e0ab8acaf69c5dd81624bf6e62bfd518ba351b",
+           "version": null,
+           "is_write": true
+          },
+          {
+           "substate_id": "resource_c8bb678a55d1677095500b866aeca28a441ca64d330d29bd0be0633c8733d956",
+           "version": null,
+           "is_write": true
+          },
+          {
+           "substate_id": "resource_c816903394076e73bdf6b6a38b2d28fe02b9dcea72250b7013a5df1bf6f560cc",
+           "version": null,
+           "is_write": true
+          },
+          {
+           "substate_id": "component_c8f395e69805b840a6ab82861478c5acceceb638e2cec86193fd59df529521c2",
+           "version": null,
+           "is_write": true
+          }
+         ],
+         "min_epoch": null,
+         "max_epoch": 14251,
+         "main_signer": "SealSigner",
+         "dry_run": false,
+         "blob_hashes": [],
+         "blob_sizes": [],
+         "nonce": 0
+        },
+        "signatures": []
+       },
+       "seal_signature": {
+        "public_key": "34877bb424c95d7cac735c01359eaf32de865315e720ed4681428a4b638b9b6b",
+        "signature": "0cad8136bd9d0b0bc9165bea0d7005f74584edab0f85e263c49138dbcda53e75cf14a82c2ec639fb22aa76f2f6dbb8757de53f871e4e5590d1b17be2da05b980"
+       }
+      }
+     },
+     "created_at": "2026-12-28 17:59:14.0",
+     "summary": {
+      "outcome": "Commit",
+      "total_fees_paid": 5153,
+      "finalized_at": "2026-12-28 17:59:17.0"
+     },
+     "rejected_reason": null,
+     "source": "local"
+    }
+   },
+   "receipt": "h4IAgIKGg4ICgdiEWCCels9GgJDjg6poQRDs1EOdqO74+khPcyDGDUDBl0iowQNYIPhcrkSod/mJTCO36OrQOHC6qrBbu4gOaRg8PG7zuJLTg4IEgdiCgtiDWCDIFpAzlAduc732tqOLLSj+Arnc6nIlC3ATpd8b9vVgzIIAgVggNId7tCTJXXysc1wBNZ6vMt6GUxXnIO1GgUKKS2OLm2sAWCDmb+5qAA7Yz4SM0PuYOPIeFoGJ5QLlTpuHJoVARLrQ6YOCAYHYg1ggyLtnilXRZ3CVUAuGauyiikQcpk0zDSm9C+BjPIcz2VYDWCB+6WJeYvGBxOoxC6ZRY88DgdfJKwp37jNe8xcXbki/vIOCAIHYgFggyPOV5pgFuECmq4KGFHjFrM7Otjjizshhk/1Z31KVIcIDWCCfzoR1Nd55AsaNcAg2jBaeTqL8dktjnpACEP2QKPCywIOCAoHYhFggntPZx/4dcWvXvVwbw/82ipk4w2umbXYtbiRgq/K3s5EAWCCE7GQZXeIT4vXiBPI+DfmrnKjERiTHBaLCPzSrnc68/IOCAIHYgFggnrE1+vlTVyJ7vGq0BOCrisr2nF3YFiS/bmK/1Ri6NRsBWCA/4znFDcGVN4hBgH3GtxgwkZxCkHq3R5HjymRXkHbUyoCAh4SCAoHYhFggnpbPRoCQ44OqaEEQ7NRDnaju+PpIT3Mgxg1AwZdIqMFYIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAcXN0ZC52YXVsdC5wYXlfZmVl2IGhZmFtb3VudBoAW42AhIIBgdiDWCDIFpAzlAduc732tqOLLSj+Arnc6nIlC3ATpd8b9vVgzFggXR12ggTOijnsNU48/Xh82lhUmOeib4MFRpkNM4vIIQ5xc3RkLnJlc291cmNlLm1pbnTYgaFmYW1vdW50AYSCAIHYgFggyPOV5pgFuECmq4KGFHjFrM7Otjjizshhk/1Z31KVIcJYIF0ddoIEzoo57DVOPP14fNpYVJjnom+DBUaZDTOLyCEOdk9vdGxlYm9va0NoaXBzLmNsYWltZWTYgaFmYW1vdW50ajEwMDAwMDAwMDCEggGB2INYIMi7Z4pV0WdwlVALhmrsoopEHKZNMw0pvQvgYzyHM9lWWCBdHXaCBM6KOew1Tjz9eHzaWFSY56JvgwVGmQ0zi8ghDnFzdGQucmVzb3VyY2UubWludNiBoWZhbW91bnQaO5rKAISCAIHYgFggyPOV5pgFuECmq4KGFHjFrM7Otjjizshhk/1Z31KVIcJYIF0ddoIEzoo57DVOPP14fNpYVJjnom+DBUaZDTOLyCEOdXN0ZC5jb21wb25lbnQudXBkYXRlZNiBoISCAoHYhFggntPZx/4dcWvXvVwbw/82ipk4w2umbXYtbiRgq/K3s5FYIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAcXN0ZC52YXVsdC5kZXBvc2l02IGhZmFtb3VudBo7msoAhIIAgdiAWCCesTX6+VNXInu8arQE4KuKyvacXdgWJL9uYr/VGLo1G1ggAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAB1c3RkLmNvbXBvbmVudC51cGRhdGVk2IGghRoAW42AGRQhAIGoggGAGBmCAoAZCMCCA4AYtIIEgBkCdoIFgBkC7oIGgBiFggiAGQSeggmADRkUIRk3l1ggnAOEMW3CQluebWWklkCV2kCOr5vRTbkVt2hkoAFhfYU=",
+   "decoded": {
+    "outcome": "Commit",
+    "epoch": 14231,
+    "feePaid": 5153,
+    "upped": [
+     {
+      "id": "vault_9e96cf468090e383aa684110ecd4439da8eef8fa484f7320c60d40c19748a8c1",
+      "version": 3,
+      "hash": "f85cae44a877f9894c23b7e8ead03870baaab05bbb880e69183c3c6ef3b892d3"
+     },
+     {
+      "id": "nft_c816903394076e73bdf6b6a38b2d28fe02b9dcea72250b7013a5df1bf6f560cc_uuid_34877bb424c95d7cac735c01359eaf32de865315e720ed4681428a4b638b9b6b",
+      "version": 0,
+      "hash": "e66fee6a000ed8cf848cd0fb9838f21e168189e502e54e9b8726854044bad0e9"
+     },
+     {
+      "id": "resource_c8bb678a55d1677095500b866aeca28a441ca64d330d29bd0be0633c8733d956",
+      "version": 3,
+      "hash": "7ee9625e62f181c4ea310ba65163cf0381d7c92b0a77ee335ef317176e48bfbc"
+     },
+     {
+      "id": "component_c8f395e69805b840a6ab82861478c5acceceb638e2cec86193fd59df529521c2",
+      "version": 3,
+      "hash": "9fce847535de7902c68d7008368c169e4ea2fc764b639e900210fd9028f0b2c0"
+     },
+     {
+      "id": "vault_9ed3d9c7fe1d716bd7bd5c1bc3ff368a9938c36ba66d762d6e2460abf2b7b391",
+      "version": 0,
+      "hash": "84ec64195de213e2f5e204f23e0df9ab9ca8c44624c705a2c23f34ab9dcebcfc"
+     },
+     {
+      "id": "component_9eb135faf95357227bbc6ab404e0ab8acaf69c5dd81624bf6e62bfd518ba351b",
+      "version": 1,
+      "hash": "3fe339c50dc195378841807dc6b71830919c42907ab74791e3ca64579076d4ca"
+     }
+    ],
+    "events": [
+     {
+      "substate": "vault_9e96cf468090e383aa684110ecd4439da8eef8fa484f7320c60d40c19748a8c1",
+      "template": "0000000000000000000000000000000000000000000000000000000000000000",
+      "topic": "std.vault.pay_fee",
+      "payload": {
+       "amount": 6000000
+      }
+     },
+     {
+      "substate": "resource_c816903394076e73bdf6b6a38b2d28fe02b9dcea72250b7013a5df1bf6f560cc",
+      "template": "5d1d768204ce8a39ec354e3cfd787cda585498e7a26f830546990d338bc8210e",
+      "topic": "std.resource.mint",
+      "payload": {
+       "amount": 1
+      }
+     },
+     {
+      "substate": "component_c8f395e69805b840a6ab82861478c5acceceb638e2cec86193fd59df529521c2",
+      "template": "5d1d768204ce8a39ec354e3cfd787cda585498e7a26f830546990d338bc8210e",
+      "topic": "OotlebookChips.claimed",
+      "payload": {
+       "amount": "1000000000"
+      }
+     },
+     {
+      "substate": "resource_c8bb678a55d1677095500b866aeca28a441ca64d330d29bd0be0633c8733d956",
+      "template": "5d1d768204ce8a39ec354e3cfd787cda585498e7a26f830546990d338bc8210e",
+      "topic": "std.resource.mint",
+      "payload": {
+       "amount": 1000000000
+      }
+     },
+     {
+      "substate": "component_c8f395e69805b840a6ab82861478c5acceceb638e2cec86193fd59df529521c2",
+      "template": "5d1d768204ce8a39ec354e3cfd787cda585498e7a26f830546990d338bc8210e",
+      "topic": "std.component.updated",
+      "payload": {}
+     },
+     {
+      "substate": "vault_9ed3d9c7fe1d716bd7bd5c1bc3ff368a9938c36ba66d762d6e2460abf2b7b391",
+      "template": "0000000000000000000000000000000000000000000000000000000000000000",
+      "topic": "std.vault.deposit",
+      "payload": {
+       "amount": 1000000000
+      }
+     },
+     {
+      "substate": "component_9eb135faf95357227bbc6ab404e0ab8acaf69c5dd81624bf6e62bfd518ba351b",
+      "template": "0000000000000000000000000000000000000000000000000000000000000000",
+      "topic": "std.component.updated",
+      "payload": {}
+     }
+    ]
+   }
+  },
+  "96ae768619b1b2f5fec5bb2ad014337c82ab3cd2f06da9fb2507a475183e5fdf": {
+   "file": "evidence/esmeralda/self-transfer.json",
+   "transaction": {
+    "transaction": {
+     "transaction_id": "96ae768619b1b2f5fec5bb2ad014337c82ab3cd2f06da9fb2507a475183e5fdf",
+     "transaction": {
+      "V2": {
+       "body": {
+        "transaction": {
+         "network": 38,
+         "fee_instructions": [
+          {
+           "CallMethod": {
+            "call": {
+             "Address": "component_9eb135faf95357227bbc6ab404e0ab8acaf69c5dd81624bf6e62bfd518ba351b"
+            },
+            "method": "pay_fee",
+            "args": [
+             {
+              "Literal": "1a005b8d80"
+             }
+            ]
+           }
+          }
+         ],
+         "instructions": [
+          {
+           "CreateAccount": {
+            "owner_public_key": "34877bb424c95d7cac735c01359eaf32de865315e720ed4681428a4b638b9b6b",
+            "owner_rule": null,
+            "access_rules": null,
+            "bucket_workspace_id": null
+           }
+          },
+          {
+           "PutLastInstructionOutputOnWorkspace": {
+            "key": 0
+           }
+          },
+          {
+           "CallMethod": {
+            "call": {
+             "Address": "component_9eb135faf95357227bbc6ab404e0ab8acaf69c5dd81624bf6e62bfd518ba351b"
+            },
+            "method": "withdraw",
+            "args": [
+             {
+              "Literal": "d88358200101010101010101010101010101010101010101010101010101010101010101"
+             },
+             {
+              "Literal": "01"
+             }
+            ]
+           }
+          },
+          {
+           "PutLastInstructionOutputOnWorkspace": {
+            "key": 1
+           }
+          },
+          {
+           "CallMethod": {
+            "call": {
+             "Workspace": 0
+            },
+            "method": "deposit",
+            "args": [
+             {
+              "Workspace": {
+               "id": 1,
+               "offset": null
+              }
+             }
+            ]
+           }
+          }
+         ],
+         "inputs": [
+          {
+           "substate_id": "resource_0101010101010101010101010101010101010101010101010101010101010101",
+           "version": null,
+           "is_write": true
+          },
+          {
+           "substate_id": "resource_c8bb678a55d1677095500b866aeca28a441ca64d330d29bd0be0633c8733d956",
+           "version": null,
+           "is_write": true
+          },
+          {
+           "substate_id": "vault_9e96cf468090e383aa684110ecd4439da8eef8fa484f7320c60d40c19748a8c1",
+           "version": null,
+           "is_write": true
+          },
+          {
+           "substate_id": "vault_9ed3d9c7fe1d716bd7bd5c1bc3ff368a9938c36ba66d762d6e2460abf2b7b391",
+           "version": null,
+           "is_write": true
+          },
+          {
+           "substate_id": "component_9eb135faf95357227bbc6ab404e0ab8acaf69c5dd81624bf6e62bfd518ba351b",
+           "version": null,
+           "is_write": true
+          }
+         ],
+         "min_epoch": null,
+         "max_epoch": 14251,
+         "main_signer": "SealSigner",
+         "dry_run": false,
+         "blob_hashes": [],
+         "blob_sizes": [],
+         "nonce": 0
+        },
+        "signatures": []
+       },
+       "seal_signature": {
+        "public_key": "34877bb424c95d7cac735c01359eaf32de865315e720ed4681428a4b638b9b6b",
+        "signature": "0e8a8c4f4974ff69af53683fad695546729c9dc3735ec3db8c33d47f0113891b8e4f6d944899858b2ce19dc37ea4641572165a89a9ae46920a6a4798bb777f84"
+       }
+      }
+     },
+     "created_at": "2026-12-28 17:59:17.0",
+     "summary": {
+      "outcome": "Commit",
+      "total_fees_paid": 2190,
+      "finalized_at": "2026-12-28 17:59:27.0"
+     },
+     "rejected_reason": null,
+     "source": "local"
+    }
+   },
+   "receipt": "h4IAgIKBg4ICgdiEWCCels9GgJDjg6poQRDs1EOdqO74+khPcyDGDUDBl0iowQRYIAu7ufFLari5RASF2xxRaiu3ZC6l2aD5oDvTINEz8fiqgICDhIICgdiEWCCels9GgJDjg6poQRDs1EOdqO74+khPcyDGDUDBl0iowVggAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAABxc3RkLnZhdWx0LnBheV9mZWXYgaFmYW1vdW50GgBbjYCEggKB2IRYIJ6Wz0aAkOODqmhBEOzUQ52o7vj6SE9zIMYNQMGXSKjBWCAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAHJzdGQudmF1bHQud2l0aGRyYXfYgaFmYW1vdW50AYSCAoHYhFggnpbPRoCQ44OqaEEQ7NRDnaju+PpIT3Mgxg1AwZdIqMFYIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAcXN0ZC52YXVsdC5kZXBvc2l02IGhZmFtb3VudAGFGgBbjYAZCI4AgaeCAYAUggKAGQKcggOAGMOCBYAY+oIGgBg8ggiAGQPbggmAChkIjhk3l1ggc6WaO1HhCNyYq4NmUXCdwjVqEIRVZDMy/xvXPjM24jI=",
+   "decoded": {
+    "outcome": "Commit",
+    "epoch": 14231,
+    "feePaid": 2190,
+    "upped": [
+     {
+      "id": "vault_9e96cf468090e383aa684110ecd4439da8eef8fa484f7320c60d40c19748a8c1",
+      "version": 4,
+      "hash": "0bbbb9f14b6ab8b9440485db1c516a2bb7642ea5d9a0f9a03bd320d133f1f8aa"
+     }
+    ],
+    "events": [
+     {
+      "substate": "vault_9e96cf468090e383aa684110ecd4439da8eef8fa484f7320c60d40c19748a8c1",
+      "template": "0000000000000000000000000000000000000000000000000000000000000000",
+      "topic": "std.vault.pay_fee",
+      "payload": {
+       "amount": 6000000
+      }
+     },
+     {
+      "substate": "vault_9e96cf468090e383aa684110ecd4439da8eef8fa484f7320c60d40c19748a8c1",
+      "template": "0000000000000000000000000000000000000000000000000000000000000000",
+      "topic": "std.vault.withdraw",
+      "payload": {
+       "amount": 1
+      }
+     },
+     {
+      "substate": "vault_9e96cf468090e383aa684110ecd4439da8eef8fa484f7320c60d40c19748a8c1",
+      "template": "0000000000000000000000000000000000000000000000000000000000000000",
+      "topic": "std.vault.deposit",
+      "payload": {
+       "amount": 1
+      }
+     }
+    ]
+   }
+  },
+  "99070294b9753c69f95a7f0c5aaa68a694daa69affd94824fd85864c6a974a65": {
+   "file": "evidence/esmeralda/replayed-invite.json",
+   "transaction": {
+    "transaction": {
+     "transaction_id": "99070294b9753c69f95a7f0c5aaa68a694daa69affd94824fd85864c6a974a65",
+     "transaction": {
+      "V2": {
+       "body": {
+        "transaction": {
+         "network": 38,
+         "fee_instructions": [
+          {
+           "CreateAccount": {
+            "owner_public_key": "3af4f0f016c72d42cdd9884ce4831361667fc9030f21f84f294441e6d9b2994b",
+            "owner_rule": null,
+            "access_rules": null,
+            "bucket_workspace_id": null
+           }
+          },
+          {
+           "PutLastInstructionOutputOnWorkspace": {
+            "key": 0
+           }
+          },
+          {
+           "CallMethod": {
+            "call": {
+             "Address": "component_d716d35b368224a3d0c1cd77e3d9d102f53451f049347f2127a7f63211d84b92"
+            },
+            "method": "first_call",
+            "args": [
+             {
+              "Literal": "01"
+             },
+             {
+              "Literal": "07"
+             },
+             {
+              "Literal": "d8805820c8f395e69805b840a6ab82861478c5acceceb638e2cec86193fd59df529521c2"
+             },
+             {
+              "Literal": "65636c61696d"
+             },
+             {
+              "Literal": "1937ab"
+             },
+             {
+              "Literal": "8182008182582044de73e4aa501db2144199a5da01b2065e9dd1f5cead8122028db83f80c9eb0658200bf44ff127715c4d8c1f1643b41a674991e17c4a89cf841e31cae98c1a2fe605"
+             },
+             {
+              "Literal": "197530"
+             }
+            ]
+           }
+          },
+          {
+           "PutLastInstructionOutputOnWorkspace": {
+            "key": 1
+           }
+          },
+          {
+           "CallMethod": {
+            "call": {
+             "Workspace": 0
+            },
+            "method": "deposit",
+            "args": [
+             {
+              "Workspace": {
+               "id": 1,
+               "offset": null
+              }
+             }
+            ]
+           }
+          }
+         ],
+         "instructions": [],
+         "inputs": [
+          {
+           "substate_id": "resource_0101010101010101010101010101010101010101010101010101010101010101",
+           "version": null,
+           "is_write": true
+          },
+          {
+           "substate_id": "resource_d7b65c1e636808c4832aef5fa46a610ab20c2d697498bcc6c1d1aa65fd9a6f0a",
+           "version": null,
+           "is_write": true
+          },
+          {
+           "substate_id": "vault_d72bb2732b154ebe946679f9b7cf7d505ecd36f88950830ec347ccd17e19cf95",
+           "version": null,
+           "is_write": true
+          },
+          {
+           "substate_id": "component_d716d35b368224a3d0c1cd77e3d9d102f53451f049347f2127a7f63211d84b92",
+           "version": null,
+           "is_write": true
+          },
+          {
+           "substate_id": "resource_c8bb678a55d1677095500b866aeca28a441ca64d330d29bd0be0633c8733d956",
+           "version": null,
+           "is_write": true
+          },
+          {
+           "substate_id": "resource_c816903394076e73bdf6b6a38b2d28fe02b9dcea72250b7013a5df1bf6f560cc",
+           "version": null,
+           "is_write": true
+          },
+          {
+           "substate_id": "component_c8f395e69805b840a6ab82861478c5acceceb638e2cec86193fd59df529521c2",
+           "version": null,
+           "is_write": true
+          },
+          {
+           "substate_id": "nft_d7b65c1e636808c4832aef5fa46a610ab20c2d697498bcc6c1d1aa65fd9a6f0a_u64_1",
+           "version": null,
+           "is_write": true
+          }
+         ],
+         "min_epoch": null,
+         "max_epoch": 14251,
+         "main_signer": "SealSigner",
+         "dry_run": false,
+         "blob_hashes": [],
+         "blob_sizes": [],
+         "nonce": 0
+        },
+        "signatures": []
+       },
+       "seal_signature": {
+        "public_key": "3af4f0f016c72d42cdd9884ce4831361667fc9030f21f84f294441e6d9b2994b",
+        "signature": "32895cd4afa4e79732774ccd54adad34ea5f4aef1b2eb30d53924c53fec6381f0b976c1219ce1c5506674404a54ac34cfed5ab4436c02def14a5496e7ba8828c"
+       }
+      }
+     },
+     "created_at": "2026-12-28 17:58:35.0",
+     "summary": null,
+     "rejected_reason": "Execution failure (Conflict): At instruction #3: Duplicate NFT token id: u64_1",
+     "source": "local"
+    }
+   },
+   "receipt": null,
+   "decoded": null
+  },
+  "a81bb48a296f7f3cd1622795ad4868376b9daee1d122b37e7d805c33a2cde530": {
+   "file": "evidence/esmeralda/refused-refund.json",
+   "transaction": {
+    "transaction": {
+     "transaction_id": "a81bb48a296f7f3cd1622795ad4868376b9daee1d122b37e7d805c33a2cde530",
+     "transaction": {
+      "V2": {
+       "body": {
+        "transaction": {
+         "network": 38,
+         "fee_instructions": [
+          {
+           "CallMethod": {
+            "call": {
+             "Address": "component_1aeea707550b5ccccb80ea786686cdbbfc1a4f496f50005b67affeb19d2e38ae"
+            },
+            "method": "pay_fee",
+            "args": [
+             {
+              "Literal": "1a005b8d80"
+             }
+            ]
+           }
+          }
+         ],
+         "instructions": [
+          {
+           "CallMethod": {
+            "call": {
+             "Address": "component_d716d35b368224a3d0c1cd77e3d9d102f53451f049347f2127a7f63211d84b92"
+            },
+            "method": "refund_expired",
+            "args": []
+           }
+          }
+         ],
+         "inputs": [
+          {
+           "substate_id": "resource_0101010101010101010101010101010101010101010101010101010101010101",
+           "version": null,
+           "is_write": true
+          },
+          {
+           "substate_id": "vault_1a29f5b06cc681175b158c147d708581e93ac97a1c88b27edf873d7397a3af70",
+           "version": null,
+           "is_write": true
+          },
+          {
+           "substate_id": "component_1aeea707550b5ccccb80ea786686cdbbfc1a4f496f50005b67affeb19d2e38ae",
+           "version": null,
+           "is_write": true
+          },
+          {
+           "substate_id": "resource_d7b65c1e636808c4832aef5fa46a610ab20c2d697498bcc6c1d1aa65fd9a6f0a",
+           "version": null,
+           "is_write": true
+          },
+          {
+           "substate_id": "vault_d72bb2732b154ebe946679f9b7cf7d505ecd36f88950830ec347ccd17e19cf95",
+           "version": null,
+           "is_write": true
+          },
+          {
+           "substate_id": "component_d716d35b368224a3d0c1cd77e3d9d102f53451f049347f2127a7f63211d84b92",
+           "version": null,
+           "is_write": true
+          }
+         ],
+         "min_epoch": null,
+         "max_epoch": 14251,
+         "main_signer": "SealSigner",
+         "dry_run": false,
+         "blob_hashes": [],
+         "blob_sizes": [],
+         "nonce": 0
+        },
+        "signatures": []
+       },
+       "seal_signature": {
+        "public_key": "96cb0c9c1438cdcd19927ea6c04d55e9a198293dd5b32575ab9e97901986033a",
+        "signature": "f24d9235ddfbdbf5cd82d6b25bfc53d17afe8f565f3d10e8f89c14a8029b3025220f0c8b3d44b08d5ad19e7e881740f305cebae77aaf651a3dc252becad85a81"
+       }
+      }
+     },
+     "created_at": "2026-12-28 17:58:54.0",
+     "summary": {
+      "outcome": "FeeIntentCommit",
+      "total_fees_paid": 2318,
+      "finalized_at": "2026-12-28 17:58:58.0"
+     },
+     "rejected_reason": null,
+     "source": "local"
+    }
+   },
+   "receipt": "h4IBgIKBg4ICgdiEWCAaKfWwbMaBF1sVjBR9cIWB6TrJehyIsn7fhz1zl6OvcAVYIOlQC55Bpdt5pq5fV0i9uG3dh6onB+6i0HgziXsVQz8wgICBhIICgdiEWCAaKfWwbMaBF1sVjBR9cIWB6TrJehyIsn7fhz1zl6OvcFggAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAABxc3RkLnZhdWx0LnBheV9mZWXYgaFmYW1vdW50GgBbjYCFGgBbjYAZCQ4AgaiCAYAIggKAGQHNggOAGJaCBIAZAz6CBYAY+oIGgBg0ggiAGQIoggmADxkJDhk3l1ggadDphKXz96XxxF45SaFp+u2G/LyruwVXvMaP3CFXBSw=",
+   "decoded": {
+    "outcome": "FeeIntentCommit",
+    "epoch": 14231,
+    "feePaid": 2318,
+    "upped": [
+     {
+      "id": "vault_1a29f5b06cc681175b158c147d708581e93ac97a1c88b27edf873d7397a3af70",
+      "version": 5,
+      "hash": "e9500b9e41a5db79a6ae5f5748bdb86ddd87aa2707eea2d07833897b15433f30"
+     }
+    ],
+    "events": [
+     {
+      "substate": "vault_1a29f5b06cc681175b158c147d708581e93ac97a1c88b27edf873d7397a3af70",
+      "template": "0000000000000000000000000000000000000000000000000000000000000000",
+      "topic": "std.vault.pay_fee",
+      "payload": {
+       "amount": 6000000
+      }
+     }
+    ]
+   }
+  },
+  "a601b0dd11b866029d5d4ceb49998102f3b403144c578474b218e45551aed95d": {
+   "file": "evidence/esmeralda/first-call.json",
+   "transaction": {
+    "transaction": {
+     "transaction_id": "a601b0dd11b866029d5d4ceb49998102f3b403144c578474b218e45551aed95d",
+     "transaction": {
+      "V2": {
+       "body": {
+        "transaction": {
+         "network": 38,
+         "fee_instructions": [
+          {
+           "CreateAccount": {
+            "owner_public_key": "6ee95c53edaf6e168a3bf7ada4ee5c885342dd14b70748cba03e14ab23014715",
+            "owner_rule": null,
+            "access_rules": null,
+            "bucket_workspace_id": null
+           }
+          },
+          {
+           "PutLastInstructionOutputOnWorkspace": {
+            "key": 0
+           }
+          },
+          {
+           "CallMethod": {
+            "call": {
+             "Address": "component_d716d35b368224a3d0c1cd77e3d9d102f53451f049347f2127a7f63211d84b92"
+            },
+            "method": "first_call",
+            "args": [
+             {
+              "Literal": "01"
+             },
+             {
+              "Literal": "07"
+             },
+             {
+              "Literal": "d8805820c8f395e69805b840a6ab82861478c5acceceb638e2cec86193fd59df529521c2"
+             },
+             {
+              "Literal": "65636c61696d"
+             },
+             {
+              "Literal": "1937ab"
+             },
+             {
+              "Literal": "81820081825820c0d58cc15b77092984c9ab30e0c23906be02b5a6157b0327d75c29f7ef4edd0c58203ddbafd04a51f075449a8e7230a3545c1b9e9f5c2f822fb7ddbc27003b75020a"
+             },
+             {
+              "Literal": "197530"
+             }
+            ]
+           }
+          },
+          {
+           "PutLastInstructionOutputOnWorkspace": {
+            "key": 1
+           }
+          },
+          {
+           "CallMethod": {
+            "call": {
+             "Workspace": 0
+            },
+            "method": "deposit",
+            "args": [
+             {
+              "Workspace": {
+               "id": 1,
+               "offset": null
+              }
+             }
+            ]
+           }
+          }
+         ],
+         "instructions": [],
+         "inputs": [
+          {
+           "substate_id": "resource_0101010101010101010101010101010101010101010101010101010101010101",
+           "version": null,
+           "is_write": true
+          },
+          {
+           "substate_id": "resource_d7b65c1e636808c4832aef5fa46a610ab20c2d697498bcc6c1d1aa65fd9a6f0a",
+           "version": null,
+           "is_write": true
+          },
+          {
+           "substate_id": "vault_d72bb2732b154ebe946679f9b7cf7d505ecd36f88950830ec347ccd17e19cf95",
+           "version": null,
+           "is_write": true
+          },
+          {
+           "substate_id": "component_d716d35b368224a3d0c1cd77e3d9d102f53451f049347f2127a7f63211d84b92",
+           "version": null,
+           "is_write": true
+          },
+          {
+           "substate_id": "resource_c8bb678a55d1677095500b866aeca28a441ca64d330d29bd0be0633c8733d956",
+           "version": null,
+           "is_write": true
+          },
+          {
+           "substate_id": "resource_c816903394076e73bdf6b6a38b2d28fe02b9dcea72250b7013a5df1bf6f560cc",
+           "version": null,
+           "is_write": true
+          },
+          {
+           "substate_id": "component_c8f395e69805b840a6ab82861478c5acceceb638e2cec86193fd59df529521c2",
+           "version": null,
+           "is_write": true
+          }
+         ],
+         "min_epoch": null,
+         "max_epoch": 14251,
+         "main_signer": "SealSigner",
+         "dry_run": false,
+         "blob_hashes": [],
+         "blob_sizes": [],
+         "nonce": 0
+        },
+        "signatures": []
+       },
+       "seal_signature": {
+        "public_key": "6ee95c53edaf6e168a3bf7ada4ee5c885342dd14b70748cba03e14ab23014715",
+        "signature": "f2c17f169a477127ede7109978ad726dfe5c29499f78ae4df26bd1184b165550413b8c633e19bf5c6c916766db2c566d5d52285a9d33578e77885b2174fba884"
+       }
+      }
+     },
+     "created_at": "2026-12-28 17:57:33.0",
+     "summary": {
+      "outcome": "Commit",
+      "total_fees_paid": 10309,
+      "finalized_at": "2026-12-28 17:57:42.0"
+     },
+     "rejected_reason": null,
+     "source": "local"
+    }
+   },
+   "receipt": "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",
+   "decoded": {
+    "outcome": "Commit",
+    "epoch": 14231,
+    "feePaid": 10309,
+    "upped": [
+     {
+      "id": "component_19ffaa0faa44e63825d5a4cd82c6eecbd6c105de3e6d4459d4b6077f0c343326",
+      "version": 0,
+      "hash": "54587ce2538a196c97b822f892df1fb71f94ea061c333b0e34a7ea8710737d3c"
+     },
+     {
+      "id": "nft_d7b65c1e636808c4832aef5fa46a610ab20c2d697498bcc6c1d1aa65fd9a6f0a_u64_1",
+      "version": 0,
+      "hash": "e66fee6a000ed8cf848cd0fb9838f21e168189e502e54e9b8726854044bad0e9"
+     },
+     {
+      "id": "nft_d7b65c1e636808c4832aef5fa46a610ab20c2d697498bcc6c1d1aa65fd9a6f0a_uuid_6ee95c53edaf6e168a3bf7ada4ee5c885342dd14b70748cba03e14ab23014715",
+      "version": 0,
+      "hash": "e66fee6a000ed8cf848cd0fb9838f21e168189e502e54e9b8726854044bad0e9"
+     },
+     {
+      "id": "nft_c816903394076e73bdf6b6a38b2d28fe02b9dcea72250b7013a5df1bf6f560cc_uuid_6ee95c53edaf6e168a3bf7ada4ee5c885342dd14b70748cba03e14ab23014715",
+      "version": 0,
+      "hash": "e66fee6a000ed8cf848cd0fb9838f21e168189e502e54e9b8726854044bad0e9"
+     },
+     {
+      "id": "resource_c8bb678a55d1677095500b866aeca28a441ca64d330d29bd0be0633c8733d956",
+      "version": 1,
+      "hash": "0b2f11e9745c1e47ed6232f419a75b82fb0206c27092287f3918c019933fd05f"
+     },
+     {
+      "id": "component_c8f395e69805b840a6ab82861478c5acceceb638e2cec86193fd59df529521c2",
+      "version": 1,
+      "hash": "9efa2f6478d0f6c8b095f8f77583425c9ed498a4e22bc4c959332096e34b8bef"
+     },
+     {
+      "id": "vault_d72bb2732b154ebe946679f9b7cf7d505ecd36f88950830ec347ccd17e19cf95",
+      "version": 1,
+      "hash": "dbe99e3c7fc637e4861c3b7abe4f4f9ca4b5ad9da888ca6a03212f61e75f1f95"
+     },
+     {
+      "id": "component_d716d35b368224a3d0c1cd77e3d9d102f53451f049347f2127a7f63211d84b92",
+      "version": 1,
+      "hash": "2200a0b23bf464e0bd7a069ff5617248a8112300b7880fe03d389275e1488527"
+     },
+     {
+      "id": "vault_19f047cae5abaebedc06a9a8444f78cf78b22bc240c0adf42b92056148925e5f",
+      "version": 0,
+      "hash": "84ec64195de213e2f5e204f23e0df9ab9ca8c44624c705a2c23f34ab9dcebcfc"
+     }
+    ],
+    "events": [
+     {
+      "substate": "component_19ffaa0faa44e63825d5a4cd82c6eecbd6c105de3e6d4459d4b6077f0c343326",
+      "template": "0000000000000000000000000000000000000000000000000000000000000000",
+      "topic": "std.component.created",
+      "payload": {}
+     },
+     {
+      "substate": "resource_d7b65c1e636808c4832aef5fa46a610ab20c2d697498bcc6c1d1aa65fd9a6f0a",
+      "template": "9f152d2938172ff293e10bd9a3fee3147c4af33754e2a0afb7b667a18e67d8c2",
+      "topic": "std.resource.mint",
+      "payload": {
+       "amount": 1
+      }
+     },
+     {
+      "substate": "resource_d7b65c1e636808c4832aef5fa46a610ab20c2d697498bcc6c1d1aa65fd9a6f0a",
+      "template": "9f152d2938172ff293e10bd9a3fee3147c4af33754e2a0afb7b667a18e67d8c2",
+      "topic": "std.resource.mint",
+      "payload": {
+       "amount": 1
+      }
+     },
+     {
+      "substate": "resource_c816903394076e73bdf6b6a38b2d28fe02b9dcea72250b7013a5df1bf6f560cc",
+      "template": "5d1d768204ce8a39ec354e3cfd787cda585498e7a26f830546990d338bc8210e",
+      "topic": "std.resource.mint",
+      "payload": {
+       "amount": 1
+      }
+     },
+     {
+      "substate": "component_c8f395e69805b840a6ab82861478c5acceceb638e2cec86193fd59df529521c2",
+      "template": "5d1d768204ce8a39ec354e3cfd787cda585498e7a26f830546990d338bc8210e",
+      "topic": "OotlebookChips.claimed",
+      "payload": {
+       "amount": "1000000000"
+      }
+     },
+     {
+      "substate": "resource_c8bb678a55d1677095500b866aeca28a441ca64d330d29bd0be0633c8733d956",
+      "template": "5d1d768204ce8a39ec354e3cfd787cda585498e7a26f830546990d338bc8210e",
+      "topic": "std.resource.mint",
+      "payload": {
+       "amount": 1000000000
+      }
+     },
+     {
+      "substate": "component_c8f395e69805b840a6ab82861478c5acceceb638e2cec86193fd59df529521c2",
+      "template": "5d1d768204ce8a39ec354e3cfd787cda585498e7a26f830546990d338bc8210e",
+      "topic": "std.component.updated",
+      "payload": {}
+     },
+     {
+      "substate": "vault_d72bb2732b154ebe946679f9b7cf7d505ecd36f88950830ec347ccd17e19cf95",
+      "template": "9f152d2938172ff293e10bd9a3fee3147c4af33754e2a0afb7b667a18e67d8c2",
+      "topic": "std.vault.pay_fee",
+      "payload": {
+       "amount": 30000
+      }
+     },
+     {
+      "substate": "component_d716d35b368224a3d0c1cd77e3d9d102f53451f049347f2127a7f63211d84b92",
+      "template": "9f152d2938172ff293e10bd9a3fee3147c4af33754e2a0afb7b667a18e67d8c2",
+      "topic": "FirstCallSponsor.first_call",
+      "payload": {
+       "campaign_id": "7",
+       "invite_id": "1",
+       "target_component": "component_c8f395e69805b840a6ab82861478c5acceceb638e2cec86193fd59df529521c2",
+       "target_method": "claim",
+       "user": "6ee95c53edaf6e168a3bf7ada4ee5c885342dd14b70748cba03e14ab23014715"
+      }
+     },
+     {
+      "substate": "component_d716d35b368224a3d0c1cd77e3d9d102f53451f049347f2127a7f63211d84b92",
+      "template": "9f152d2938172ff293e10bd9a3fee3147c4af33754e2a0afb7b667a18e67d8c2",
+      "topic": "std.component.updated",
+      "payload": {}
+     },
+     {
+      "substate": "vault_19f047cae5abaebedc06a9a8444f78cf78b22bc240c0adf42b92056148925e5f",
+      "template": "0000000000000000000000000000000000000000000000000000000000000000",
+      "topic": "std.vault.deposit",
+      "payload": {
+       "amount": 1000000000
+      }
+     },
+     {
+      "substate": "component_19ffaa0faa44e63825d5a4cd82c6eecbd6c105de3e6d4459d4b6077f0c343326",
+      "template": "0000000000000000000000000000000000000000000000000000000000000000",
+      "topic": "std.component.updated",
+      "payload": {}
+     }
+    ]
+   }
+  },
+  "6b0ae8375cf17ae371c27fb76422276393fca67b666ad9a1df22af3a91639222": {
+   "file": "evidence/refused/wrong-signer.json",
+   "transaction": {
+    "transaction": {
+     "transaction_id": "6b0ae8375cf17ae371c27fb76422276393fca67b666ad9a1df22af3a91639222",
+     "transaction": {
+      "V2": {
+       "body": {
+        "transaction": {
+         "network": 38,
+         "fee_instructions": [
+          {
+           "CreateAccount": {
+            "owner_public_key": "3af4f0f016c72d42cdd9884ce4831361667fc9030f21f84f294441e6d9b2994b",
+            "owner_rule": null,
+            "access_rules": null,
+            "bucket_workspace_id": null
+           }
+          },
+          {
+           "PutLastInstructionOutputOnWorkspace": {
+            "key": 0
+           }
+          },
+          {
+           "CallMethod": {
+            "call": {
+             "Address": "component_d716d35b368224a3d0c1cd77e3d9d102f53451f049347f2127a7f63211d84b92"
+            },
+            "method": "first_call",
+            "args": [
+             {
+              "Literal": "03"
+             },
+             {
+              "Literal": "07"
+             },
+             {
+              "Literal": "d8805820c8f395e69805b840a6ab82861478c5acceceb638e2cec86193fd59df529521c2"
+             },
+             {
+              "Literal": "65636c61696d"
+             },
+             {
+              "Literal": "1937ab"
+             },
+             {
+              "Literal": "81820081825820c8f01fdc7552e786f62c3f2da90b146c9826ce77b58c17637dcb32fe617aff4f5820f987072c6cae504dea2ee6f5e761e5cc5359fb77d82a9b5a9fb8959835b92a03"
+             },
+             {
+              "Literal": "197530"
+             }
+            ]
+           }
+          },
+          {
+           "PutLastInstructionOutputOnWorkspace": {
+            "key": 1
+           }
+          },
+          {
+           "CallMethod": {
+            "call": {
+             "Workspace": 0
+            },
+            "method": "deposit",
+            "args": [
+             {
+              "Workspace": {
+               "id": 1,
+               "offset": null
+              }
+             }
+            ]
+           }
+          }
+         ],
+         "instructions": [],
+         "inputs": [
+          {
+           "substate_id": "resource_0101010101010101010101010101010101010101010101010101010101010101",
+           "version": null,
+           "is_write": true
+          },
+          {
+           "substate_id": "resource_d7b65c1e636808c4832aef5fa46a610ab20c2d697498bcc6c1d1aa65fd9a6f0a",
+           "version": null,
+           "is_write": true
+          },
+          {
+           "substate_id": "vault_d72bb2732b154ebe946679f9b7cf7d505ecd36f88950830ec347ccd17e19cf95",
+           "version": null,
+           "is_write": true
+          },
+          {
+           "substate_id": "component_d716d35b368224a3d0c1cd77e3d9d102f53451f049347f2127a7f63211d84b92",
+           "version": null,
+           "is_write": true
+          },
+          {
+           "substate_id": "resource_c8bb678a55d1677095500b866aeca28a441ca64d330d29bd0be0633c8733d956",
+           "version": null,
+           "is_write": true
+          },
+          {
+           "substate_id": "resource_c816903394076e73bdf6b6a38b2d28fe02b9dcea72250b7013a5df1bf6f560cc",
+           "version": null,
+           "is_write": true
+          },
+          {
+           "substate_id": "component_c8f395e69805b840a6ab82861478c5acceceb638e2cec86193fd59df529521c2",
+           "version": null,
+           "is_write": true
+          }
+         ],
+         "min_epoch": null,
+         "max_epoch": 14251,
+         "main_signer": "SealSigner",
+         "dry_run": false,
+         "blob_hashes": [],
+         "blob_sizes": [],
+         "nonce": 0
+        },
+        "signatures": []
+       },
+       "seal_signature": {
+        "public_key": "3af4f0f016c72d42cdd9884ce4831361667fc9030f21f84f294441e6d9b2994b",
+        "signature": "28c0af267898bbfba99dc259898ce043d1bfb0f6f7887e82e79e699111776b70477a60a58292884c40ba61c8273148eb0f4d237d2a11295b6701cd0d71eadf80"
+       }
+      }
+     },
+     "created_at": "2026-12-28 17:58:10.0",
+     "summary": null,
+     "rejected_reason": "Execution failure (TemplateError): At instruction #3: Template error: invalid operator signature",
+     "source": "local"
+    }
+   },
+   "receipt": null,
+   "decoded": null
+  },
+  "e94e7a0bb6205dc20c16c49601a7436976b93abb0467be240584901f3fae7a84": {
+   "file": "evidence/refused/expired-invite.json",
+   "transaction": {
+    "transaction": {
+     "transaction_id": "e94e7a0bb6205dc20c16c49601a7436976b93abb0467be240584901f3fae7a84",
+     "transaction": {
+      "V2": {
+       "body": {
+        "transaction": {
+         "network": 38,
+         "fee_instructions": [
+          {
+           "CreateAccount": {
+            "owner_public_key": "3af4f0f016c72d42cdd9884ce4831361667fc9030f21f84f294441e6d9b2994b",
+            "owner_rule": null,
+            "access_rules": null,
+            "bucket_workspace_id": null
+           }
+          },
+          {
+           "PutLastInstructionOutputOnWorkspace": {
+            "key": 0
+           }
+          },
+          {
+           "CallMethod": {
+            "call": {
+             "Address": "component_d716d35b368224a3d0c1cd77e3d9d102f53451f049347f2127a7f63211d84b92"
+            },
+            "method": "first_call",
+            "args": [
+             {
+              "Literal": "03"
+             },
+             {
+              "Literal": "07"
+             },
+             {
+              "Literal": "d8805820c8f395e69805b840a6ab82861478c5acceceb638e2cec86193fd59df529521c2"
+             },
+             {
+              "Literal": "65636c61696d"
+             },
+             {
+              "Literal": "193796"
+             },
+             {
+              "Literal": "81820081825820b22aa0e6331ce0f7616370dc07a4d6f7fbc4ef448eabf5634ce8f4cce8d70429582081d5ea09ae3d5fee0a173d8b93bbdd7b822556217fd2e2953b69a3df75f7d70c"
+             },
+             {
+              "Literal": "197530"
+             }
+            ]
+           }
+          },
+          {
+           "PutLastInstructionOutputOnWorkspace": {
+            "key": 1
+           }
+          },
+          {
+           "CallMethod": {
+            "call": {
+             "Workspace": 0
+            },
+            "method": "deposit",
+            "args": [
+             {
+              "Workspace": {
+               "id": 1,
+               "offset": null
+              }
+             }
+            ]
+           }
+          }
+         ],
+         "instructions": [],
+         "inputs": [
+          {
+           "substate_id": "resource_0101010101010101010101010101010101010101010101010101010101010101",
+           "version": null,
+           "is_write": true
+          },
+          {
+           "substate_id": "resource_d7b65c1e636808c4832aef5fa46a610ab20c2d697498bcc6c1d1aa65fd9a6f0a",
+           "version": null,
+           "is_write": true
+          },
+          {
+           "substate_id": "vault_d72bb2732b154ebe946679f9b7cf7d505ecd36f88950830ec347ccd17e19cf95",
+           "version": null,
+           "is_write": true
+          },
+          {
+           "substate_id": "component_d716d35b368224a3d0c1cd77e3d9d102f53451f049347f2127a7f63211d84b92",
+           "version": null,
+           "is_write": true
+          },
+          {
+           "substate_id": "resource_c8bb678a55d1677095500b866aeca28a441ca64d330d29bd0be0633c8733d956",
+           "version": null,
+           "is_write": true
+          },
+          {
+           "substate_id": "resource_c816903394076e73bdf6b6a38b2d28fe02b9dcea72250b7013a5df1bf6f560cc",
+           "version": null,
+           "is_write": true
+          },
+          {
+           "substate_id": "component_c8f395e69805b840a6ab82861478c5acceceb638e2cec86193fd59df529521c2",
+           "version": null,
+           "is_write": true
+          }
+         ],
+         "min_epoch": null,
+         "max_epoch": 14251,
+         "main_signer": "SealSigner",
+         "dry_run": false,
+         "blob_hashes": [],
+         "blob_sizes": [],
+         "nonce": 0
+        },
+        "signatures": []
+       },
+       "seal_signature": {
+        "public_key": "3af4f0f016c72d42cdd9884ce4831361667fc9030f21f84f294441e6d9b2994b",
+        "signature": "807840e72a60e29b97927f0f47fdf5953fc307d1fe50074243dfac1b4b945120172079fe65e7d32fbdcb2c316d13b2ea73022cef0bbd0cf865d363528d1dcd8c"
+       }
+      }
+     },
+     "created_at": "2026-12-28 17:58:47.0",
+     "summary": null,
+     "rejected_reason": "Execution failure (TemplateError): At instruction #3: Template error: invite expired",
+     "source": "local"
+    }
+   },
+   "receipt": null,
+   "decoded": null
+  },
+  "ac1ea44d3e1f6deb8c550278f9f1a6a6798dcab08de475a20faad0c2249d45d4": {
+   "file": "evidence/refused/wrong-method.json",
+   "transaction": {
+    "transaction": {
+     "transaction_id": "ac1ea44d3e1f6deb8c550278f9f1a6a6798dcab08de475a20faad0c2249d45d4",
+     "transaction": {
+      "V2": {
+       "body": {
+        "transaction": {
+         "network": 38,
+         "fee_instructions": [
+          {
+           "CreateAccount": {
+            "owner_public_key": "3af4f0f016c72d42cdd9884ce4831361667fc9030f21f84f294441e6d9b2994b",
+            "owner_rule": null,
+            "access_rules": null,
+            "bucket_workspace_id": null
+           }
+          },
+          {
+           "PutLastInstructionOutputOnWorkspace": {
+            "key": 0
+           }
+          },
+          {
+           "CallMethod": {
+            "call": {
+             "Address": "component_d716d35b368224a3d0c1cd77e3d9d102f53451f049347f2127a7f63211d84b92"
+            },
+            "method": "first_call",
+            "args": [
+             {
+              "Literal": "03"
+             },
+             {
+              "Literal": "07"
+             },
+             {
+              "Literal": "d8805820c8f395e69805b840a6ab82861478c5acceceb638e2cec86193fd59df529521c2"
+             },
+             {
+              "Literal": "636e6577"
+             },
+             {
+              "Literal": "1937ab"
+             },
+             {
+              "Literal": "8182008182582050fa0febbd0523ab627cd6334f1d5ac009258e40f034bcfb8fa5510ea4b56c7d5820fdb8bf32c3965c9cf13142fb9ca3feb2539c709653d721cf31195b8bdd379e04"
+             },
+             {
+              "Literal": "197530"
+             }
+            ]
+           }
+          },
+          {
+           "PutLastInstructionOutputOnWorkspace": {
+            "key": 1
+           }
+          },
+          {
+           "CallMethod": {
+            "call": {
+             "Workspace": 0
+            },
+            "method": "deposit",
+            "args": [
+             {
+              "Workspace": {
+               "id": 1,
+               "offset": null
+              }
+             }
+            ]
+           }
+          }
+         ],
+         "instructions": [],
+         "inputs": [
+          {
+           "substate_id": "resource_0101010101010101010101010101010101010101010101010101010101010101",
+           "version": null,
+           "is_write": true
+          },
+          {
+           "substate_id": "resource_d7b65c1e636808c4832aef5fa46a610ab20c2d697498bcc6c1d1aa65fd9a6f0a",
+           "version": null,
+           "is_write": true
+          },
+          {
+           "substate_id": "vault_d72bb2732b154ebe946679f9b7cf7d505ecd36f88950830ec347ccd17e19cf95",
+           "version": null,
+           "is_write": true
+          },
+          {
+           "substate_id": "component_d716d35b368224a3d0c1cd77e3d9d102f53451f049347f2127a7f63211d84b92",
+           "version": null,
+           "is_write": true
+          },
+          {
+           "substate_id": "resource_c8bb678a55d1677095500b866aeca28a441ca64d330d29bd0be0633c8733d956",
+           "version": null,
+           "is_write": true
+          },
+          {
+           "substate_id": "resource_c816903394076e73bdf6b6a38b2d28fe02b9dcea72250b7013a5df1bf6f560cc",
+           "version": null,
+           "is_write": true
+          },
+          {
+           "substate_id": "component_c8f395e69805b840a6ab82861478c5acceceb638e2cec86193fd59df529521c2",
+           "version": null,
+           "is_write": true
+          }
+         ],
+         "min_epoch": null,
+         "max_epoch": 14251,
+         "main_signer": "SealSigner",
+         "dry_run": false,
+         "blob_hashes": [],
+         "blob_sizes": [],
+         "nonce": 0
+        },
+        "signatures": []
+       },
+       "seal_signature": {
+        "public_key": "3af4f0f016c72d42cdd9884ce4831361667fc9030f21f84f294441e6d9b2994b",
+        "signature": "bec82157873ded0cae062f71186b0660d0fa8a8c6c1ddc9555854a55dec90012a86e23a98c5fe2d59963f0297af0ed9115cf20338ce32f9a0e2fbea43d031385"
+       }
+      }
+     },
+     "created_at": "2026-12-28 17:58:02.0",
+     "summary": null,
+     "rejected_reason": "Execution failure (TemplateError): At instruction #3: Template error: target method is not allowlisted",
+     "source": "local"
+    }
+   },
+   "receipt": null,
+   "decoded": null
+  },
+  "f5377fe69192914f609d5a341c9068c2179ccbdcb2723c92481183464a343e4c": {
+   "file": "evidence/refused/fee-over-cap.json",
+   "transaction": {
+    "transaction": {
+     "transaction_id": "f5377fe69192914f609d5a341c9068c2179ccbdcb2723c92481183464a343e4c",
+     "transaction": {
+      "V2": {
+       "body": {
+        "transaction": {
+         "network": 38,
+         "fee_instructions": [
+          {
+           "CreateAccount": {
+            "owner_public_key": "3af4f0f016c72d42cdd9884ce4831361667fc9030f21f84f294441e6d9b2994b",
+            "owner_rule": null,
+            "access_rules": null,
+            "bucket_workspace_id": null
+           }
+          },
+          {
+           "PutLastInstructionOutputOnWorkspace": {
+            "key": 0
+           }
+          },
+          {
+           "CallMethod": {
+            "call": {
+             "Address": "component_d716d35b368224a3d0c1cd77e3d9d102f53451f049347f2127a7f63211d84b92"
+            },
+            "method": "first_call",
+            "args": [
+             {
+              "Literal": "03"
+             },
+             {
+              "Literal": "07"
+             },
+             {
+              "Literal": "d8805820c8f395e69805b840a6ab82861478c5acceceb638e2cec86193fd59df529521c2"
+             },
+             {
+              "Literal": "65636c61696d"
+             },
+             {
+              "Literal": "1937ab"
+             },
+             {
+              "Literal": "81820081825820bccd012f68a285d6524c17afead5d3e2e7cc398bffd4c32175b16f3ca907240d58200552e50ed7c61684e0f1fb67705efbcc38a24f1a9bb3470b4b801450c84e1602"
+             },
+             {
+              "Literal": "19c351"
+             }
+            ]
+           }
+          },
+          {
+           "PutLastInstructionOutputOnWorkspace": {
+            "key": 1
+           }
+          },
+          {
+           "CallMethod": {
+            "call": {
+             "Workspace": 0
+            },
+            "method": "deposit",
+            "args": [
+             {
+              "Workspace": {
+               "id": 1,
+               "offset": null
+              }
+             }
+            ]
+           }
+          }
+         ],
+         "instructions": [],
+         "inputs": [
+          {
+           "substate_id": "resource_0101010101010101010101010101010101010101010101010101010101010101",
+           "version": null,
+           "is_write": true
+          },
+          {
+           "substate_id": "resource_d7b65c1e636808c4832aef5fa46a610ab20c2d697498bcc6c1d1aa65fd9a6f0a",
+           "version": null,
+           "is_write": true
+          },
+          {
+           "substate_id": "vault_d72bb2732b154ebe946679f9b7cf7d505ecd36f88950830ec347ccd17e19cf95",
+           "version": null,
+           "is_write": true
+          },
+          {
+           "substate_id": "component_d716d35b368224a3d0c1cd77e3d9d102f53451f049347f2127a7f63211d84b92",
+           "version": null,
+           "is_write": true
+          },
+          {
+           "substate_id": "resource_c8bb678a55d1677095500b866aeca28a441ca64d330d29bd0be0633c8733d956",
+           "version": null,
+           "is_write": true
+          },
+          {
+           "substate_id": "resource_c816903394076e73bdf6b6a38b2d28fe02b9dcea72250b7013a5df1bf6f560cc",
+           "version": null,
+           "is_write": true
+          },
+          {
+           "substate_id": "component_c8f395e69805b840a6ab82861478c5acceceb638e2cec86193fd59df529521c2",
+           "version": null,
+           "is_write": true
+          }
+         ],
+         "min_epoch": null,
+         "max_epoch": 14251,
+         "main_signer": "SealSigner",
+         "dry_run": false,
+         "blob_hashes": [],
+         "blob_sizes": [],
+         "nonce": 0
+        },
+        "signatures": []
+       },
+       "seal_signature": {
+        "public_key": "3af4f0f016c72d42cdd9884ce4831361667fc9030f21f84f294441e6d9b2994b",
+        "signature": "3e5a443f34bbace991478152f033776843db422d8f7a70c640a443d8bf84c44fca56893d4b93d6c593e4504cbdb5af9952b39a0a0dede1407a07318540057286"
+       }
+      }
+     },
+     "created_at": "2026-12-28 17:58:06.0",
+     "summary": null,
+     "rejected_reason": "Execution failure (TemplateError): At instruction #3: Template error: fee is over the per-call cap",
+     "source": "local"
+    }
+   },
+   "receipt": null,
+   "decoded": null
+  },
+  "ecce8c4745587a31c05b183d7269568d862622a36758def033a0c47ce2c5c797": {
+   "file": "evidence/refused/excluded-key.json",
+   "transaction": {
+    "transaction": {
+     "transaction_id": "ecce8c4745587a31c05b183d7269568d862622a36758def033a0c47ce2c5c797",
+     "transaction": {
+      "V2": {
+       "body": {
+        "transaction": {
+         "network": 38,
+         "fee_instructions": [
+          {
+           "CreateAccount": {
+            "owner_public_key": "34877bb424c95d7cac735c01359eaf32de865315e720ed4681428a4b638b9b6b",
+            "owner_rule": null,
+            "access_rules": null,
+            "bucket_workspace_id": null
+           }
+          },
+          {
+           "PutLastInstructionOutputOnWorkspace": {
+            "key": 0
+           }
+          },
+          {
+           "CallMethod": {
+            "call": {
+             "Address": "component_d716d35b368224a3d0c1cd77e3d9d102f53451f049347f2127a7f63211d84b92"
+            },
+            "method": "first_call",
+            "args": [
+             {
+              "Literal": "03"
+             },
+             {
+              "Literal": "07"
+             },
+             {
+              "Literal": "d8805820c8f395e69805b840a6ab82861478c5acceceb638e2cec86193fd59df529521c2"
+             },
+             {
+              "Literal": "65636c61696d"
+             },
+             {
+              "Literal": "1937ab"
+             },
+             {
+              "Literal": "81820081825820ce7e01a395a4d4b65610d611c355c188562564569138a6dc612a25803248fa235820600d7f039064ed17c392454c8211234a20ced49a38316cdad3ed75025e7a730a"
+             },
+             {
+              "Literal": "197530"
+             }
+            ]
+           }
+          },
+          {
+           "PutLastInstructionOutputOnWorkspace": {
+            "key": 1
+           }
+          },
+          {
+           "CallMethod": {
+            "call": {
+             "Workspace": 0
+            },
+            "method": "deposit",
+            "args": [
+             {
+              "Workspace": {
+               "id": 1,
+               "offset": null
+              }
+             }
+            ]
+           }
+          }
+         ],
+         "instructions": [],
+         "inputs": [
+          {
+           "substate_id": "resource_0101010101010101010101010101010101010101010101010101010101010101",
+           "version": null,
+           "is_write": true
+          },
+          {
+           "substate_id": "resource_d7b65c1e636808c4832aef5fa46a610ab20c2d697498bcc6c1d1aa65fd9a6f0a",
+           "version": null,
+           "is_write": true
+          },
+          {
+           "substate_id": "vault_d72bb2732b154ebe946679f9b7cf7d505ecd36f88950830ec347ccd17e19cf95",
+           "version": null,
+           "is_write": true
+          },
+          {
+           "substate_id": "component_d716d35b368224a3d0c1cd77e3d9d102f53451f049347f2127a7f63211d84b92",
+           "version": null,
+           "is_write": true
+          },
+          {
+           "substate_id": "resource_c8bb678a55d1677095500b866aeca28a441ca64d330d29bd0be0633c8733d956",
+           "version": null,
+           "is_write": true
+          },
+          {
+           "substate_id": "resource_c816903394076e73bdf6b6a38b2d28fe02b9dcea72250b7013a5df1bf6f560cc",
+           "version": null,
+           "is_write": true
+          },
+          {
+           "substate_id": "component_c8f395e69805b840a6ab82861478c5acceceb638e2cec86193fd59df529521c2",
+           "version": null,
+           "is_write": true
+          },
+          {
+           "substate_id": "vault_9e96cf468090e383aa684110ecd4439da8eef8fa484f7320c60d40c19748a8c1",
+           "version": null,
+           "is_write": true
+          },
+          {
+           "substate_id": "component_9eb135faf95357227bbc6ab404e0ab8acaf69c5dd81624bf6e62bfd518ba351b",
+           "version": null,
+           "is_write": true
+          }
+         ],
+         "min_epoch": null,
+         "max_epoch": 14251,
+         "main_signer": "SealSigner",
+         "dry_run": false,
+         "blob_hashes": [],
+         "blob_sizes": [],
+         "nonce": 0
+        },
+        "signatures": []
+       },
+       "seal_signature": {
+        "public_key": "34877bb424c95d7cac735c01359eaf32de865315e720ed4681428a4b638b9b6b",
+        "signature": "928fd38ffa9c8d93373e5cb51ee535ff87057ba44459b5cc23a4175027bba858deaffeb7db4bafea8d7c84015d1c49453200701508e26834fc132a0dd10e7b8f"
+       }
+      }
+     },
+     "created_at": "2026-12-28 17:58:51.0",
+     "summary": null,
+     "rejected_reason": "Execution failure (TemplateError): At instruction #3: Template error: signer is excluded",
+     "source": "local"
+    }
+   },
+   "receipt": null,
+   "decoded": null
+  },
+  "66918a49dd5b70e941c99b4cb9fb477ca371d56913c95feb4674293370fecacc": {
+   "file": "evidence/refused/refund-by-stranger.json",
+   "transaction": {
+    "transaction": {
+     "transaction_id": "66918a49dd5b70e941c99b4cb9fb477ca371d56913c95feb4674293370fecacc",
+     "transaction": {
+      "V2": {
+       "body": {
+        "transaction": {
+         "network": 38,
+         "fee_instructions": [
+          {
+           "CallMethod": {
+            "call": {
+             "Address": "component_9eb135faf95357227bbc6ab404e0ab8acaf69c5dd81624bf6e62bfd518ba351b"
+            },
+            "method": "pay_fee",
+            "args": [
+             {
+              "Literal": "1a005b8d80"
+             }
+            ]
+           }
+          }
+         ],
+         "instructions": [
+          {
+           "CallMethod": {
+            "call": {
+             "Address": "component_d716d35b368224a3d0c1cd77e3d9d102f53451f049347f2127a7f63211d84b92"
+            },
+            "method": "refund_expired",
+            "args": []
+           }
+          }
+         ],
+         "inputs": [
+          {
+           "substate_id": "resource_0101010101010101010101010101010101010101010101010101010101010101",
+           "version": null,
+           "is_write": true
+          },
+          {
+           "substate_id": "vault_9e96cf468090e383aa684110ecd4439da8eef8fa484f7320c60d40c19748a8c1",
+           "version": null,
+           "is_write": true
+          },
+          {
+           "substate_id": "component_9eb135faf95357227bbc6ab404e0ab8acaf69c5dd81624bf6e62bfd518ba351b",
+           "version": null,
+           "is_write": true
+          },
+          {
+           "substate_id": "resource_d7b65c1e636808c4832aef5fa46a610ab20c2d697498bcc6c1d1aa65fd9a6f0a",
+           "version": null,
+           "is_write": true
+          },
+          {
+           "substate_id": "vault_d72bb2732b154ebe946679f9b7cf7d505ecd36f88950830ec347ccd17e19cf95",
+           "version": null,
+           "is_write": true
+          },
+          {
+           "substate_id": "component_d716d35b368224a3d0c1cd77e3d9d102f53451f049347f2127a7f63211d84b92",
+           "version": null,
+           "is_write": true
+          }
+         ],
+         "min_epoch": null,
+         "max_epoch": 14251,
+         "main_signer": "SealSigner",
+         "dry_run": false,
+         "blob_hashes": [],
+         "blob_sizes": [],
+         "nonce": 0
+        },
+        "signatures": []
+       },
+       "seal_signature": {
+        "public_key": "34877bb424c95d7cac735c01359eaf32de865315e720ed4681428a4b638b9b6b",
+        "signature": "122a9737fc2499562a18e0b54f8036d2b7ae903e3fac51167a5126d16b76fb1da3cba10dfd5d90403a617735c62795755502948bae9b3422adcd30ecff32138b"
+       }
+      }
+     },
+     "created_at": "2026-12-28 17:58:58.0",
+     "summary": {
+      "outcome": "FeeIntentCommit",
+      "total_fees_paid": 2018,
+      "finalized_at": "2026-12-28 17:59:07.0"
+     },
+     "rejected_reason": null,
+     "source": "local"
+    }
+   },
+   "receipt": "h4IBgIKBg4ICgdiEWCCels9GgJDjg6poQRDs1EOdqO74+khPcyDGDUDBl0iowQJYICGeMQPH6aNq3jZbAEx5fvJPrkyUM2lF46uH7IA4tzrngICBhIICgdiEWCCels9GgJDjg6poQRDs1EOdqO74+khPcyDGDUDBl0iowVggAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAABxc3RkLnZhdWx0LnBheV9mZWXYgaFmYW1vdW50GgBbjYCFGgBbjYAZB+IAgaiCAYAGggKAGQHNggOAGJaCBIAZAz6CBYAY+oIGgA2CCIAZASWCCYAPGQfiGTeXWCCPmc5CBZYLukRcvIBe+jkiCRyDOLkCJfYS6YjFjV2lZA==",
+   "decoded": {
+    "outcome": "FeeIntentCommit",
+    "epoch": 14231,
+    "feePaid": 2018,
+    "upped": [
+     {
+      "id": "vault_9e96cf468090e383aa684110ecd4439da8eef8fa484f7320c60d40c19748a8c1",
+      "version": 2,
+      "hash": "219e3103c7e9a36ade365b004c797ef24fae4c94336945e3ab87ec8038b73ae7"
+     }
+    ],
+    "events": [
+     {
+      "substate": "vault_9e96cf468090e383aa684110ecd4439da8eef8fa484f7320c60d40c19748a8c1",
+      "template": "0000000000000000000000000000000000000000000000000000000000000000",
+      "topic": "std.vault.pay_fee",
+      "payload": {
+       "amount": 6000000
+      }
+     }
+    ]
+   }
+  }
+ }
+}
