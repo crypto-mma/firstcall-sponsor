@@ -1,0 +1,141 @@
+{
+ "transaction": {
+  "transaction": {
+   "transaction_id": "c4dbfccba5066534686c6c25b6763111d450540f8bfa03ff04abc865d9bed880",
+   "transaction": {
+    "V2": {
+     "body": {
+      "transaction": {
+       "network": 38,
+       "fee_instructions": [
+        {
+         "CallMethod": {
+          "call": {
+           "Address": "component_1aeea707550b5ccccb80ea786686cdbbfc1a4f496f50005b67affeb19d2e38ae"
+          },
+          "method": "pay_fee",
+          "args": [
+           {
+            "Literal": "1a005b8d80"
+           }
+          ]
+         }
+        }
+       ],
+       "instructions": [
+        {
+         "CallMethod": {
+          "call": {
+           "Address": "component_1aeea707550b5ccccb80ea786686cdbbfc1a4f496f50005b67affeb19d2e38ae"
+          },
+          "method": "withdraw",
+          "args": [
+           {
+            "Literal": "d88358200101010101010101010101010101010101010101010101010101010101010101"
+           },
+           {
+            "Literal": "1a004c4b40"
+           }
+          ]
+         }
+        },
+        {
+         "PutLastInstructionOutputOnWorkspace": {
+          "key": 0
+         }
+        },
+        {
+         "CallFunction": {
+          "address": "9f152d2938172ff293e10bd9a3fee3147c4af33754e2a0afb7b667a18e67d8c2",
+          "function": "new",
+          "args": [
+           {
+            "Literal": "582096cb0c9c1438cdcd19927ea6c04d55e9a198293dd5b32575ab9e97901986033a"
+           },
+           {
+            "Literal": "d88058201aeea707550b5ccccb80ea786686cdbbfc1a4f496f50005b67affeb19d2e38ae"
+           },
+           {
+            "Literal": "07"
+           },
+           {
+            "Literal": "d88058204285403aff62634474cadfd4c172668a19206f9b8346207975fdc47ef571cf21"
+           },
+           {
+            "Literal": "816c726571756573745f736c6f74"
+           },
+           {
+            "Literal": "80"
+           },
+           {
+            "Literal": "19c350"
+           },
+           {
+            "Literal": "1a000f4240"
+           },
+           {
+            "Literal": "1a003d0900"
+           },
+           {
+            "Literal": "193fdf"
+           },
+           {
+            "Workspace": {
+             "id": 0,
+             "offset": null
+            }
+           }
+          ]
+         }
+        }
+       ],
+       "inputs": [
+        {
+         "substate_id": "resource_0101010101010101010101010101010101010101010101010101010101010101",
+         "version": null,
+         "is_write": true
+        },
+        {
+         "substate_id": "vault_1a29f5b06cc681175b158c147d708581e93ac97a1c88b27edf873d7397a3af70",
+         "version": null,
+         "is_write": true
+        },
+        {
+         "substate_id": "component_1aeea707550b5ccccb80ea786686cdbbfc1a4f496f50005b67affeb19d2e38ae",
+         "version": null,
+         "is_write": true
+        },
+        {
+         "substate_id": "component_4285403aff62634474cadfd4c172668a19206f9b8346207975fdc47ef571cf21",
+         "version": null,
+         "is_write": true
+        }
+       ],
+       "min_epoch": null,
+       "max_epoch": 14371,
+       "main_signer": "SealSigner",
+       "dry_run": false,
+       "blob_hashes": [],
+       "blob_sizes": [],
+       "nonce": 0
+      },
+      "signatures": []
+     },
+     "seal_signature": {
+      "public_key": "96cb0c9c1438cdcd19927ea6c04d55e9a198293dd5b32575ab9e97901986033a",
+      "signature": "24191fe5f4176fb896d7ac8b1d9694eaf5585b16f9ca0574ff29908d16ca0553c9d496c401112f7f4d5a18da0efef77505a7698c707e95d98fd4c9cd00587a82"
+     }
+    }
+   },
+   "created_at": "2027-01-02 06:42:49.0",
+   "summary": {
+    "outcome": "Commit",
+    "total_fees_paid": 5427,
+    "finalized_at": "2027-01-02 06:42:59.0"
+   },
+   "rejected_reason": null,
+   "source": "local"
+  }
+ },
+ "receipt": "h4IAgIKEg4ICgdiEWCAaKfWwbMaBF1sVjBR9cIWB6TrJehyIsn7fhz1zl6OvcAhYIPTjl19VK0yAxBeqzJmg4FS6f6tVcw+e/4EPCASg69KQg4IBgdiDWCAgPDNZz5eP0MOHYjzRc+1h4g0kOFMkrracO11xtnV7LABYIEUxKZB0cdUcDHyuwAbfpWIMdD2OOVnbK+l1MJfBzuOdg4ICgdiEWCAgj75AR7M5mM69VpsglmU4z9MkUOf5utYBvASr96/dGgBYILWgNGtGItgE0fCUn799LaGy9OL4zRm+qNls//Iqgyr6g4IAgdiAWCAgUqvo4zCMddoV/J+3bwshTCWrCRG0eXrwnV3vaMUBwwBYIJWSMfVemYuiFFnpxO24382w4xmxv/YvtRUgaL0n2N/DgICFhIICgdiEWCAaKfWwbMaBF1sVjBR9cIWB6TrJehyIsn7fhz1zl6OvcFggAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAABxc3RkLnZhdWx0LnBheV9mZWXYgaFmYW1vdW50GgBbjYCEggKB2IRYIBop9bBsxoEXWxWMFH1whYHpOsl6HIiyft+HPXOXo69wWCAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAHJzdGQudmF1bHQud2l0aGRyYXfYgaFmYW1vdW50GgBMS0CEggGB2INYICA8M1nPl4/Qw4diPNFz7WHiDSQ4UySutpw7XXG2dXssWCCfFS0pOBcv8pPhC9mj/uMUfErzN1TioK+3tmehjmfYwnNzdGQucmVzb3VyY2UuY3JlYXRl2IGghIICgdiEWCAgj75AR7M5mM69VpsglmU4z9MkUOf5utYBvASr96/dGlggnxUtKTgXL/KT4QvZo/7jFHxK8zdU4qCvt7ZnoY5n2MJxc3RkLnZhdWx0LmRlcG9zaXTYgaFmYW1vdW50GgBMS0CEggCB2IBYICBSq+jjMIx12hX8n7dvCyFMJasJEbR5evCdXe9oxQHDWCCfFS0pOBcv8pPhC9mj/uMUfErzN1TioK+3tmehjmfYwnVzdGQuY29tcG9uZW50LmNyZWF0ZWTYgaCFGgBbjYAZFTMAgaiCAYAYGYICgBkG1YIDgBinggSAGQM+ggWAGQPoggaAGPCCCIAZBYGCCYAHGRUzGTgPWCCS8LWGvskCviPs5JMxL5/DbmPTfW8/TrGiMiY1CncVoQ=="
+}

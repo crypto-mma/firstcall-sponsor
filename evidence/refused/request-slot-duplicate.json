@@ -1,0 +1,143 @@
+{
+ "transaction": {
+  "transaction": {
+   "transaction_id": "75d73c6190cdbba29e0097eaa6697feb56d62b01b1cd4c60d8ab65c6de54ecce",
+   "transaction": {
+    "V2": {
+     "body": {
+      "transaction": {
+       "network": 38,
+       "fee_instructions": [
+        {
+         "CreateAccount": {
+          "owner_public_key": "9421778eab61fe4e01ff246e83975bba1299a1b10e15fd3dba4b4c509b49f91f",
+          "owner_rule": null,
+          "access_rules": null,
+          "bucket_workspace_id": null
+         }
+        },
+        {
+         "PutLastInstructionOutputOnWorkspace": {
+          "key": 0
+         }
+        },
+        {
+         "CallMethod": {
+          "call": {
+           "Address": "component_bd64dfb7e20c033edddaad3fdd5eb56a13e73ff88bcd23f4c7cec222b4362b4f"
+          },
+          "method": "first_call",
+          "args": [
+           {
+            "Literal": "01"
+           },
+           {
+            "Literal": "07"
+           },
+           {
+            "Literal": "d88058204285403aff62634474cadfd4c172668a19206f9b8346207975fdc47ef571cf21"
+           },
+           {
+            "Literal": "6c726571756573745f736c6f74"
+           },
+           {
+            "Literal": "193823"
+           },
+           {
+            "Literal": "818200818258203cc5db9039633061dd70ba11b65ead9c7d5e1b328dcaa582123bf8b7f3f0a9225820975f6354411e6b000f9e625b88348197edc4fdb844a552d4d8e9bd504250b60b"
+           },
+           {
+            "Literal": "194e20"
+           }
+          ]
+         }
+        },
+        {
+         "PutLastInstructionOutputOnWorkspace": {
+          "key": 1
+         }
+        },
+        {
+         "CallMethod": {
+          "call": {
+           "Workspace": 0
+          },
+          "method": "deposit",
+          "args": [
+           {
+            "Workspace": {
+             "id": 1,
+             "offset": null
+            }
+           }
+          ]
+         }
+        }
+       ],
+       "instructions": [],
+       "inputs": [
+        {
+         "substate_id": "resource_0101010101010101010101010101010101010101010101010101010101010101",
+         "version": null,
+         "is_write": true
+        },
+        {
+         "substate_id": "resource_bda64d89cc507b55c36db821ef69ae32f40bb82a85bc78eab744c0ab7d2b8ea3",
+         "version": null,
+         "is_write": true
+        },
+        {
+         "substate_id": "vault_bd8be9ea682a12d105b9bb1dee0e6901c3abdf9a260940662801735e348b22d3",
+         "version": null,
+         "is_write": true
+        },
+        {
+         "substate_id": "component_bd64dfb7e20c033edddaad3fdd5eb56a13e73ff88bcd23f4c7cec222b4362b4f",
+         "version": null,
+         "is_write": true
+        },
+        {
+         "substate_id": "resource_424737b0c96858a6c9c1a227558c4b4fef45e0f92a2b2568b59a23f946ffd4f4",
+         "version": null,
+         "is_write": true
+        },
+        {
+         "substate_id": "component_4285403aff62634474cadfd4c172668a19206f9b8346207975fdc47ef571cf21",
+         "version": null,
+         "is_write": true
+        },
+        {
+         "substate_id": "vault_a05e25163db3e40a82068f754fbc0f8e73e9a85f62fbcdebb7cb5dec6474f511",
+         "version": null,
+         "is_write": true
+        },
+        {
+         "substate_id": "component_a0687968476009ca4e8c612d3d9cbdd1630507db0144365599ee3309bc9e9482",
+         "version": null,
+         "is_write": true
+        }
+       ],
+       "min_epoch": null,
+       "max_epoch": 14371,
+       "main_signer": "SealSigner",
+       "dry_run": false,
+       "blob_hashes": [],
+       "blob_sizes": [],
+       "nonce": 0
+      },
+      "signatures": []
+     },
+     "seal_signature": {
+      "public_key": "9421778eab61fe4e01ff246e83975bba1299a1b10e15fd3dba4b4c509b49f91f",
+      "signature": "58bfc2cf272fae529907ac2d60535e5e09be9c4f096d6ef708d35cbfc5ec9e353df6f127280a9bd5ac82e66a5cb3042aed5ec1a791a89f955b4515c809b64e8d"
+     }
+    }
+   },
+   "created_at": "2027-01-02 06:43:39.0",
+   "summary": null,
+   "rejected_reason": "Execution failure (TemplateError): At instruction #3: Cross-template call failed for method 'request_slot' on component 'component_4285403aff62634474cadfd4c172668a19206f9b8346207975fdc47ef571cf21': Template error: this key already has a request card",
+   "source": "local"
+  }
+ },
+ "receipt": null
+}

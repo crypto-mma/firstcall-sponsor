@@ -1,6 +1,6 @@
 [workspace]
 resolver = "2"
-members = ["templates/firstcall_sponsor", "templates/partner_chips", "templates/hostile_partner", "engine-tests", "tools/live"]
+members = ["templates/firstcall_sponsor", "templates/partner_chips", "templates/hostile_partner", "templates/request_card_companion", "engine-tests", "tools/live"]
 
 [workspace.package]
 version = "0.1.0"

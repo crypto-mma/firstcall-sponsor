@@ -7,5 +7,14 @@
     "campaign_id": 7,
     "target_component": "component_c8f395e69805b840a6ab82861478c5acceceb638e2cec86193fd59df529521c2",
     "allowed_methods": ["claim"]
+  },
+  {
+    "network_byte": 38,
+    "sponsor": "component_2052abe8e3308c75da15fc9fb76f0b214c25ab0911b4797af09d5def68c501c3",
+    "sponsor_template": "template_9f152d2938172ff293e10bd9a3fee3147c4af33754e2a0afb7b667a18e67d8c2",
+    "fee_vault": "vault_208fbe4047b33998cebd569b20966538cfd32450e7f9bad601bc04abf7afdd1a",
+    "campaign_id": 7,
+    "target_component": "component_4285403aff62634474cadfd4c172668a19206f9b8346207975fdc47ef571cf21",
+    "allowed_methods": ["request_slot"]
   }
 ]

@@ -227,7 +227,7 @@
   "network": "esmeralda",
   "counted": 0,
   "verdicts": {
-   "excluded_account": 1,
+   "excluded_account": 2,
    "extra_main_instructions": 1,
    "no_registered_campaign": 3,
    "not_committed": 3
@@ -279,13 +279,25 @@
     "partner": "component_c8f395e69805b840a6ab82861478c5acceceb638e2cec86193fd59df529521c2",
     "partner_version": 1,
     "fee_paid": 10309
+   },
+   {
+    "file": "request-slot.json",
+    "id": "2573a46f6a1c27523d8b5c2e13f9fa9f0537be55d599e9d425da9a4ef78a7da5",
+    "verdict": "excluded_account",
+    "epoch": 14351,
+    "user": "9421778eab61fe4e01ff246e83975bba1299a1b10e15fd3dba4b4c509b49f91f",
+    "sponsor": "component_2052abe8e3308c75da15fc9fb76f0b214c25ab0911b4797af09d5def68c501c3",
+    "invite": "1",
+    "partner": "component_4285403aff62634474cadfd4c172668a19206f9b8346207975fdc47ef571cf21",
+    "partner_version": 1,
+    "fee_paid": 10221
    }
   ]
  },
  "preview": {
-  "counted": 1,
+  "counted": 2,
   "verdicts": {
-   "counted": 1,
+   "counted": 2,
    "extra_main_instructions": 1,
    "no_registered_campaign": 3,
    "not_committed": 3
@@ -329,6 +341,17 @@
     "partner": "component_c8f395e69805b840a6ab82861478c5acceceb638e2cec86193fd59df529521c2",
     "partner_version": 1,
     "fee_paid": 10309
+   },
+   {
+    "id": "2573a46f6a1c27523d8b5c2e13f9fa9f0537be55d599e9d425da9a4ef78a7da5",
+    "verdict": "counted",
+    "epoch": 14351,
+    "user": "9421778eab61fe4e01ff246e83975bba1299a1b10e15fd3dba4b4c509b49f91f",
+    "sponsor": "component_2052abe8e3308c75da15fc9fb76f0b214c25ab0911b4797af09d5def68c501c3",
+    "invite": "1",
+    "partner": "component_4285403aff62634474cadfd4c172668a19206f9b8346207975fdc47ef571cf21",
+    "partner_version": 1,
+    "fee_paid": 10221
    }
   ]
  },
@@ -336,7 +359,7 @@
   {
    "network": "Esmeralda",
    "key": "96cb0c9c1438cdcd19927ea6c04d55e9a198293dd5b32575ab9e97901986033a",
-   "role": "campaign operator"
+   "role": "campaign operator, published and created the request-card companion"
   },
   {
    "network": "Esmeralda",
@@ -357,6 +380,11 @@
    "network": "Esmeralda",
    "key": "76483e1c12b0c467904f9c115c873176304e1ebf0c355f9bfa236c5e0a5fc73c",
    "role": "test user of the call with an appended instruction"
+  },
+  {
+   "network": "Esmeralda",
+   "key": "9421778eab61fe4e01ff246e83975bba1299a1b10e15fd3dba4b4c509b49f91f",
+   "role": "test user of the sponsored slot request and of its refused repeat"
   }
  ],
  "mainnet": {
@@ -1980,6 +2008,283 @@
      },
      {
       "substate": "component_19ffaa0faa44e63825d5a4cd82c6eecbd6c105de3e6d4459d4b6077f0c343326",
+      "template": "0000000000000000000000000000000000000000000000000000000000000000",
+      "topic": "std.component.updated",
+      "payload": {}
+     }
+    ]
+   }
+  },
+  "2573a46f6a1c27523d8b5c2e13f9fa9f0537be55d599e9d425da9a4ef78a7da5": {
+   "file": "evidence/esmeralda/request-slot.json",
+   "transaction": {
+    "transaction": {
+     "transaction_id": "2573a46f6a1c27523d8b5c2e13f9fa9f0537be55d599e9d425da9a4ef78a7da5",
+     "transaction": {
+      "V2": {
+       "body": {
+        "transaction": {
+         "network": 38,
+         "fee_instructions": [
+          {
+           "CreateAccount": {
+            "owner_public_key": "9421778eab61fe4e01ff246e83975bba1299a1b10e15fd3dba4b4c509b49f91f",
+            "owner_rule": null,
+            "access_rules": null,
+            "bucket_workspace_id": null
+           }
+          },
+          {
+           "PutLastInstructionOutputOnWorkspace": {
+            "key": 0
+           }
+          },
+          {
+           "CallMethod": {
+            "call": {
+             "Address": "component_2052abe8e3308c75da15fc9fb76f0b214c25ab0911b4797af09d5def68c501c3"
+            },
+            "method": "first_call",
+            "args": [
+             {
+              "Literal": "01"
+             },
+             {
+              "Literal": "07"
+             },
+             {
+              "Literal": "d88058204285403aff62634474cadfd4c172668a19206f9b8346207975fdc47ef571cf21"
+             },
+             {
+              "Literal": "6c726571756573745f736c6f74"
+             },
+             {
+              "Literal": "193823"
+             },
+             {
+              "Literal": "8182008182582070e569d3b3e8ee0c7b23bf3d23535664ec7ba3ed4876566cf86a2c0c6f27d0055820e6fa0455e1e49b836b1e0ec3f4817a3ee01d120bded369a916beee254fc3e402"
+             },
+             {
+              "Literal": "194e20"
+             }
+            ]
+           }
+          },
+          {
+           "PutLastInstructionOutputOnWorkspace": {
+            "key": 1
+           }
+          },
+          {
+           "CallMethod": {
+            "call": {
+             "Workspace": 0
+            },
+            "method": "deposit",
+            "args": [
+             {
+              "Workspace": {
+               "id": 1,
+               "offset": null
+              }
+             }
+            ]
+           }
+          }
+         ],
+         "instructions": [],
+         "inputs": [
+          {
+           "substate_id": "resource_0101010101010101010101010101010101010101010101010101010101010101",
+           "version": null,
+           "is_write": true
+          },
+          {
+           "substate_id": "resource_203c3359cf978fd0c387623cd173ed61e20d24385324aeb69c3b5d71b6757b2c",
+           "version": null,
+           "is_write": true
+          },
+          {
+           "substate_id": "vault_208fbe4047b33998cebd569b20966538cfd32450e7f9bad601bc04abf7afdd1a",
+           "version": null,
+           "is_write": true
+          },
+          {
+           "substate_id": "component_2052abe8e3308c75da15fc9fb76f0b214c25ab0911b4797af09d5def68c501c3",
+           "version": null,
+           "is_write": true
+          },
+          {
+           "substate_id": "resource_424737b0c96858a6c9c1a227558c4b4fef45e0f92a2b2568b59a23f946ffd4f4",
+           "version": null,
+           "is_write": true
+          },
+          {
+           "substate_id": "component_4285403aff62634474cadfd4c172668a19206f9b8346207975fdc47ef571cf21",
+           "version": null,
+           "is_write": true
+          }
+         ],
+         "min_epoch": null,
+         "max_epoch": 14371,
+         "main_signer": "SealSigner",
+         "dry_run": false,
+         "blob_hashes": [],
+         "blob_sizes": [],
+         "nonce": 0
+        },
+        "signatures": []
+       },
+       "seal_signature": {
+        "public_key": "9421778eab61fe4e01ff246e83975bba1299a1b10e15fd3dba4b4c509b49f91f",
+        "signature": "e8074696012ccc66d9e540a4dade323fca65b121a96dbb9d1cba539041e4881a4f110f7adb3f9efea2414c0ce637b1a9d868179f5d09409fd9623759e43dee8a"
+       }
+      }
+     },
+     "created_at": "2027-01-02 06:43:09.0",
+     "summary": {
+      "outcome": "Commit",
+      "total_fees_paid": 10221,
+      "finalized_at": "2027-01-02 06:43:18.0"
+     },
+     "rejected_reason": null,
+     "source": "local"
+    }
+   },
+   "receipt": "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",
+   "decoded": {
+    "outcome": "Commit",
+    "epoch": 14351,
+    "feePaid": 10221,
+    "upped": [
+     {
+      "id": "component_a0687968476009ca4e8c612d3d9cbdd1630507db0144365599ee3309bc9e9482",
+      "version": 0,
+      "hash": "bd6439e8d8f574b199f01ba3a2dffad81b233c9a1c0fd717970cf36758cd6108"
+     },
+     {
+      "id": "nft_203c3359cf978fd0c387623cd173ed61e20d24385324aeb69c3b5d71b6757b2c_u64_1",
+      "version": 0,
+      "hash": "7ae6ae279b27cba0bb2b24ddc7f02cc2568e9011c2ae73d3d263ad83b3a2c4b7"
+     },
+     {
+      "id": "nft_203c3359cf978fd0c387623cd173ed61e20d24385324aeb69c3b5d71b6757b2c_uuid_9421778eab61fe4e01ff246e83975bba1299a1b10e15fd3dba4b4c509b49f91f",
+      "version": 0,
+      "hash": "7ae6ae279b27cba0bb2b24ddc7f02cc2568e9011c2ae73d3d263ad83b3a2c4b7"
+     },
+     {
+      "id": "nft_424737b0c96858a6c9c1a227558c4b4fef45e0f92a2b2568b59a23f946ffd4f4_u64_1",
+      "version": 0,
+      "hash": "c4b3e29bc83caa1c41d7096386e53ebdf7996508ed77a477766196e8baeca6f2"
+     },
+     {
+      "id": "resource_424737b0c96858a6c9c1a227558c4b4fef45e0f92a2b2568b59a23f946ffd4f4",
+      "version": 1,
+      "hash": "1e75c43b0342fcfa144ff668fe10b53c16e4c89f3ff1bd2f714e3fe25f47370f"
+     },
+     {
+      "id": "component_4285403aff62634474cadfd4c172668a19206f9b8346207975fdc47ef571cf21",
+      "version": 1,
+      "hash": "39785abad76c194e70b2b6b3f2b90a4ac4d90b2dc652ce567036d9a1a13c1c2d"
+     },
+     {
+      "id": "vault_208fbe4047b33998cebd569b20966538cfd32450e7f9bad601bc04abf7afdd1a",
+      "version": 1,
+      "hash": "af832e13929e588bc51706b4648bc4a14f44bbd4a4693b3c032df1fce34bc368"
+     },
+     {
+      "id": "component_2052abe8e3308c75da15fc9fb76f0b214c25ab0911b4797af09d5def68c501c3",
+      "version": 1,
+      "hash": "22909a9f7da1966fff738e3acf9748448397344588bd6147c3f4d62b772e62e4"
+     },
+     {
+      "id": "vault_a05e25163db3e40a82068f754fbc0f8e73e9a85f62fbcdebb7cb5dec6474f511",
+      "version": 0,
+      "hash": "f1e6c384c8a29b0839c0c03ac279efbc76c8707d7907ed9ee77e0641dcd7cb74"
+     }
+    ],
+    "events": [
+     {
+      "substate": "component_a0687968476009ca4e8c612d3d9cbdd1630507db0144365599ee3309bc9e9482",
+      "template": "0000000000000000000000000000000000000000000000000000000000000000",
+      "topic": "std.component.created",
+      "payload": {}
+     },
+     {
+      "substate": "resource_203c3359cf978fd0c387623cd173ed61e20d24385324aeb69c3b5d71b6757b2c",
+      "template": "9f152d2938172ff293e10bd9a3fee3147c4af33754e2a0afb7b667a18e67d8c2",
+      "topic": "std.resource.mint",
+      "payload": {
+       "amount": 1
+      }
+     },
+     {
+      "substate": "resource_203c3359cf978fd0c387623cd173ed61e20d24385324aeb69c3b5d71b6757b2c",
+      "template": "9f152d2938172ff293e10bd9a3fee3147c4af33754e2a0afb7b667a18e67d8c2",
+      "topic": "std.resource.mint",
+      "payload": {
+       "amount": 1
+      }
+     },
+     {
+      "substate": "component_4285403aff62634474cadfd4c172668a19206f9b8346207975fdc47ef571cf21",
+      "template": "9a9a8fdf2067a30b205c02f688896505f823db931eafcb929d60549191cc4de1",
+      "topic": "RequestCardCompanion.slot_requested",
+      "payload": {
+       "card": "1",
+       "requester": "9421778eab61fe4e01ff246e83975bba1299a1b10e15fd3dba4b4c509b49f91f"
+      }
+     },
+     {
+      "substate": "resource_424737b0c96858a6c9c1a227558c4b4fef45e0f92a2b2568b59a23f946ffd4f4",
+      "template": "9a9a8fdf2067a30b205c02f688896505f823db931eafcb929d60549191cc4de1",
+      "topic": "std.resource.mint",
+      "payload": {
+       "amount": 1
+      }
+     },
+     {
+      "substate": "component_4285403aff62634474cadfd4c172668a19206f9b8346207975fdc47ef571cf21",
+      "template": "9a9a8fdf2067a30b205c02f688896505f823db931eafcb929d60549191cc4de1",
+      "topic": "std.component.updated",
+      "payload": {}
+     },
+     {
+      "substate": "vault_208fbe4047b33998cebd569b20966538cfd32450e7f9bad601bc04abf7afdd1a",
+      "template": "9f152d2938172ff293e10bd9a3fee3147c4af33754e2a0afb7b667a18e67d8c2",
+      "topic": "std.vault.pay_fee",
+      "payload": {
+       "amount": 20000
+      }
+     },
+     {
+      "substate": "component_2052abe8e3308c75da15fc9fb76f0b214c25ab0911b4797af09d5def68c501c3",
+      "template": "9f152d2938172ff293e10bd9a3fee3147c4af33754e2a0afb7b667a18e67d8c2",
+      "topic": "FirstCallSponsor.first_call",
+      "payload": {
+       "campaign_id": "7",
+       "invite_id": "1",
+       "target_component": "component_4285403aff62634474cadfd4c172668a19206f9b8346207975fdc47ef571cf21",
+       "target_method": "request_slot",
+       "user": "9421778eab61fe4e01ff246e83975bba1299a1b10e15fd3dba4b4c509b49f91f"
+      }
+     },
+     {
+      "substate": "component_2052abe8e3308c75da15fc9fb76f0b214c25ab0911b4797af09d5def68c501c3",
+      "template": "9f152d2938172ff293e10bd9a3fee3147c4af33754e2a0afb7b667a18e67d8c2",
+      "topic": "std.component.updated",
+      "payload": {}
+     },
+     {
+      "substate": "vault_a05e25163db3e40a82068f754fbc0f8e73e9a85f62fbcdebb7cb5dec6474f511",
+      "template": "0000000000000000000000000000000000000000000000000000000000000000",
+      "topic": "std.vault.deposit",
+      "payload": {
+       "amount": 1
+      }
+     },
+     {
+      "substate": "component_a0687968476009ca4e8c612d3d9cbdd1630507db0144365599ee3309bc9e9482",
       "template": "0000000000000000000000000000000000000000000000000000000000000000",
       "topic": "std.component.updated",
       "payload": {}

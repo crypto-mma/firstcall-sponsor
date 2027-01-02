@@ -2,9 +2,9 @@
 
 test: test-engine test-bench test-web hygiene
 
-# Runs both templates in the real Ootle engine.
+# Runs the templates in the real Ootle engine.
 test-engine:
-	cargo test -p engine_tests
+	cargo test -p engine_tests -p request_card_companion
 
 test-bench:
 	node --test bench/test/*.test.mjs

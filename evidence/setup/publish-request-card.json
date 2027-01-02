@@ -1,0 +1,81 @@
+{
+ "transaction": {
+  "transaction": {
+   "transaction_id": "de292400e791ecd72a146ccab33b1f6a8ea064afed777c66b18233db74c9c3c5",
+   "transaction": {
+    "V2": {
+     "body": {
+      "transaction": {
+       "network": 38,
+       "fee_instructions": [
+        {
+         "CallMethod": {
+          "call": {
+           "Address": "component_1aeea707550b5ccccb80ea786686cdbbfc1a4f496f50005b67affeb19d2e38ae"
+          },
+          "method": "pay_fee",
+          "args": [
+           {
+            "Literal": "1a005b8d80"
+           }
+          ]
+         }
+        }
+       ],
+       "instructions": [
+        {
+         "PublishTemplate": {
+          "binary": 0,
+          "metadata_hash": null
+         }
+        }
+       ],
+       "inputs": [
+        {
+         "substate_id": "resource_0101010101010101010101010101010101010101010101010101010101010101",
+         "version": null,
+         "is_write": true
+        },
+        {
+         "substate_id": "vault_1a29f5b06cc681175b158c147d708581e93ac97a1c88b27edf873d7397a3af70",
+         "version": null,
+         "is_write": true
+        },
+        {
+         "substate_id": "component_1aeea707550b5ccccb80ea786686cdbbfc1a4f496f50005b67affeb19d2e38ae",
+         "version": null,
+         "is_write": true
+        }
+       ],
+       "min_epoch": null,
+       "max_epoch": 14371,
+       "main_signer": "SealSigner",
+       "dry_run": false,
+       "blob_hashes": [
+        "1fca06b2cc3fcdd9925c69be0b1cb0b54dce56da4a655861a2558c6370d11c88"
+       ],
+       "blob_sizes": [
+        178495
+       ],
+       "nonce": 0
+      },
+      "signatures": []
+     },
+     "seal_signature": {
+      "public_key": "96cb0c9c1438cdcd19927ea6c04d55e9a198293dd5b32575ab9e97901986033a",
+      "signature": "c0b84871769b839307f922f677d361f8938e896ec01c4c105f85e42d2614fd746519cf8cf1d2ba265fb7dc7f9fa50713df3544f0202316fdbf2f3ae31fbe348b"
+     }
+    }
+   },
+   "created_at": "2027-01-02 06:42:17.0",
+   "summary": {
+    "outcome": "Commit",
+    "total_fees_paid": 1953964,
+    "finalized_at": "2027-01-02 06:42:28.0"
+   },
+   "rejected_reason": null,
+   "source": "local"
+  }
+ },
+ "receipt": "h4IAgIKCg4ICgdiEWCAaKfWwbMaBF1sVjBR9cIWB6TrJehyIsn7fhz1zl6OvcAZYIHlVrujLeevv/cTDBu4q5MFDqVSBKhd9hyYlsAtfa0Zmg4IGgdiJWCCamo/fIGejCyBcAvaIiWUF+CPbkx6vy5KdYFSRkcxN4QBYIJb+vzzXbDZc+9vcYJk7GrgK3s8Ysf6O+IOulZih7RsWgICChIICgdiEWCAaKfWwbMaBF1sVjBR9cIWB6TrJehyIsn7fhz1zl6OvcFggAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAABxc3RkLnZhdWx0LnBheV9mZWXYgaFmYW1vdW50GgBbjYCEggaB2IlYIJqaj98gZ6MLIFwC9oiJZQX4I9uTHq/Lkp1gVJGRzE3hWCCamo/fIGejCyBcAvaIiWUF+CPbkx6vy5KdYFSRkcxN4XRzdGQudGVtcGxhdGUucHVibGlzaNiBoXJ0ZW1wbGF0ZV9ieXRlX3NpemUaAAK5P4UaAFuNgBoAHdCsAIGoggGABoICgBkCmoIDgBno1oIFgBkB9IIGgA2CB4AaAA6ZIIIIgBoADkoQggmABRoAHdCsGTgPWCAFnZmshW3i9Ear6rn8c8jDEXd6T9pV0zioqLbm9BT1TA=="
+}

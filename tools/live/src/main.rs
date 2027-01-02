@@ -46,7 +46,8 @@ const USAGE: &str = "usage: live <command>
   faucet   <key>                                       take the testnet faucet's 1,000 tTARI
   publish  <key> <file.wasm>                           publish a template
   partner  <key> <template>                            create an OotlebookChips partner
-  campaign <key> <sponsor template> <partner> <max fee> <epochs> [excluded key]...
+  request-card <key> <template> <label> <max requests> create a request-card companion
+  campaign <key> <sponsor template> <partner> <max fee> <epochs> [method=M] [excluded key]...
   first-call <user key> <operator key> <sponsor> <partner> <invite id> <fee> [method=M] [valid-epochs=N] [append=TEMPLATE] [signer=KEY] [declare=invite|user|both]
   claim    <key> <partner>                             call the partner without a sponsor
   transfer <key> <to key> <microtari>                  plain TARI transfer, creating the account if needed
@@ -222,8 +223,18 @@ async fn main() -> Result<()> {
             let tx = own(&live, &k).await?.call_function(TemplateAddress::from_str(template)?, "new", args);
             live.submit(tx.build_and_seal(&k.secret)).await?;
         }
-        ["campaign", name, template, partner, max_fee, epochs, excluded @ ..] => {
+        ["request-card", name, template, label, max_requests] => {
             let k = key(name)?;
+            let args = args![*label, max_requests.parse::<u64>()?];
+            let tx = own(&live, &k).await?.call_function(TemplateAddress::from_str(template)?, "new", args);
+            live.submit(tx.build_and_seal(&k.secret)).await?;
+        }
+        ["campaign", name, template, partner, max_fee, epochs, rest @ ..] => {
+            let k = key(name)?;
+            let (method, excluded) = match rest {
+                [first, excluded @ ..] if first.starts_with("method=") => (&first["method=".len()..], excluded),
+                excluded => ("claim", excluded),
+            };
             let max_fee: u64 = max_fee.parse()?;
             let excluded = excluded.iter().map(|n| Ok(key(n)?.public)).collect::<Result<Vec<_>>>()?;
             let partner = ComponentAddress::from_str(partner)?;
@@ -241,7 +252,7 @@ async fn main() -> Result<()> {
                         k.account,
                         CAMPAIGN,
                         partner,
-                        vec!["claim".to_string()],
+                        vec![method.to_string()],
                         excluded,
                         Amount::from(max_fee),
                         Amount::from(TARI),

@@ -1,0 +1,9 @@
+epoch 14351
+user 9421778eab61fe4e01ff246e83975bba1299a1b10e15fd3dba4b4c509b49f91f
+account component_a0687968476009ca4e8c612d3d9cbdd1630507db0144365599ee3309bc9e9482
+tx 75d73c6190cdbba29e0097eaa6697feb56d62b01b1cd4c60d8ab65c6de54ecce
+decision Abort(ExecutionFailure)
+abort Execution failure (TemplateError): At instruction #3: Cross-template call failed for method 'request_slot' on component 'component_4285403aff62634474cadfd4c172668a19206f9b8346207975fdc47ef571cf21': Template error: this key already has a request card
+compute wasm=157378 native=1943819 total=2101197
+fee charged=1680 paid=0
+reject Execution failure (TemplateError): At instruction #3: Cross-template call failed for method 'request_slot' on component 'component_4285403aff62634474cadfd4c172668a19206f9b8346207975fdc47ef571cf21': Template error: this key already has a request card

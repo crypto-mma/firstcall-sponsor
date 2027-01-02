@@ -2,7 +2,7 @@
   "network": "esmeralda",
   "counted": 0,
   "verdicts": {
-    "excluded_account": 1,
+    "excluded_account": 2,
     "extra_main_instructions": 1,
     "no_registered_campaign": 3,
     "not_committed": 3
@@ -54,6 +54,18 @@
       "partner": "component_c8f395e69805b840a6ab82861478c5acceceb638e2cec86193fd59df529521c2",
       "partner_version": 1,
       "fee_paid": 10309
+    },
+    {
+      "file": "request-slot.json",
+      "id": "2573a46f6a1c27523d8b5c2e13f9fa9f0537be55d599e9d425da9a4ef78a7da5",
+      "verdict": "excluded_account",
+      "epoch": 14351,
+      "user": "9421778eab61fe4e01ff246e83975bba1299a1b10e15fd3dba4b4c509b49f91f",
+      "sponsor": "component_2052abe8e3308c75da15fc9fb76f0b214c25ab0911b4797af09d5def68c501c3",
+      "invite": "1",
+      "partner": "component_4285403aff62634474cadfd4c172668a19206f9b8346207975fdc47ef571cf21",
+      "partner_version": 1,
+      "fee_paid": 10221
     }
   ]
 }

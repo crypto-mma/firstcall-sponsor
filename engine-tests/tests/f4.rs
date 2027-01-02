@@ -28,6 +28,8 @@ use tari_template_test_tooling::{Package, TemplateTest};
 const FEE_INTENT_LIMIT: u64 = 32_000_000;
 const CAMPAIGN: u64 = 7;
 const CHIPS_PER_CLAIM: u64 = 1_000_000_000;
+const LABEL: &str = "demo desk";
+const MAX_REQUESTS: u64 = 100;
 const DOMAIN: &[u8] = b"firstcall-sponsor.invite.v1";
 
 /// The binaries from `scripts/build-wasm.sh`, which are also the ones `tools/live` publishes. Built once per test run.
@@ -37,7 +39,7 @@ static TEMPLATES: LazyLock<Package> = LazyLock::new(|| {
     assert!(built.success(), "the templates did not build");
     let mut package = Package::builder();
     package.add_all_builtin_templates();
-    for name in ["firstcall_sponsor", "partner_chips", "hostile_partner"] {
+    for name in ["firstcall_sponsor", "partner_chips", "hostile_partner", "request_card_companion"] {
         let code = std::fs::read(root.join(format!("target/wasm/wasm32-unknown-unknown/release/{name}.wasm"))).unwrap();
         // `validate_and_load` applies the network's admission rules.
         let template = WasmModule::validate_and_load(&code).expect("the network would admit the template");
@@ -45,6 +47,13 @@ static TEMPLATES: LazyLock<Package> = LazyLock::new(|| {
     }
     package.build()
 });
+
+#[derive(Clone, Copy, PartialEq)]
+enum Partner {
+    Chips,
+    Hostile,
+    RequestCard,
+}
 
 #[derive(Clone)]
 struct Config {
@@ -54,8 +63,7 @@ struct Config {
     expiry: u64,
     fund: u64,
     methods: Vec<String>,
-    /// Use the hostile partner instead of the chips partner.
-    hostile: bool,
+    partner: Partner,
 }
 
 impl Default for Config {
@@ -67,7 +75,7 @@ impl Default for Config {
             expiry: 10,
             fund: 5_000_000,
             methods: vec!["claim".into()],
-            hostile: false,
+            partner: Partner::Chips,
         }
     }
 }
@@ -117,20 +125,27 @@ impl Campaign {
         let (op_account, op_proof, op_key) = test.create_funded_account();
         let op_pk = op_proof_key(&op_key);
 
-        let deploy = if cfg.hostile {
-            let template = test.get_template_address("HostilePartner");
-            test.transaction()
-                .call_method(op_account, "withdraw", args![TARI_TOKEN, Amount::from(100u64)])
-                .put_last_instruction_output_on_workspace("tari")
-                .call_function(template, "new", args![Workspace("tari")])
-        } else {
-            let template = test.get_template_address("OotlebookChips");
-            test.transaction().call_function(template, "new", args![Amount::from(CHIPS_PER_CLAIM), 1_000u64])
+        let deploy = match cfg.partner {
+            Partner::Hostile => {
+                let template = test.get_template_address("HostilePartner");
+                test.transaction()
+                    .call_method(op_account, "withdraw", args![TARI_TOKEN, Amount::from(100u64)])
+                    .put_last_instruction_output_on_workspace("tari")
+                    .call_function(template, "new", args![Workspace("tari")])
+            }
+            Partner::Chips => {
+                let template = test.get_template_address("OotlebookChips");
+                test.transaction().call_function(template, "new", args![Amount::from(CHIPS_PER_CLAIM), 1_000u64])
+            }
+            Partner::RequestCard => {
+                let template = test.get_template_address("RequestCardCompanion");
+                test.transaction().call_function(template, "new", args![LABEL, MAX_REQUESTS])
+            }
         };
         test.execute_expect_success(deploy.build_and_seal(&op_key), vec![op_proof.clone()]);
         let partner = created_component(&test);
         // Component state is an array in field order.
-        let item = test.extract_component_value(partner, if cfg.hostile { "1" } else { "0" });
+        let item = test.extract_component_value(partner, if cfg.partner == Partner::Hostile { "1" } else { "0" });
 
         let template = test.get_template_address("FirstCallSponsor");
         let tx = test
@@ -318,7 +333,8 @@ fn an_account_that_exists_but_is_empty_works_too() {
 
 #[test]
 fn the_partner_sees_the_users_key_through_the_sponsor() {
-    let mut c = Campaign::new(Config { hostile: true, methods: vec!["record_signer".into()], ..Config::default() });
+    let mut c =
+        Campaign::new(Config { partner: Partner::Hostile, methods: vec!["record_signer".into()], ..Config::default() });
     let user = c.user(101);
     c.first_call(&user, &c.invite(1));
     let seen: RistrettoPublicKeyBytes = c.test.extract_component_value(c.partner, "2");
@@ -363,7 +379,8 @@ fn an_unregistered_target_component_is_refused_even_if_the_operator_signed_it() 
 
 #[test]
 fn a_method_off_the_allowlist_is_refused_even_if_the_operator_signed_it() {
-    let mut c = Campaign::new(Config { hostile: true, methods: vec!["record_signer".into()], ..Config::default() });
+    let mut c =
+        Campaign::new(Config { partner: Partner::Hostile, methods: vec!["record_signer".into()], ..Config::default() });
     let user = c.user(101);
     let invite = c.sign(1, CAMPAIGN, c.partner, "read_only", 10);
     c.refused(&user, &invite, 20_000, "target method is not allowlisted");
@@ -372,7 +389,7 @@ fn a_method_off_the_allowlist_is_refused_even_if_the_operator_signed_it() {
 #[test]
 fn an_altered_or_foreign_invite_is_refused() {
     let mut c = Campaign::new(Config {
-        hostile: true,
+        partner: Partner::Hostile,
         methods: vec!["record_signer".into(), "read_only".into()],
         ..Config::default()
     });
@@ -510,7 +527,7 @@ fn only_the_operator_gets_the_refund_and_only_after_expiry() {
 #[test]
 fn a_failing_partner_leaves_the_budget_and_the_invite_untouched() {
     let mut c = Campaign::new(Config {
-        hostile: true,
+        partner: Partner::Hostile,
         methods: vec!["fail".into(), "record_signer".into()],
         ..Config::default()
     });
@@ -525,7 +542,8 @@ fn a_failing_partner_leaves_the_budget_and_the_invite_untouched() {
 
 #[test]
 fn a_partner_cannot_pass_tari_through_the_sponsor() {
-    let mut c = Campaign::new(Config { hostile: true, methods: vec!["give_tari".into()], ..Config::default() });
+    let mut c =
+        Campaign::new(Config { partner: Partner::Hostile, methods: vec!["give_tari".into()], ..Config::default() });
     let user = c.user(101);
     let invite = c.invite(1);
     c.refused(&user, &invite, 20_000, "may not return TARI");
@@ -533,7 +551,7 @@ fn a_partner_cannot_pass_tari_through_the_sponsor() {
 
 #[test]
 fn a_partner_over_the_free_compute_limit_is_refused() {
-    let mut c = Campaign::new(Config { hostile: true, methods: vec!["spin".into()], ..Config::default() });
+    let mut c = Campaign::new(Config { partner: Partner::Hostile, methods: vec!["spin".into()], ..Config::default() });
     let user = c.user(101);
     let invite = c.invite(1);
     let reason = c.refused(&user, &invite, 20_000, "");
@@ -588,9 +606,98 @@ fn appended_main_instructions_cost_the_sponsor_at_most_the_offered_fee() {
 
 #[test]
 fn a_read_only_partner_call_is_missing_from_the_receipt() {
-    let mut c = Campaign::new(Config { hostile: true, methods: vec!["read_only".into()], ..Config::default() });
+    let mut c =
+        Campaign::new(Config { partner: Partner::Hostile, methods: vec!["read_only".into()], ..Config::default() });
     let user = c.user(101);
     let result = c.first_call(&user, &c.invite(1));
     let ups = upped(&result);
     assert!(!ups.contains(&SubstateId::from(c.partner)), "an unchanged partner must not be listed: {ups:?}");
+}
+
+// The request-card companion.
+fn request_card_campaign() -> Campaign {
+    Campaign::new(Config { partner: Partner::RequestCard, methods: vec!["request_slot".into()], ..Config::default() })
+}
+
+impl Campaign {
+    /// What the companion's read-only methods answer: the count, and whether `user` has asked.
+    fn requests(&mut self, user: &User) -> (u64, bool) {
+        self.test.disable_fees();
+        let count = self.test.call_method(self.partner, "request_count", args![], vec![]);
+        let asked = self.test.call_method(self.partner, "has_requested", args![user.pk], vec![]);
+        self.test.enable_fees();
+        (count, asked)
+    }
+}
+
+#[test]
+fn a_key_with_no_account_and_no_tari_gets_a_request_card() {
+    let mut c = request_card_campaign();
+    let user = c.user(101);
+    let account = c.account_of(&user);
+    assert!(c.test.read_only_state_store().get_component(account).is_err(), "the account must not exist yet");
+    assert_eq!(c.requests(&user), (0, false));
+    let before = c.budget();
+
+    let result = c.first_call(&user, &c.invite(1));
+
+    let fees = result.finalize.fee_receipt.clone();
+    println!("REQUEST SLOT compute={} fee={}", c.test.last_execution_points().total(), fees.total_fees_paid());
+    assert_eq!(before - c.budget(), Amount::from(fees.total_fees_paid()));
+    assert!(fees.is_paid_in_full());
+    assert!(upped(&result).contains(&SubstateId::from(c.partner)), "the companion must be in the receipt");
+    assert_eq!(c.requests(&user), (1, true));
+
+    // The account holds one vault, and the card is in it.
+    let store = c.test.read_only_state_store();
+    let state = store.get_component(account).unwrap().body.to_indexed_well_known_types().unwrap();
+    let vaults: Vec<_> = state.referenced_substates().filter(|s| s.is_vault()).collect();
+    assert_eq!(vaults.len(), 1, "{vaults:?}");
+    assert_eq!(c.balance(&user, c.item), Amount::from(1u64));
+    assert_eq!(c.balance(&user, TARI_TOKEN), Amount::zero());
+}
+
+#[test]
+fn a_second_request_by_the_same_key_is_refused() {
+    let mut c = request_card_campaign();
+    let (user, other) = (c.user(101), c.user(102));
+    c.first_call(&user, &c.invite(1));
+    // In the same campaign the sponsor refuses first.
+    let second = c.invite(2);
+    c.refused(&user, &second, 20_000, "Duplicate NFT token id: uuid_");
+
+    // The key pays for itself, so only the companion can refuse.
+    let (account, _, key) = c.test.create_funded_account();
+    let payer = User { pk: op_proof_key(&key), key };
+    let request = |c: &Campaign| {
+        c.test
+            .transaction()
+            .pay_fee_from_component(account, Amount::from(20_000u64))
+            .call_method(c.partner, "request_slot", args![])
+            .put_last_instruction_output_on_workspace("card")
+            .call_method(account, "deposit", args![Workspace("card")])
+            .build_and_seal(&payer.key)
+    };
+    let tx = request(&c);
+    c.test.execute_expect_success(tx, vec![]);
+    let tx = request(&c);
+    let reason = c.test.execute_and_commit_on_success(tx, vec![]).expect_failure().to_string();
+    assert!(reason.contains("this key already has a request card"), "{reason}");
+
+    assert_eq!(c.requests(&payer), (2, true));
+    assert_eq!(c.requests(&other), (2, false));
+}
+
+#[test]
+fn the_companion_getters_match_the_requests() {
+    let mut c = request_card_campaign();
+    let (a, b, never) = (c.user(101), c.user(102), c.user(103));
+    c.first_call(&a, &c.invite(1));
+    assert_eq!(c.requests(&b), (1, false));
+    c.first_call(&b, &c.invite(2));
+    assert_eq!(c.requests(&a), (2, true));
+    assert_eq!(c.requests(&b), (2, true));
+    assert_eq!(c.requests(&never), (2, false));
+    c.test.disable_fees();
+    assert_eq!(c.test.call_method::<String>(c.partner, "target_label", args![], vec![]), LABEL);
 }

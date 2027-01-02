@@ -1,0 +1,85 @@
+{
+ "transaction": {
+  "transaction": {
+   "transaction_id": "a73de34e22c94356fd0c8d190a434b3655dbc3a8995af0c19a3cae5f22cfff8f",
+   "transaction": {
+    "V2": {
+     "body": {
+      "transaction": {
+       "network": 38,
+       "fee_instructions": [
+        {
+         "CallMethod": {
+          "call": {
+           "Address": "component_1aeea707550b5ccccb80ea786686cdbbfc1a4f496f50005b67affeb19d2e38ae"
+          },
+          "method": "pay_fee",
+          "args": [
+           {
+            "Literal": "1a005b8d80"
+           }
+          ]
+         }
+        }
+       ],
+       "instructions": [
+        {
+         "CallFunction": {
+          "address": "9a9a8fdf2067a30b205c02f688896505f823db931eafcb929d60549191cc4de1",
+          "function": "new",
+          "args": [
+           {
+            "Literal": "6964656d6f206465736b"
+           },
+           {
+            "Literal": "1864"
+           }
+          ]
+         }
+        }
+       ],
+       "inputs": [
+        {
+         "substate_id": "resource_0101010101010101010101010101010101010101010101010101010101010101",
+         "version": null,
+         "is_write": true
+        },
+        {
+         "substate_id": "vault_1a29f5b06cc681175b158c147d708581e93ac97a1c88b27edf873d7397a3af70",
+         "version": null,
+         "is_write": true
+        },
+        {
+         "substate_id": "component_1aeea707550b5ccccb80ea786686cdbbfc1a4f496f50005b67affeb19d2e38ae",
+         "version": null,
+         "is_write": true
+        }
+       ],
+       "min_epoch": null,
+       "max_epoch": 14371,
+       "main_signer": "SealSigner",
+       "dry_run": false,
+       "blob_hashes": [],
+       "blob_sizes": [],
+       "nonce": 0
+      },
+      "signatures": []
+     },
+     "seal_signature": {
+      "public_key": "96cb0c9c1438cdcd19927ea6c04d55e9a198293dd5b32575ab9e97901986033a",
+      "signature": "5a188cc4227b5e8fd27d1c51fd6c54c63cc2edaac65c39cd681f9d8d5b30440e18122282bfc4d1bb3b8f277c4355ff699d8ac907ed4e392e5c377848ec6dd18c"
+     }
+    }
+   },
+   "created_at": "2027-01-02 06:42:36.0",
+   "summary": {
+    "outcome": "Commit",
+    "total_fees_paid": 3418,
+    "finalized_at": "2027-01-02 06:42:45.0"
+   },
+   "rejected_reason": null,
+   "source": "local"
+  }
+ },
+ "receipt": "h4IAgIKDg4ICgdiEWCAaKfWwbMaBF1sVjBR9cIWB6TrJehyIsn7fhz1zl6OvcAdYIDKW5t35aisTM9DT913gXNDC3sCc2JfuyiP3hgF6TYL9g4IBgdiDWCBCRzewyWhYpsnBoidVjEtP70Xg+SorJWi1miP5Rv/U9ABYIFpfnXQyeoU8WGMHxVZ4LDvt5UMlRA3ZzL99lDOVu64Lg4IAgdiAWCBChUA6/2JjRHTK39TBcmaKGSBvm4NGIHl1/cR+9XHPIQBYIIbLuph4zd7E6MkrPHmbW4JNKF4nVyMmRYtiCLJyZDZjgICDhIICgdiEWCAaKfWwbMaBF1sVjBR9cIWB6TrJehyIsn7fhz1zl6OvcFggAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAABxc3RkLnZhdWx0LnBheV9mZWXYgaFmYW1vdW50GgBbjYCEggGB2INYIEJHN7DJaFimycGiJ1WMS0/vReD5KislaLWaI/lG/9T0WCCamo/fIGejCyBcAvaIiWUF+CPbkx6vy5KdYFSRkcxN4XNzdGQucmVzb3VyY2UuY3JlYXRl2IGghIIAgdiAWCBChUA6/2JjRHTK39TBcmaKGSBvm4NGIHl1/cR+9XHPIVggmpqP3yBnowsgXAL2iIllBfgj25Mer8uSnWBUkZHMTeF1c3RkLmNvbXBvbmVudC5jcmVhdGVk2IGghRoAW42AGQ1aAIGoggGACoICgBkEa4IDgBhpggSAGQJOggWAGQLuggaAGGqCCIAZAtGCCYAFGQ1aGTgPWCCQSaEQ+jdGNH9Zk2nTkpjaqcSwolVz8jBk6VC0060CEQ=="
+}

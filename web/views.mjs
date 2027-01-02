@@ -249,7 +249,7 @@ const VERDICTS = {
 export function countHeadline(data, preview) {
   return `
     <div class="count"><p class="big">${data.bench.counted}</p><p>confirmed external users</p></div>
-    ${preview ? `<div class="count preview"><p class="tag warn">Internal preview, not external users</p><p class="big">${data.preview.counted}</p><p>first call would count if we did not exclude our own keys. We hold this user’s key.</p></div>` : ''}`;
+    ${preview ? `<div class="count preview"><p class="tag warn">Internal preview, not external users</p><p class="big">${data.preview.counted}</p><p>first calls would count if we did not exclude our own keys. We hold the keys of these users.</p></div>` : ''}`;
 }
 
 export function countRows(data, preview) {

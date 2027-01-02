@@ -3338,6 +3338,13 @@ dependencies = [
 ]
 
 [[package]]
+name = "request_card_companion"
+version = "0.1.0"
+dependencies = [
+ "tari_template_lib",
+]
+
+[[package]]
 name = "reqwest"
 version = "0.13.5"
 source = "registry+https://github.com/rust-lang/crates.io-index"

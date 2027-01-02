@@ -102,10 +102,50 @@ These were refused on the same campaign, and none of them changed its vault:
 | Refund before expiry, by the operator | `a81bb48a296f7f3cd1622795ad4868376b9daee1d122b37e7d805c33a2cde530` | `campaign has not expired` |
 | Refund by another key | `66918a49dd5b70e941c99b4cb9fb477ca371d56913c95feb4674293370fecacc` | `Access Denied` |
 
-`make bench` replays eight saved transactions: the first call, the first two refusals, the early refund, two plain
-transfers, a direct partner call and a first call with an appended instruction. It counts zero, because we hold the test
-user's key and it is in `EXCLUDED_ACCOUNTS.md`. The tests show that the same first call counts as one when that list is
-empty. The parser's other rules, such as "the partner must have changed", are tested by changing the real record.
+`make bench` replays nine saved transactions: the first call, the first two refusals, the early refund, two plain
+transfers, a direct partner call, a first call with an appended instruction, and the slot request described below. It
+counts zero, because we hold the test users' keys and they are in `EXCLUDED_ACCOUNTS.md`. The tests show that the first
+call and the slot request each count when that list is empty. The parser's other rules, such as "the partner must have changed", are tested by changing the real record.
+
+## Request-card companion demo
+
+`templates/request_card_companion` is a small component where a key can ask an artist for a slot, once. `request_slot()`
+takes no arguments and returns one card, a non-fungible token. This is a standalone demo on Esmeralda. It is not an
+integration with Frisket or with any other desk, and it has never been on mainnet.
+
+What a card does and does not say:
+
+- The companion calls no other component. It does not read a desk's `open` state, so it cannot tell whether the artist
+  takes commissions. The label on a card is text we chose, and nothing checks it. Here it is `demo desk`.
+- One request per key is not one request per person, because one person can hold many keys. A card means "someone asked".
+  The number of cards is not a measure of demand.
+- The number of cards is capped when the component is created, here at 100. Anyone can use them up with new keys.
+
+Anyone can call `request_count()`, `has_requested(key)` and `target_label()` to read its state.
+
+A new key with no account and no TARI asked for a slot in epoch 14351, and a FirstCallSponsor campaign paid the fee:
+
+| | |
+| --- | --- |
+| Companion template | `template_9a9a8fdf2067a30b205c02f688896505f823db931eafcb929d60549191cc4de1` |
+| Companion component | `component_4285403aff62634474cadfd4c172668a19206f9b8346207975fdc47ef571cf21` |
+| Sponsor component | `component_2052abe8e3308c75da15fc9fb76f0b214c25ab0911b4797af09d5def68c501c3` |
+| Campaign created by | `c4dbfccba5066534686c6c25b6763111d450540f8bfa03ff04abc865d9bed880` |
+| Sponsored `request_slot` | `2573a46f6a1c27523d8b5c2e13f9fa9f0537be55d599e9d425da9a4ef78a7da5` |
+| Compute | 3,406,287 of 32,000,000 points (10.6%) |
+| Fee | 10,221 microtari, all from the campaign's vault (5,000,000 to 4,989,779) |
+
+The user's account did not exist before the call (HTTP 404). After it, the account holds one vault, with card 1 in it and
+no TARI.
+
+Then the same key asked again through a second campaign, so that the sponsor had no reason to refuse. The companion
+refused it with `this key already has a request card`, and the network aborted the transaction:
+`75d73c6190cdbba29e0097eaa6697feb56d62b01b1cd4c60d8ab65c6de54ecce`.
+
+The indexer drops transaction bodies after about 50 epochs. Our copies are
+[the sponsored request](evidence/esmeralda/request-slot.json), [the refused repeat](evidence/refused/request-slot-duplicate.json)
+and the `request-card-*` files in [evidence/state](evidence/state) and [evidence/setup](evidence/setup).
+`bench/test/request-card.test.mjs` checks the numbers above against them.
 
 ## Layout
 
@@ -113,7 +153,8 @@ empty. The parser's other rules, such as "the partner must have changed", are te
 - `templates/partner_chips`: OotlebookChips, the partner used here, copied from
   `alex3000-ai/ootlebook` at `75f145f` with only a credit comment added (MIT, see `NOTICE`)
 - `templates/hostile_partner`: a misbehaving partner for the tests. Never publish it.
-- `engine-tests`: 21 tests that run the built WASM files in the Ootle engine
+- `templates/request_card_companion`: the standalone request-card demo, with its unit tests
+- `engine-tests`: 24 tests that run the built WASM files in the Ootle engine
 - `tools/live`: the Esmeralda command line tool
 - `bench`: the receipt parser and its tests
 - `evidence`: what the indexer served for each transaction, the state before and after, and the logs of the tool

@@ -17,14 +17,14 @@ test('web/data.json is what the evidence gives', () => {
 test('the headline is the parser result, and the preview never replaces it', () => {
   assert.deepEqual(data.bench, JSON.parse(read('bench/results.json')));
   assert.equal(data.bench.counted, 0);
-  assert.equal(data.preview.counted, 1);
+  assert.equal(data.preview.counted, 2);
   const plain = views.countHeadline(data, false);
   const preview = views.countHeadline(data, true);
   assert.match(plain, /"big">0<\/p><p>confirmed external users/);
   assert.doesNotMatch(plain, /preview/i);
   assert.ok(preview.startsWith(plain.trimEnd()));
   assert.match(preview, /Internal preview, not external users/);
-  assert.equal(rows(views.countRows(data, false)), 8);
+  assert.equal(rows(views.countRows(data, false)), 9);
   assert.match(views.countRows(data, false), /excluded_account/);
   assert.match(views.countRows(data, true), /Counted in this preview only/);
 });
